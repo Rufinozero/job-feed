@@ -1,24 +1,32 @@
 {
-  "generated_at": "2026-12-01T06:34:39+00:00",
+  "generated_at": "2026-12-02T06:38:27+00:00",
   "hours_old": 168,
   "sites": {
     "linkedin": {
-      "ok_queries": 12,
-      "failed_queries": 2,
-      "raw_results": 190,
+      "ok_queries": 4,
+      "failed_queries": 10,
+      "raw_results": 70,
       "errors": [
+        "analista de arquitetura (remote): response status code 429 (blocked: use a proxy)",
+        "arquiteta (hybrid): response status code 429 (blocked: use a proxy)",
+        "arquiteta (remote): response status code 429 (blocked: use a proxy)",
+        "arquiteto (hybrid): response status code 429 (blocked: use a proxy)",
+        "projetista de arquitetura (hybrid): response status code 429 (blocked: use a proxy)",
+        "projetista de arquitetura (remote): response status code 429 (blocked: use a proxy)",
+        "assistente de arquitetura (remote): response status code 429 (blocked: use a proxy)",
         "cadista (remote): response status code 429 (blocked: use a proxy)",
+        "desenhista (hybrid): response status code 429 (blocked: use a proxy)",
         "desenhista (remote): response status code 429 (blocked: use a proxy)"
       ]
     },
     "indeed": {
       "ok_queries": 14,
       "failed_queries": 0,
-      "raw_results": 81,
+      "raw_results": 85,
       "errors": []
     }
   },
-  "total_jobs": 17,
+  "total_jobs": 12,
   "jobs": [
     {
       "site": "indeed",
@@ -74,37 +82,6 @@
         "status_code": 200,
         "final_url": "https://www.jobbol.com.br/vaga/178651-arquiteto-especificador",
         "result": "Validada"
-      }
-    },
-    {
-      "site": "indeed",
-      "title": "ESPECIALISTA EM ARQUITETURA | ENGENHARIA CLINICA",
-      "company": "Hospital Mater Dei S/A",
-      "location": "Belo Horizonte, MG, Brazil",
-      "is_remote": false,
-      "job_type": null,
-      "job_level": null,
-      "date_posted": "2026-11-25",
-      "job_url": "https://br.indeed.com/viewjob?jk=55eddd057bb52a2e",
-      "job_url_direct": "https://materdei.gupy.io/job/eyJqb2JJZCI6MTI5Mzc0NDAsInNvdXJjZSI6ImluZGVlZCJ9?jobBoardSource=indeed",
-      "min_amount": null,
-      "max_amount": null,
-      "currency": null,
-      "interval": null,
-      "emails": null,
-      "description": "**Sobre a Rede Mater Dei de Saúde.** A Rede Mater Dei de Saúde consolida-se como uma das principais referências em assistência hospitalar privada de alta complexidade no Brasil. Pautada pela excelência clínica, governança corporativa e constante investimento em tecnologia e inovação, a instituição detém importantes certificações internacionais de qualidade, como a *Joint Commission International* (JCI). Presente em estados estratégicos do país, a Rede preza pelo rigor ético, pela segurança do paciente e pelo desenvolvimento contínuo de seu corpo clínico e administrativo.\n\n  \n  \n**Responsabilidades e atribuições**  \n\n* Atuar como referência técnica e estratégica em arquitetura, conduzindo o desenvolvimento de planos e projetos em todas as suas etapas, definindo padrões, materiais, acabamentos, técnicas e metodologias alinhadas às diretrizes corporativas e aos objetivos de negócio.\n* Elaborar projetos básicos e executivos de arquitetura hospitalar.\n* Definir diretrizes e acompanhar a produção de desenhos e detalhamentos técnicos para projetos internos, assegurando aderência a normas e padrões corporativos.\n* Conduzir estudos de viabilidade técnica e propor soluções inovadoras para atender às necessidades estratégicas do negócio.\n* Realizar análises críticas de projetos, antecipando riscos e propondo soluções técnicas de alto impacto.\n* Atuar como principal interface técnica entre clientes internos, projetistas e stakeholders estratégicos, contribuindo para decisões de maior complexidade.\n* Elaborar relatórios, pareceres técnicos e apresentações estratégicas para a diretoria e alta gestão.\n* Pesquisar, avaliar e recomendar novas tecnologias, metodologias e tendências aplicáveis à arquitetura hospitalar, visando eficiência, inovação e sustentabilidade.\n* Apoiar na implantação de melhorias de acordo com as necessidades do setor, buscando produtividade, redução de custos e maximização dos resultados.\n* Interagir com outras áreas em reuniões para apoiar o planejamento estratégico e demais processos organizacionais, além de assessorar o gestor imediato na análise de problemas e irregularidades.\n* Responder pela qualidade, confiabilidade e desempenho das informações e entregas sob sua responsabilidade, mantendo sigilo institucional e apoiando o atendimento humanizado.\n* Zelar pela segurança, integridade física e conservação dos bens patrimoniais, cumprindo normas, políticas e diretrizes da Rede Mater Dei de Saúde e executando atividades correlatas a critério do gestor imediato.\n  \n\n  \n  \n**Requisitos e qualificações**  \n\n* Graduação completa em Arquitetura.\n* Experiência de 5 anos nas responsabilidades do cargo.\n* Domínio avançado em AutoCAD.\n* Qualificações desejáveis:\n* Pós-graduação completa em áreas afins.\n* Experiência de 7 anos nas responsabilidades do cargo.\n* Competências e habilidades valorizadas:\n* Eficiência técnica, orientação para inovação, tomada de decisão, relacionamento e colaboração, influência técnica e alinhamento ao \"Nosso jeito de ser\" da instituição\n\n  \n  \n  \n  \n\nNós convidamos você a se tornar parte de uma equipe dinâmica e talentosa, onde poderá desenvolver suas habilidades e crescer profissionalmente. Na nossa empresa, valorizamos o trabalho em equipe, a inovação e o compromisso com a excelência. Se você busca um ambiente de trabalho estimulante, com oportunidades de aprendizado contínuo e projetos desafiadores, venha fazer parte do nosso time!",
-      "search_term": "projetista de arquitetura",
-      "search_mode": "hybrid",
-      "validation": "Validada",
-      "validated_url": "https://materdei.gupy.io/job/eyJqb2JJZCI6MTI5Mzc0NDAsInNvdXJjZSI6ImluZGVlZCJ9?jobBoardSource=indeed",
-      "validation_detail": {
-        "url": "https://materdei.gupy.io/job/eyJqb2JJZCI6MTI5Mzc0NDAsInNvdXJjZSI6ImluZGVlZCJ9?jobBoardSource=indeed",
-        "status_code": 200,
-        "final_url": "https://materdei.gupy.io/job/eyJqb2JJZCI6MTI5Mzc0NDAsInNvdXJjZSI6ImluZGVlZCJ9?jobBoardSource=indeed",
-        "result": "Validada",
-        "status_hints": [
-          "status=published"
-        ]
       }
     },
     {
@@ -192,44 +169,13 @@
       }
     },
     {
-      "site": "indeed",
-      "title": "DESENHISTA TÉCNICO / PROJETISTA - ENGENHARIA",
-      "company": "grupo sa",
-      "location": "Ribeirão das Neves, MG, Brazil",
-      "is_remote": false,
-      "job_type": null,
-      "job_level": null,
-      "date_posted": "2026-11-25",
-      "job_url": "https://br.indeed.com/viewjob?jk=4906d8207c896998",
-      "job_url_direct": "https://sagrupo.gupy.io/job/eyJqb2JJZCI6MTI5MzY4MDgsInNvdXJjZSI6ImluZGVlZCJ9?jobBoardSource=indeed",
-      "min_amount": null,
-      "max_amount": null,
-      "currency": null,
-      "interval": null,
-      "emails": null,
-      "description": "O Desenhista Técnico / Projetista será responsável pelo desenvolvimento e detalhamento de projetos técnicos de sistemas de armazenamento e estruturas metálicas, produzindo desenhos 2D/3D, documentação de fabricação e listas de materiais, conforme normas internas, regulamentos técnicos e especificações do cliente. Atuará em colaboração com as áreas de engenharia, produção e suprimentos para garantir a precisão, viabilidade e qualidade dos projetos.\n\n **Responsabilidades e atribuições**  \n\n* Interpretar, analisar e converter especificações técnicas, croquis e requisitos de engenharia em desenhos técnicos detalhados e modelos 3D.\n* Desenvolver e revisar desenhos de estrutura metálica, suportes, ligações, componentes e conjuntos, incluindo cortes, detalhes e vistas necessárias à produção e montagem.\n* Elaborar listas de materiais (BOM), especificações de componentes e instruções técnicas de fabricação e montagem.\n* Colaborar com engenheiros e demais stakeholders para esclarecer requisitos, resolver conflitos de projeto e propor soluções técnicas otimizadas.\n* Assegurar que todos os desenhos e documentação técnica estejam atualizados, corretos e devidamente arquivados nos sistemas internos.\n* Aplicar normas, padrões e procedimentos técnicos de desenho e engenharia relevantes ao segmento metalúrgico.\n* Apoiar a produção e execução no chão de fábrica quando necessário, prestando suporte técnico e esclarecimentos aos times de fabricação e montagem.\n* Participar de revisões de projeto, reuniões com clientes e equipes multifuncionais, propondo melhorias e soluções práticas.\n\n  \n**Requisitos e qualificações**  \n\n* Curso Técnico completo em Desenho Industrial, Mecânica, Edificações ou áreas correlatas;\n* Desejável formação superior em Engenharia (Mecânica, Civil, Produção) ou similar.\n* Experiência prévia em desenho técnico e projetos de estruturas metálicas, sistemas de armazenamento ou indústria metalúrgica é altamente desejável.\n* Proficiência em AutoCAD 2D e experiência com ferramentas 3D (como Advance Steel, Tekla, SolidWorks ou similares).\n* Capacidade de criar desenhos e documentação de produção fabril e de montagem.\n* Conhecimento de normas técnicas aplicáveis ao desenho, fabricação e montagem de estruturas metálicas.\n* Habilidade em gerar e revisar listas de materiais (BOM) e documentação técnica.\n\n  \n**Informações adicionais**\n\nNossos benefícios são:\n\n* Alimentação na empresa sem desconto em folha.\n\n* Convênios com clube Sesi Betim, faculdades, farmácias e escolas de idiomas.\n\n* Plano de saúde e odontológico Seguros Unimed Nacional (coparticipativo) - extensivo a cônjuge, filhos e enteados - Mensalidade de R$15,00 por pessoa\n\n* Seguro de Vida;\n\n* Opção vale transporte ou auxilio combustível (R$300 moto e R$400 carro) sem desconto;\n\n* PLR – Valor estipulado pelo sindicato;\n\nO Grupo SA é uma empresa com mais de 28 anos de atuação no Brasil, nascida em Belo Horizonte, Minas Gerais, com o objetivo de oferecer soluções em equipamentos de exposição e estruturas de aço.\n\nEm 2008 com nova sede construída em Ribeirão das Neves/MG, possui 40.000m².\n\nEm 2011 criou sua unidade de armazenagem e lança no mercado as Estruturas Porta Paletes. Com máquinas modernas e tecnologia de ponta visa oferecer um produto nobre com alta definição estrutural e acabamento sem igual.\n\nO Grupo SA é uma empresa que está em plena expansão com canais de distribuição em todo território nacional. Todo esse constante crescimento faz do Grupo SA a indústria mais capacitada para oferecer as melhores soluções para sua empresa. Nossa equipe comercial e de projetos conta com profissionais altamente qualificados e treinados, objetivando um atendimento diferenciado de acordo com o perfil do seu negócio.",
-      "search_term": "desenhista",
-      "search_mode": "hybrid",
-      "validation": "Validada",
-      "validated_url": "https://sagrupo.gupy.io/job/eyJqb2JJZCI6MTI5MzY4MDgsInNvdXJjZSI6ImluZGVlZCJ9?jobBoardSource=indeed",
-      "validation_detail": {
-        "url": "https://sagrupo.gupy.io/job/eyJqb2JJZCI6MTI5MzY4MDgsInNvdXJjZSI6ImluZGVlZCJ9?jobBoardSource=indeed",
-        "status_code": 200,
-        "final_url": "https://sagrupo.gupy.io/job/eyJqb2JJZCI6MTI5MzY4MDgsInNvdXJjZSI6ImluZGVlZCJ9?jobBoardSource=indeed",
-        "result": "Validada",
-        "status_hints": [
-          "status=published"
-        ]
-      }
-    },
-    {
       "site": "linkedin",
       "title": "Projetista de CSA (Civil, Estruturas e Arquitetura)",
       "company": "G Mining Services / G Services Miniers",
       "location": "Belo Horizonte, Minas Gerais, Brazil",
       "is_remote": false,
-      "job_type": "fulltime",
-      "job_level": "mid-senior level",
+      "job_type": null,
+      "job_level": null,
       "date_posted": "2026-11-28",
       "job_url": "https://www.linkedin.com/jobs/view/4495369300",
       "job_url_direct": null,
@@ -238,8 +184,8 @@
       "currency": null,
       "interval": null,
       "emails": null,
-      "description": "A G Mining Services é uma empresa multidisciplinar que oferece serviços profissionais no setor de mineração, para projetos de mineração subterrânea e a céu aberto, em metais preciosos, básicos ou industriais. A G Mining é uma das mais importantes empresas de consultoria em engenharia de minas no Canadá, e está entre as principais empresas de renome em projetos internacionais.\n  \n  \nA G Mining Services está em processo de expansão e consolidação no Brasil. Após o sucesso do projeto da Mina de Tocantinzinho, a empresa abriu seu escritório no país, permitindo uma atuação mais próxima aos talentos locais e fortalecendo sua participação em futuros projetos, tanto no Brasil quanto no exterior.\n  \n  \nA G Mining Services é uma empresa familiar que valoriza sua força de trabalho, promovendo o desenvolvimento profissional e individual com oportunidades únicas de carreira, incentivando a colaboração e oferecendo uma variedade de desafios estimulantes, tudo dentro de um ambiente de trabalho acolhedor, seguro e inclusivo.\n  \n  \nPara Prosseguir o Seu Desenvolvimento, a G Mining Está à Procura De Uma Pessoa Dinâmica e Motivada Para Ocupar o Cargo De\n  \n  \n****Projetista de CSA (Civil, Estruturas e Arquitetura)****\n****Resumo das responsabilidades****\nSob a Supervisão Do Diretor Do Departamento De CSA (Civil, Estruturas e Arquitetura), O(a) Candidato(a) Selecionado(a) Integrará a Equipe Dedicada Ao Desenvolvimento De Projetos De Engenharia Civil, Estrutural e De Arquitetura Para Mineração. Mais Especificamente, O(a) Projetista Sênior De CSA Será Responsável Por\n  \n  \n\n* Planejar e criar modelos 3D detalhados e desenhos de engenharia estrutural no Revit para estruturas metálicas ou de concreto armado, desenvolvendo os projetos desde a concepção até o produto final, em colaboração com engenheiros.\n* Seguir as diretrizes e os procedimentos de projeto estabelecidos.\n* Manter arquivos de projeto precisos para consulta.\n* Revisar desenhos de fabricação de estruturas metálicas e desenhos de armaduras de concreto, coordenando atividades com os fornecedores.\n* Verificar desenhos 2D e modelos 3D quanto a interferências e construtibilidade em relação às demais disciplinas.\n* Interpretar desenhos complexos que incorporem requisitos de interface entre projetos estruturais e tubulação, mecânica, elétrica e outros aspectos de instalações industriais.\n* Adaptar-se aos diferentes padrões dos clientes.\n* Demonstrar criatividade e inovação na resolução de problemas.\n* Seguir as diretrizes e os procedimentos de projeto estabelecidos.\n\n****Requisitos****\n\n* Formação técnica na área de engenharia estrutural, formação técnica em tecnologia ou outra formação equivalente.\n* Experiência consolidada na área.\n* Experiência na elaboração de projetos e desenhos de estruturas metálicas e/ou de concreto armado, incluindo detalhamento.\n* Experiência em desenho técnico e projetos em ambiente de consultoria de engenharia.\n* Conhecimento avançado de Revit para modelagem de estruturas metálicas e/ou de concreto.\n* Conhecimento avançado de medidas preventivas, normas de saúde e segurança do trabalho e regulamentações sobre materiais perigosos no ambiente de trabalho.\n* Proficiência em inglês (falado e escrito); conhecimento em francês será considerado um diferencial.\n* Conhecimento de projetos tanto de estruturas metálicas quanto de concreto armado será considerado um diferencial.\n* Conhecimento de AutoCAD e Navisworks será considerado um diferencial.\n\n****Habilidades****\n\n* Boas habilidades de análise e síntese.\n* Trabalho em equipe.\n* Rigor técnico.\n* Atenção aos detalhes e à qualidade.\n* Boa capacidade de organização.\n* Autonomia.\n* Grande capacidade de adaptação.\n\n****Informações adicionais****\n\n* O cargo terá como base o Brasil.\n* Possibilidade de trabalho em regime híbrido (presencial e remoto).\n* Possibilidade de viagens dentro do Brasil e ao exterior, conforme a disponibilidade do(a) candidato(a).\n\nSe você se sente preparado e disposto a integrar uma equipe de profissionais experientes, envolvidos em diversas áreas da indústria de mineração e motivados pelo desejo de alcançar o sucesso nos projetos em que atuam, oferecemos um desafio à altura de suas ambições.",
-      "search_term": "arquiteta",
+      "description": null,
+      "search_term": "arquiteto",
       "search_mode": "hybrid",
       "validation": "Validada",
       "validated_url": "https://www.linkedin.com/jobs/view/4495369300",
@@ -247,34 +193,6 @@
         "url": "https://www.linkedin.com/jobs/view/4495369300",
         "status_code": 200,
         "final_url": "https://www.linkedin.com/jobs/view/4495369300",
-        "result": "Validada"
-      }
-    },
-    {
-      "site": "linkedin",
-      "title": "Projetista de Terraplenagem",
-      "company": "G Mining Services / G Services Miniers",
-      "location": "Belo Horizonte, Minas Gerais, Brazil",
-      "is_remote": false,
-      "job_type": "fulltime",
-      "job_level": "entry level",
-      "date_posted": "2026-11-26",
-      "job_url": "https://www.linkedin.com/jobs/view/4495051385",
-      "job_url_direct": null,
-      "min_amount": null,
-      "max_amount": null,
-      "currency": null,
-      "interval": null,
-      "emails": null,
-      "description": "A G Mining Services é uma empresa multidisciplinar que oferece serviços profissionais no setor de mineração, para projetos de mineração subterrânea e a céu aberto, em metais preciosos, básicos ou industriais. A G Mining é uma das mais importantes empresas de consultoria em engenharia de minas no Canadá, e está entre as principais empresas de renome em projetos internacionais.\n  \n  \nA G Mining Services está em processo de expansão e consolidação no Brasil. Após o sucesso do projeto da Mina de Tocantinzinho, a empresa abriu seu escritório no país, permitindo uma atuação mais próxima aos talentos locais e fortalecendo sua participação em futuros projetos, tanto no Brasil quanto no exterior.\n  \n  \nA G Mining Services é uma empresa familiar que valoriza sua força de trabalho, promovendo o desenvolvimento profissional e individual com oportunidades únicas de carreira, incentivando a colaboração e oferecendo uma variedade de desafios estimulantes, tudo dentro de um ambiente de trabalho acolhedor, seguro e inclusivo.\n  \n  \nPara Prosseguir o Seu Desenvolvimento, a G Mining Está à Procura De Uma Pessoa Dinâmica e Motivada Para Ocupar o Cargo De\n  \n  \n****Projetista de Terraplenagem****\nSob a Supervisão Do Coordenador De Projetistas, Em Conjunto Com Os Engenheiros De Terraplenagem, O(a) Projetista De Terraplenagem Será Responsável Pelas Seguintes Atividades e Deverá Apresentar o Perfil Descrito Abaixo\n  \n  \n\n* Elaborar desenhos relacionados à infraestrutura viária, terraplenagem e drenagem, incluindo detalhes técnicos.\n* Apoiar a equipe de projetistas em outras disciplinas, quando necessário.\n* Garantir que os desenhos estejam em conformidade com as normas e os padrões da empresa.\n* Garantir que os desenhos sejam desenvolvidos de forma a facilitar a execução do projeto e propor alterações, quando necessário.\n* Manter todos os desenhos atualizados e assegurar o gerenciamento eficaz das revisões e alterações técnicas.\n* Garantir que os desenhos e documentos estejam em conformidade com os procedimentos de arquivamento da empresa.\n* Executar outras atividades relacionadas ao cargo.\n\n****Requisitos****\n\n* Certificação em desenho técnico de edificações ou industrial.\n* Conhecimento avançado em Civil 3D, AutoCAD e Revit (diferencial).\n* Bom conhecimento dos softwares de escritório mais utilizados.\n* Experiência na construção de projetos de mineração é desejável.\n* Proficiência em inglês (falado e escrito); conhecimento em francês será considerado um diferencial.\n\n****Habilidades desejadas****\n\n* Boas habilidades de análise, síntese, resolução de problemas e comunicação.\n* Capacidade de trabalhar em equipe.\n* Boa capacidade de organização.\n* Autonomia.\n* Grande capacidade de adaptação.\n\n****Informações adicionais****\n\n* O cargo será exercido no escritório da G Mining Services em Belo Horizonte.\n* Possibilidade de trabalho em regime híbrido.",
-      "search_term": "projetista de arquitetura",
-      "search_mode": "hybrid",
-      "validation": "Validada",
-      "validated_url": "https://www.linkedin.com/jobs/view/4495051385",
-      "validation_detail": {
-        "url": "https://www.linkedin.com/jobs/view/4495051385",
-        "status_code": 200,
-        "final_url": "https://www.linkedin.com/jobs/view/4495051385",
         "result": "Validada"
       }
     },
@@ -297,13 +215,13 @@
       "description": "Estamos buscando um(a)\n**Auxiliar de Desenhista**\npara integrar nosso time de projetos em Belo Horizonte/MG.\n\nA oportunidade é voltada para estudantes e profissionais em início de carreira que tenham interesse em desenvolver seus conhecimentos na área de desenho técnico e projetos de engenharia.\n\n**Não é necessário possuir experiência profissional anterior.**\n\nPrincipais responsabilidades\n\n* Apoiar na elaboração e atualização de desenhos técnicos;\n* Auxiliar na organização de arquivos e documentos dos projetos;\n* Revisar desenhos conforme orientações da equipe;\n* Apoiar o controle e registro de documentos;\n* Dar suporte às atividades da área, seguindo padrões e orientações técnicas.\n\nRequisitos\n\n* Formação em Mecânica ou áreas correlatas, concluída ou em andamento;\n* Conhecimento em Pacote Office;\n* Interesse em atuar com desenho técnico e projetos;\n* Disponibilidade para atuação presencial em Belo Horizonte/MG.\n\nDiferenciais\n\n* Conhecimento em AutoCAD;\n* Noções de desenho técnico;\n* Conhecimento básico em leitura e interpretação de desenhos;\n* Cursos relacionados a CAD ou projetos mecânicos.\n\nDestaques da oportunidade\n\n* Não é necessário possuir experiência anterior;\n* Oportunidade voltada para aprendizado e desenvolvimento profissional;\n* Possibilidade de iniciar a carreira na área de projetos de engenharia;\n* Contato com profissionais experientes da área;\n* Desenvolvimento de conhecimentos técnicos no dia a dia.",
       "search_term": "assistente de arquitetura",
       "search_mode": "hybrid",
-      "validation": "Validada",
-      "validated_url": "https://www.linkedin.com/jobs/view/4496329872",
+      "validation": "Não validada",
+      "validated_url": null,
       "validation_detail": {
         "url": "https://www.linkedin.com/jobs/view/4496329872",
-        "status_code": 200,
+        "status_code": 429,
         "final_url": "https://www.linkedin.com/jobs/view/4496329872",
-        "result": "Validada"
+        "result": "Não validada"
       }
     },
     {
@@ -353,13 +271,13 @@
       "description": null,
       "search_term": "assistente de arquitetura",
       "search_mode": "hybrid",
-      "validation": "Não validada",
-      "validated_url": null,
+      "validation": "Validada",
+      "validated_url": "https://www.linkedin.com/jobs/view/4495842026",
       "validation_detail": {
         "url": "https://www.linkedin.com/jobs/view/4495842026",
-        "status_code": 429,
+        "status_code": 200,
         "final_url": "https://www.linkedin.com/jobs/view/4495842026",
-        "result": "Não validada"
+        "result": "Validada"
       }
     },
     {
@@ -392,14 +310,14 @@
     },
     {
       "site": "linkedin",
-      "title": "DESENHISTA TÉCNICO / PROJETISTA - ENGENHARIA",
-      "company": "Grupo SA",
-      "location": "Ribeirão das Neves, Minas Gerais, Brazil",
+      "title": "Projetista de Terraplenagem",
+      "company": "G Mining Services / G Services Miniers",
+      "location": "Belo Horizonte, Minas Gerais, Brazil",
       "is_remote": false,
       "job_type": null,
       "job_level": null,
-      "date_posted": "2026-11-25",
-      "job_url": "https://www.linkedin.com/jobs/view/4493060540",
+      "date_posted": "2026-11-26",
+      "job_url": "https://www.linkedin.com/jobs/view/4495051385",
       "job_url_direct": null,
       "min_amount": null,
       "max_amount": null,
@@ -410,67 +328,11 @@
       "search_term": "assistente de arquitetura",
       "search_mode": "hybrid",
       "validation": "Validada",
-      "validated_url": "https://www.linkedin.com/jobs/view/4493060540",
+      "validated_url": "https://www.linkedin.com/jobs/view/4495051385",
       "validation_detail": {
-        "url": "https://www.linkedin.com/jobs/view/4493060540",
+        "url": "https://www.linkedin.com/jobs/view/4495051385",
         "status_code": 200,
-        "final_url": "https://www.linkedin.com/jobs/view/4493060540",
-        "result": "Validada"
-      }
-    },
-    {
-      "site": "linkedin",
-      "title": "Desenhista Projetista",
-      "company": "AFRY",
-      "location": "Greater Belo Horizonte",
-      "is_remote": false,
-      "job_type": null,
-      "job_level": null,
-      "date_posted": "2026-11-24",
-      "job_url": "https://www.linkedin.com/jobs/view/3994762578",
-      "job_url_direct": null,
-      "min_amount": null,
-      "max_amount": null,
-      "currency": null,
-      "interval": null,
-      "emails": null,
-      "description": null,
-      "search_term": "assistente de arquitetura",
-      "search_mode": "hybrid",
-      "validation": "Validada",
-      "validated_url": "https://www.linkedin.com/jobs/view/3994762578",
-      "validation_detail": {
-        "url": "https://www.linkedin.com/jobs/view/3994762578",
-        "status_code": 200,
-        "final_url": "https://www.linkedin.com/jobs/view/3994762578",
-        "result": "Validada"
-      }
-    },
-    {
-      "site": "linkedin",
-      "title": "Desenhista Projetista Jr",
-      "company": "Metso",
-      "location": "Nova Lima, Minas Gerais, Brazil",
-      "is_remote": false,
-      "job_type": null,
-      "job_level": null,
-      "date_posted": "2026-11-30",
-      "job_url": "https://www.linkedin.com/jobs/view/4494966682",
-      "job_url_direct": null,
-      "min_amount": null,
-      "max_amount": null,
-      "currency": null,
-      "interval": null,
-      "emails": null,
-      "description": null,
-      "search_term": "desenhista",
-      "search_mode": "hybrid",
-      "validation": "Validada",
-      "validated_url": "https://www.linkedin.com/jobs/view/4494966682",
-      "validation_detail": {
-        "url": "https://www.linkedin.com/jobs/view/4494966682",
-        "status_code": 200,
-        "final_url": "https://www.linkedin.com/jobs/view/4494966682",
+        "final_url": "https://www.linkedin.com/jobs/view/4495051385",
         "result": "Validada"
       }
     },
