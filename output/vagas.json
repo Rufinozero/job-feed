@@ -1,23 +1,28 @@
 {
-  "generated_at": "2026-12-05T22:54:26+00:00",
+  "generated_at": "2026-12-06T17:55:00+00:00",
   "hours_old": 168,
   "sites": {
     "linkedin": {
-      "ok_queries": 13,
-      "failed_queries": 1,
-      "raw_results": 195,
+      "ok_queries": 8,
+      "failed_queries": 6,
+      "raw_results": 140,
       "errors": [
-        "cadista (hybrid): response status code 429 (blocked: use a proxy)"
+        "arquiteta (hybrid): response status code 429 (blocked: use a proxy)",
+        "arquiteta (remote): response status code 429 (blocked: use a proxy)",
+        "arquiteto (remote): response status code 429 (blocked: use a proxy)",
+        "projetista de arquitetura (hybrid): response status code 429 (blocked: use a proxy)",
+        "cadista (remote): response status code 429 (blocked: use a proxy)",
+        "desenhista (hybrid): response status code 429 (blocked: use a proxy)"
       ]
     },
     "indeed": {
       "ok_queries": 14,
       "failed_queries": 0,
-      "raw_results": 79,
+      "raw_results": 82,
       "errors": []
     }
   },
-  "total_jobs": 20,
+  "total_jobs": 19,
   "jobs": [
     {
       "site": "indeed",
@@ -28,22 +33,22 @@
       "job_type": "fulltime",
       "job_level": null,
       "date_posted": "2026-12-05",
-      "job_url": "https://br.indeed.com/viewjob?jk=8a62a852313464f8",
-      "job_url_direct": "https://www.jobbol.com.br/vaga/222591-arquiteto-de-plataforma-servicenow?cidade=112",
+      "job_url": "https://br.indeed.com/viewjob?jk=60a15247f5a8c950",
+      "job_url_direct": "https://www.jobbol.com.br/vaga/222591-arquiteto-de-plataforma-servicenow?cidade=950",
       "min_amount": null,
       "max_amount": null,
       "currency": null,
       "interval": null,
       "emails": null,
-      "description": "Consultoria de recursos humanos especializada em TI busca profissional Arquiteto de Plataforma ServiceNow em Manaus.\n\nA Decision é uma empresa fundada em 1999, especializada em soluções de Gestão de Recursos Humanos, Tecnologia da Informação, projetos e consultoria. Seu portfólio inclui serviços de outsourcing, hunting, BPO e backoffice, atendendo empresas de diferentes segmentos. Possui escritórios em São Paulo, Campinas, Rio de Janeiro, Curitiba e Porto Alegre.\n\n**Responsabilidades:**\n\nAtuar como referência de arquitetura ServiceNow em ambientes enterprise. Definir estratégias, roadmaps e padrões arquiteturais para a plataforma. Liderar revisões de arquitetura e iniciativas de governança. Apoiar a evolução de CMDB, CSDM, Service Modeling e governança de dados. Avaliar a saúde da plataforma, escalabilidade, manutenção e preparação para upgrades. Identificar dívidas técnicas e customizações excessivas, propondo estratégias sustentáveis de evolução. Definir estratégias de integração, APIs, upgrades e releases. Apoiar iniciativas de automação, Now Assist, Generative AI, Agentic AI e governança de IA. Apresentar estratégias e roadmaps para stakeholders e lideranças seniores.\n\nEnsino superior completo Necessário experiência\n  \n**Remuneração e Benefícios:**\n\n* Salário: Faixa salarial será informada na entrevista.\n* Benefícios a combinar\n\n**Informações adicionais:**\n\n* Contrato: Home Office - Modalidade 100% remota.\n* Período: Tempo Integral\n* Jornada: A combinar",
+      "description": "Consultoria de recursos humanos especializada em TI busca profissional Arquiteto de Plataforma ServiceNow em Fortaleza.\n\nA Decision é uma empresa fundada em 1999, especializada em soluções de Gestão de Recursos Humanos, Tecnologia da Informação, projetos e consultoria. Seu portfólio inclui serviços de outsourcing, hunting, BPO e backoffice, atendendo empresas de diferentes segmentos. Possui escritórios em São Paulo, Campinas, Rio de Janeiro, Curitiba e Porto Alegre.\n\n**Responsabilidades:**\n\nAtuar como referência de arquitetura ServiceNow em ambientes enterprise. Definir estratégias, roadmaps e padrões arquiteturais para a plataforma. Liderar revisões de arquitetura e iniciativas de governança. Apoiar a evolução de CMDB, CSDM, Service Modeling e governança de dados. Avaliar a saúde da plataforma, escalabilidade, manutenção e preparação para upgrades. Identificar dívidas técnicas e customizações excessivas, propondo estratégias sustentáveis de evolução. Definir estratégias de integração, APIs, upgrades e releases. Apoiar iniciativas de automação, Now Assist, Generative AI, Agentic AI e governança de IA. Apresentar estratégias e roadmaps para stakeholders e lideranças seniores.\n\nEnsino superior completo Necessário experiência\n  \n**Remuneração e Benefícios:**\n\n* Salário: Faixa salarial será informada na entrevista.\n* Benefícios a combinar\n\n**Informações adicionais:**\n\n* #VagaUrgente\n* Contrato: Home Office - Modalidade 100% remota.\n* Período: Tempo Integral\n* Jornada: A combinar",
       "search_term": "arquiteta",
       "search_mode": "remote",
       "validation": "Validada",
-      "validated_url": "https://www.jobbol.com.br/vaga/222591-arquiteto-de-plataforma-servicenow?cidade=112",
+      "validated_url": "https://www.jobbol.com.br/vaga/222591-arquiteto-de-plataforma-servicenow?cidade=950",
       "validation_detail": {
-        "url": "https://www.jobbol.com.br/vaga/222591-arquiteto-de-plataforma-servicenow?cidade=112",
+        "url": "https://www.jobbol.com.br/vaga/222591-arquiteto-de-plataforma-servicenow?cidade=950",
         "status_code": 200,
-        "final_url": "https://www.jobbol.com.br/vaga/222591-arquiteto-de-plataforma-servicenow?cidade=112",
+        "final_url": "https://www.jobbol.com.br/vaga/222591-arquiteto-de-plataforma-servicenow?cidade=950",
         "result": "Validada"
       }
     },
@@ -100,6 +105,34 @@
         "url": "https://padraoconsultoriarh.pandape.com.br/Detail/4000287?ov=5&xtor=AL-366332663",
         "status_code": 200,
         "final_url": "https://padraoconsultoriarh.pandape.infojobs.com.br/Detail/4000287?ov=5&xtor=AL-366332663",
+        "result": "Validada"
+      }
+    },
+    {
+      "site": "indeed",
+      "title": "Projetista CAD - Diversos benefícios",
+      "company": "Caderno Nacional",
+      "location": "Belo Horizonte, MG, Brazil",
+      "is_remote": false,
+      "job_type": "fulltime",
+      "job_level": null,
+      "date_posted": "2026-12-04",
+      "job_url": "https://br.indeed.com/viewjob?jk=39b7c7c28cf10c3e",
+      "job_url_direct": "https://cadernonacional.com.br/vagas/projetista-cad/87238669",
+      "min_amount": null,
+      "max_amount": null,
+      "currency": null,
+      "interval": null,
+      "emails": null,
+      "description": "Projetista CAD - Responsável por elaborar projetos de esquadrias de alumínio e vidro, criar desenhos detalhados no software CAD, gerar arquivos prontos para produção, revisar especificações conforme normas técnicas, apoiar a equipe na escolha de perfis, vidros e acessórios seguindo o projeto arquitetônico. Requisitos: conhecimento em projetos de esquadrias de alumínio e/ou vidro; leitura e interpretação de projetos arquitetônicos; organização e gestão de prazos; comprometimento e vontade de aprender; familiaridade com normas técnicas do setor; proatividade; trabalho em equipe.",
+      "search_term": "desenhista",
+      "search_mode": "hybrid",
+      "validation": "Validada",
+      "validated_url": "https://cadernonacional.com.br/vagas/projetista-cad/87238669",
+      "validation_detail": {
+        "url": "https://cadernonacional.com.br/vagas/projetista-cad/87238669",
+        "status_code": 200,
+        "final_url": "https://cadernonacional.com.br/vagas/projetista-cad/87238669",
         "result": "Validada"
       }
     },
@@ -260,7 +293,7 @@
       "interval": null,
       "emails": null,
       "description": "A G Mining Services é uma empresa multidisciplinar que oferece serviços profissionais no setor de mineração, para projetos de mineração subterrânea e a céu aberto, em metais preciosos, básicos ou industriais. A G Mining é uma das mais importantes empresas de consultoria em engenharia de minas no Canadá, e está entre as principais empresas de renome em projetos internacionais.\n  \n  \nA G Mining Services está em processo de expansão e consolidação no Brasil. Após o sucesso do projeto da Mina de Tocantinzinho, a empresa abriu seu escritório no país, permitindo uma atuação mais próxima aos talentos locais e fortalecendo sua participação em futuros projetos, tanto no Brasil quanto no exterior.\n  \n  \nA G Mining Services é uma empresa familiar que valoriza sua força de trabalho, promovendo o desenvolvimento profissional e individual com oportunidades únicas de carreira, incentivando a colaboração e oferecendo uma variedade de desafios estimulantes, tudo dentro de um ambiente de trabalho acolhedor, seguro e inclusivo.\n  \n  \nPara Prosseguir o Seu Desenvolvimento, a G Mining Está à Procura De Uma Pessoa Dinâmica e Motivada Para Ocupar o Cargo De\n  \n  \n****Projetista de CSA (Civil, Estruturas e Arquitetura)****\n****Resumo das responsabilidades****\nSob a Supervisão Do Diretor Do Departamento De CSA (Civil, Estruturas e Arquitetura), O(a) Candidato(a) Selecionado(a) Integrará a Equipe Dedicada Ao Desenvolvimento De Projetos De Engenharia Civil, Estrutural e De Arquitetura Para Mineração. Mais Especificamente, O(a) Projetista Sênior De CSA Será Responsável Por\n  \n  \n\n* Planejar e criar modelos 3D detalhados e desenhos de engenharia estrutural no Revit para estruturas metálicas ou de concreto armado, desenvolvendo os projetos desde a concepção até o produto final, em colaboração com engenheiros.\n* Seguir as diretrizes e os procedimentos de projeto estabelecidos.\n* Manter arquivos de projeto precisos para consulta.\n* Revisar desenhos de fabricação de estruturas metálicas e desenhos de armaduras de concreto, coordenando atividades com os fornecedores.\n* Verificar desenhos 2D e modelos 3D quanto a interferências e construtibilidade em relação às demais disciplinas.\n* Interpretar desenhos complexos que incorporem requisitos de interface entre projetos estruturais e tubulação, mecânica, elétrica e outros aspectos de instalações industriais.\n* Adaptar-se aos diferentes padrões dos clientes.\n* Demonstrar criatividade e inovação na resolução de problemas.\n* Seguir as diretrizes e os procedimentos de projeto estabelecidos.\n\n****Requisitos****\n\n* Formação técnica na área de engenharia estrutural, formação técnica em tecnologia ou outra formação equivalente.\n* Experiência consolidada na área.\n* Experiência na elaboração de projetos e desenhos de estruturas metálicas e/ou de concreto armado, incluindo detalhamento.\n* Experiência em desenho técnico e projetos em ambiente de consultoria de engenharia.\n* Conhecimento avançado de Revit para modelagem de estruturas metálicas e/ou de concreto.\n* Conhecimento avançado de medidas preventivas, normas de saúde e segurança do trabalho e regulamentações sobre materiais perigosos no ambiente de trabalho.\n* Proficiência em inglês (falado e escrito); conhecimento em francês será considerado um diferencial.\n* Conhecimento de projetos tanto de estruturas metálicas quanto de concreto armado será considerado um diferencial.\n* Conhecimento de AutoCAD e Navisworks será considerado um diferencial.\n\n****Habilidades****\n\n* Boas habilidades de análise e síntese.\n* Trabalho em equipe.\n* Rigor técnico.\n* Atenção aos detalhes e à qualidade.\n* Boa capacidade de organização.\n* Autonomia.\n* Grande capacidade de adaptação.\n\n****Informações adicionais****\n\n* O cargo terá como base o Brasil.\n* Possibilidade de trabalho em regime híbrido (presencial e remoto).\n* Possibilidade de viagens dentro do Brasil e ao exterior, conforme a disponibilidade do(a) candidato(a).\n\nSe você se sente preparado e disposto a integrar uma equipe de profissionais experientes, envolvidos em diversas áreas da indústria de mineração e motivados pelo desejo de alcançar o sucesso nos projetos em que atuam, oferecemos um desafio à altura de suas ambições.",
-      "search_term": "arquiteta",
+      "search_term": "arquiteto",
       "search_mode": "hybrid",
       "validation": "Validada",
       "validated_url": "https://www.linkedin.com/jobs/view/4495369300",
@@ -277,8 +310,8 @@
       "company": "AFRY",
       "location": "Greater Belo Horizonte",
       "is_remote": false,
-      "job_type": "fulltime",
-      "job_level": "mid-senior level",
+      "job_type": null,
+      "job_level": null,
       "date_posted": "2026-12-04",
       "job_url": "https://www.linkedin.com/jobs/view/4473995762",
       "job_url_direct": null,
@@ -287,44 +320,16 @@
       "currency": null,
       "interval": null,
       "emails": null,
-      "description": "**Descrição da empresa**\nAFRY é uma empresa líder global em engenharia, projetos e consultoria, com forte presença na Europa e atuação em mais de 40 países. Nosso propósito é acelerar a transição para uma sociedade mais sustentável, combinando conhecimento local e expertise internacional. Com mais de 19.000 especialistas, atuamos nos setores de infraestrutura, indústria, energia e digitalização, desenvolvendo soluções inovadoras e sustentáveis que geram valor para nossos clientes e para as futuras gerações.\n  \n  \n*Making Future*\n**Descrição da vaga**\nElaboração de desenhos de projetos civis de CONCRETO para obras industriais em plataformas 2D e 3D;\n  \n  \nDentre as atribuições, destacam-se:\n  \n  \n\n* Desenvolver modelos 3D em Revit;\n* Elaboração de desenhos de projeto básico e executivo 2D;\n* Elaboração de desenhos de forma e armação;\n* Elaboração de Planilhas de Quantidades;\n* Levantamento de campo;\n* Participação em reuniões internas e externas (cliente);\n* Apoio a outras disciplinas; entre outras atividades;\n\nEventualmente atuará em:\n  \n  \n\n* Viagens\n\n**Qualificações**\nFormação: Desenho Técnico Industrial ou edificações (Desejável)\n  \n  \n\n* Conhecimento das normas técnicas pertinentes\n* Experiência em projetos industriais\n* Inglês básico (intermediário desejável)\n* Pacote MS Office, com ênfase em MS Excel\n* Revit\n* AutoCAD\n\n**Informações adicionais**\n*At AFRY, we engineer change in everything we do. Change happens when brave ideas come together. When we collaborate, innovate technology, and embrace challenging points of view. That’s how we're making future. We are actively looking for qualified candidates to join our inclusive and diverse teams across the globe. Join us in accelerating the transition towards a sustainable future.*",
-      "search_term": "arquiteta",
+      "description": null,
+      "search_term": "assistente de arquitetura",
       "search_mode": "hybrid",
-      "validation": "Validada",
-      "validated_url": "https://www.linkedin.com/jobs/view/4473995762",
+      "validation": "Não validada",
+      "validated_url": null,
       "validation_detail": {
         "url": "https://www.linkedin.com/jobs/view/4473995762",
-        "status_code": 200,
+        "status_code": 429,
         "final_url": "https://www.linkedin.com/jobs/view/4473995762",
-        "result": "Validada"
-      }
-    },
-    {
-      "site": "linkedin",
-      "title": "Projetista de instalações Hidrossanitarias",
-      "company": "Proerg Engenharia e Projetos Prediais",
-      "location": "Belo Horizonte, Minas Gerais, Brazil",
-      "is_remote": false,
-      "job_type": null,
-      "job_level": null,
-      "date_posted": "2026-12-05",
-      "job_url": "https://www.linkedin.com/jobs/view/4496167614",
-      "job_url_direct": null,
-      "min_amount": null,
-      "max_amount": null,
-      "currency": null,
-      "interval": null,
-      "emails": null,
-      "description": null,
-      "search_term": "projetista de arquitetura",
-      "search_mode": "hybrid",
-      "validation": "Validada",
-      "validated_url": "https://www.linkedin.com/jobs/view/4496167614",
-      "validation_detail": {
-        "url": "https://www.linkedin.com/jobs/view/4496167614",
-        "status_code": 200,
-        "final_url": "https://www.linkedin.com/jobs/view/4496167614",
-        "result": "Validada"
+        "result": "Não validada"
       }
     },
     {
@@ -344,15 +349,15 @@
       "interval": null,
       "emails": null,
       "description": null,
-      "search_term": "projetista de arquitetura",
+      "search_term": "assistente de arquitetura",
       "search_mode": "hybrid",
-      "validation": "Não validada",
-      "validated_url": null,
+      "validation": "Validada",
+      "validated_url": "https://www.linkedin.com/jobs/view/4498548249",
       "validation_detail": {
         "url": "https://www.linkedin.com/jobs/view/4498548249",
-        "status_code": 429,
+        "status_code": 200,
         "final_url": "https://www.linkedin.com/jobs/view/4498548249",
-        "result": "Não validada"
+        "result": "Validada"
       }
     },
     {
@@ -361,8 +366,8 @@
       "company": "G Mining Services / G Services Miniers",
       "location": "Belo Horizonte, Minas Gerais, Brazil",
       "is_remote": false,
-      "job_type": null,
-      "job_level": null,
+      "job_type": "fulltime",
+      "job_level": "entry level",
       "date_posted": "2026-12-04",
       "job_url": "https://www.linkedin.com/jobs/view/4495051385",
       "job_url_direct": null,
@@ -371,8 +376,8 @@
       "currency": null,
       "interval": null,
       "emails": null,
-      "description": null,
-      "search_term": "projetista de arquitetura",
+      "description": "A G Mining Services é uma empresa multidisciplinar que oferece serviços profissionais no setor de mineração, para projetos de mineração subterrânea e a céu aberto, em metais preciosos, básicos ou industriais. A G Mining é uma das mais importantes empresas de consultoria em engenharia de minas no Canadá, e está entre as principais empresas de renome em projetos internacionais.\n  \n  \nA G Mining Services está em processo de expansão e consolidação no Brasil. Após o sucesso do projeto da Mina de Tocantinzinho, a empresa abriu seu escritório no país, permitindo uma atuação mais próxima aos talentos locais e fortalecendo sua participação em futuros projetos, tanto no Brasil quanto no exterior.\n  \n  \nA G Mining Services é uma empresa familiar que valoriza sua força de trabalho, promovendo o desenvolvimento profissional e individual com oportunidades únicas de carreira, incentivando a colaboração e oferecendo uma variedade de desafios estimulantes, tudo dentro de um ambiente de trabalho acolhedor, seguro e inclusivo.\n  \n  \nPara Prosseguir o Seu Desenvolvimento, a G Mining Está à Procura De Uma Pessoa Dinâmica e Motivada Para Ocupar o Cargo De\n  \n  \n****Projetista de Terraplenagem****\nSob a Supervisão Do Coordenador De Projetistas, Em Conjunto Com Os Engenheiros De Terraplenagem, O(a) Projetista De Terraplenagem Será Responsável Pelas Seguintes Atividades e Deverá Apresentar o Perfil Descrito Abaixo\n  \n  \n\n* Elaborar desenhos relacionados à infraestrutura viária, terraplenagem e drenagem, incluindo detalhes técnicos.\n* Apoiar a equipe de projetistas em outras disciplinas, quando necessário.\n* Garantir que os desenhos estejam em conformidade com as normas e os padrões da empresa.\n* Garantir que os desenhos sejam desenvolvidos de forma a facilitar a execução do projeto e propor alterações, quando necessário.\n* Manter todos os desenhos atualizados e assegurar o gerenciamento eficaz das revisões e alterações técnicas.\n* Garantir que os desenhos e documentos estejam em conformidade com os procedimentos de arquivamento da empresa.\n* Executar outras atividades relacionadas ao cargo.\n\n****Requisitos****\n\n* Certificação em desenho técnico de edificações ou industrial.\n* Conhecimento avançado em Civil 3D, AutoCAD e Revit (diferencial).\n* Bom conhecimento dos softwares de escritório mais utilizados.\n* Experiência na construção de projetos de mineração é desejável.\n* Proficiência em inglês (falado e escrito); conhecimento em francês será considerado um diferencial.\n\n****Habilidades desejadas****\n\n* Boas habilidades de análise, síntese, resolução de problemas e comunicação.\n* Capacidade de trabalhar em equipe.\n* Boa capacidade de organização.\n* Autonomia.\n* Grande capacidade de adaptação.\n\n****Informações adicionais****\n\n* O cargo será exercido no escritório da G Mining Services em Belo Horizonte.\n* Possibilidade de trabalho em regime híbrido.",
+      "search_term": "assistente de arquitetura",
       "search_mode": "hybrid",
       "validation": "Validada",
       "validated_url": "https://www.linkedin.com/jobs/view/4495051385",
@@ -428,7 +433,7 @@
       "interval": null,
       "emails": null,
       "description": null,
-      "search_term": "desenhista",
+      "search_term": "cadista",
       "search_mode": "hybrid",
       "validation": "Validada",
       "validated_url": "https://www.linkedin.com/jobs/view/4495408383",
@@ -436,34 +441,6 @@
         "url": "https://www.linkedin.com/jobs/view/4495408383",
         "status_code": 200,
         "final_url": "https://www.linkedin.com/jobs/view/4495408383",
-        "result": "Validada"
-      }
-    },
-    {
-      "site": "linkedin",
-      "title": "Desenhista Projetista Jr",
-      "company": "Metso",
-      "location": "Nova Lima, Minas Gerais, Brazil",
-      "is_remote": false,
-      "job_type": null,
-      "job_level": null,
-      "date_posted": "2026-11-30",
-      "job_url": "https://www.linkedin.com/jobs/view/4494966682",
-      "job_url_direct": null,
-      "min_amount": null,
-      "max_amount": null,
-      "currency": null,
-      "interval": null,
-      "emails": null,
-      "description": null,
-      "search_term": "desenhista",
-      "search_mode": "hybrid",
-      "validation": "Validada",
-      "validated_url": "https://www.linkedin.com/jobs/view/4494966682",
-      "validation_detail": {
-        "url": "https://www.linkedin.com/jobs/view/4494966682",
-        "status_code": 200,
-        "final_url": "https://www.linkedin.com/jobs/view/4494966682",
         "result": "Validada"
       }
     },
