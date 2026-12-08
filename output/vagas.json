@@ -1,31 +1,66 @@
 {
-  "generated_at": "2026-12-07T22:31:01+00:00",
+  "generated_at": "2026-12-08T05:36:49+00:00",
   "hours_old": 168,
   "sites": {
     "linkedin": {
-      "ok_queries": 6,
-      "failed_queries": 8,
-      "raw_results": 110,
+      "ok_queries": 2,
+      "failed_queries": 12,
+      "raw_results": 40,
       "errors": [
         "analista de arquitetura (hybrid): response status code 429 (blocked: use a proxy)",
+        "analista de arquitetura (remote): response status code 429 (blocked: use a proxy)",
+        "arquiteta (hybrid): response status code 429 (blocked: use a proxy)",
         "arquiteta (remote): response status code 429 (blocked: use a proxy)",
         "arquiteto (hybrid): response status code 429 (blocked: use a proxy)",
-        "projetista de arquitetura (hybrid): response status code 429 (blocked: use a proxy)",
+        "projetista de arquitetura (remote): response status code 429 (blocked: use a proxy)",
         "assistente de arquitetura (hybrid): response status code 429 (blocked: use a proxy)",
         "assistente de arquitetura (remote): response status code 429 (blocked: use a proxy)",
         "cadista (hybrid): response status code 429 (blocked: use a proxy)",
-        "desenhista (hybrid): response status code 429 (blocked: use a proxy)"
+        "cadista (remote): response status code 429 (blocked: use a proxy)",
+        "desenhista (hybrid): response status code 429 (blocked: use a proxy)",
+        "desenhista (remote): response status code 429 (blocked: use a proxy)"
       ]
     },
     "indeed": {
       "ok_queries": 14,
       "failed_queries": 0,
-      "raw_results": 69,
+      "raw_results": 77,
       "errors": []
     }
   },
-  "total_jobs": 13,
+  "total_jobs": 15,
   "jobs": [
+    {
+      "site": "indeed",
+      "title": "ANALISTA DE ARQUITETURA III",
+      "company": "Lojas Renner",
+      "location": "Itapecerica da Serra, SP, Brazil",
+      "is_remote": false,
+      "job_type": null,
+      "job_level": null,
+      "date_posted": "2026-12-08",
+      "job_url": "https://br.indeed.com/viewjob?jk=90ff268c8769c86e",
+      "job_url_direct": "https://renner.gupy.io/job/eyJqb2JJZCI6MTI5OTU1NDcsInNvdXJjZSI6ImluZGVlZCJ9?jobBoardSource=indeed",
+      "min_amount": null,
+      "max_amount": null,
+      "currency": null,
+      "interval": null,
+      "emails": null,
+      "description": "Quer contribuir com o Ecossistema das Lojas Renner S.A.? Olha o que essa oportunidade desenvolverá no dia a dia:\n\nEstamos em busca de um(a) **Arquiteto(a) Sênior de Projetos e Obras** para integrar o time de Arquitetura, atuando no planejamento, desenvolvimento, coordenação e acompanhamento de projetos arquitetônicos e obras das marcas **Ashua, Camicado e Youcom**.\n\nEsta posição terá papel estratégico na condução de projetos de expansão e reformas de lojas, garantindo a aplicação dos conceitos arquitetônicos, padronização, qualidade das entregas, eficiência operacional e cumprimento dos cronogramas estabelecidos.\n\nBuscamos um profissional com visão técnica ampla, forte capacidade de gestão, experiência em projetos de varejo e habilidade para atuar em um ambiente dinâmico, com múltiplos projetos simultaneamente e interface constante com áreas internas e parceiros externos.\n\n  \n  \n  \n**Responsabilidades e atribuições**  \n\n* Desenvolver estudos preliminares e projetos arquitetônicos para lojas novas e reformas, assegurando a aderência aos conceitos e padrões da companhia.\n* Coordenar escritórios de arquitetura e projetistas terceirizados durante todas as etapas dos projetos.\n* Realizar compatibilização de projetos complementares e técnicos.\n* Acompanhar a execução das obras, monitorando cronogramas, qualidade, custos e cumprimento de escopo.\n* Realizar visitas técnicas em obras em andamento.\n* Analisar tecnicamente soluções e propor melhorias durante a execução dos projetos.\n* Atuar no relacionamento e gestão de fornecedores, projetistas, prestadores de serviço e gerenciadoras.\n* Conduzir negociações e avaliações técnicas para desenvolvimento e manutenção da base de parceiros.\n* Liderar tecnicamente projetos e obras de maior porte e complexidade, com autonomia para tomada de decisões.\n* Elaborar análises técnicas, recomendações e alternativas de solução para suporte à liderança.\n* Atuar na revisão de escopos, contratos, orçamento, cronogramas e indicadores de desempenho das obras.\n* Garantir a integração das premissas das áreas de Visual Merchandising, Marketing, TI e Operações nos projetos.\n* Propor inovações, melhorias de processos, padronizações e soluções tecnológicas visando ganho de eficiência e qualidade nas entregas.\n* Acompanhar e controlar indicadores físicos e financeiros dos projetos e obras.\n\n  \n  \n  \n  \n**Requisitos e qualificações**\n\n#### **Requisitos :**\n\n* Formação superior completa em **Arquitetura e Urbanismo** ou **Engenharia Civil**.\n* Experiência sólida em projetos arquitetônicos e execução de obras, preferencialmente no segmento de varejo.\n* Experiência em compatibilização de projetos complementares e técnicos.\n* Domínio avançado de **AutoCAD** e **Revit**.\n* Conhecimento em gestão de projetos, obras, cronogramas, orçamentos e controle físico-financeiro.\n* Conhecimento de normas técnicas aplicáveis à construção civil.\n* Experiência em gestão de fornecedores e prestadores de serviços.\n* Vivência em ambientes com múltiplos projetos simultâneos e prazos desafiadores.\n\n#### **Desejável :**\n\n* Pós-graduação ou especialização em Gerenciamento de Projetos e Obras.\n* Experiência em projetos de conceito para arquitetura de varejo.\n* Experiência com obras comerciais, reformas de lojas em operação, expansão de unidades e projetos estratégicos de varejo.\n* Conhecimento em ferramentas e metodologias BIM.\n* Conhecimento em ferramentas de renderização.\n* Experiência superior a cinco anos em projetos arquitetônicos e gestão de obras.\n\n  \n  \n  \n  \n**Informações adicionais**\n\n**Fique por dentro dos nossos benefícios!**\n\n* Consulte elegibilidade do seu cargo.\n\nPara facilitar o seu dia a dia:\n\n* Vale-Transporte e/ou Fretado para vagas dos nossos CDs\\*;\n* Vale-Refeição/Alimentação;\n* Vale-Cesta de Natal;\n* Auxílio Home Office (para contratos de trabalho híbrido ou remoto)\\*;\n* Cartão de crédito multicompras;\n* Desconto de Colaborador nas nossas lojas.\n\nPara sua saúde e bem-estar:\n\n* Assistência Médica;\n* Dr. Be (telemedicina, telepsicologia, coaching nutricional e coaching esportivo);\n* Wellhub (Gympass);\n* Programas e Campanhas desenvolvidos para promover o autocuidado da saúde e bem-estar dos nossos colaboradores e seus familiares.\n\nPara sua flexibilidade e rotina:\n\n* Metodologia Balance aplicada junto a liderança e time fortalecendo a comunicação e reconhecimento, bem-estar e estilo de trabalho/ferramentas.\n\nConheça nossa SER (Associação dos Colaboradores Renner S.A.) que dá acesso à mais benefícios:\n\n* Plano odontológico;\n* Univers - desconto nas farmácias Raia e Drogasil;\n* Convênio de saúde para Pets;\n* Assessoria de Corrida;\n* Desconto em universidades, escolas, cursos de idioma e profissionalizantes;\n* Ingressos de cinemas, parques e muito mais.\n\nPessoas com deficiência são bem-vindas em todas as nossas oportunidades.\n\nO que é que te encanta?\n\n  \n\nMuito além da maior varejista de moda do país, somos um Ecossistema no qual criamos o futuro, inovamos e solucionamos diferentes desafios. Todos os dias aprendemos algo novo, desenvolvemos habilidades e aprimoramos talentos.\n\nAqui, temos o sentimento de pertencimento, respeitamos o diverso e trabalhamos em um ambiente no qual cuidamos e somos cuidados. Nossa consciência ambiental e social está presente em todas as ações, pois temos compromisso claro com os colaboradores, clientes e fornecedores.\n\nSe o que te encanta é poder aprender, compartilhar e ensinar. Se o que te encanta é o respeito, a diversidade e a inclusão. Seu lugar é aqui.\n\nJunte-se ao time de 24 mil colaboradores que estão reunidos para encantar ao lado das marcas Renner, Camicado, Youcom, Ashua e Realize.\n\nE aí, vem fazer moda responsável com a gente?\n\n  \n\n#OQueTeEncantaNosEncanta",
+      "search_term": "analista de arquitetura",
+      "search_mode": "remote",
+      "validation": "Validada",
+      "validated_url": "https://renner.gupy.io/job/eyJqb2JJZCI6MTI5OTU1NDcsInNvdXJjZSI6ImluZGVlZCJ9?jobBoardSource=indeed",
+      "validation_detail": {
+        "url": "https://renner.gupy.io/job/eyJqb2JJZCI6MTI5OTU1NDcsInNvdXJjZSI6ImluZGVlZCJ9?jobBoardSource=indeed",
+        "status_code": 200,
+        "final_url": "https://renner.gupy.io/job/eyJqb2JJZCI6MTI5OTU1NDcsInNvdXJjZSI6ImluZGVlZCJ9?jobBoardSource=indeed",
+        "result": "Validada",
+        "status_hints": [
+          "status=published"
+        ]
+      }
+    },
     {
       "site": "indeed",
       "title": "ARQUITETO DE PLATAFORMA SERVICENOW (Decision)",
@@ -35,22 +70,22 @@
       "job_type": "fulltime",
       "job_level": null,
       "date_posted": "2026-12-05",
-      "job_url": "https://br.indeed.com/viewjob?jk=59524858128064cf",
-      "job_url_direct": "https://www.jobbol.com.br/vaga/222591-arquiteto-de-plataforma-servicenow?cidade=2163",
+      "job_url": "https://br.indeed.com/viewjob?jk=50183de233d768a1",
+      "job_url_direct": "https://www.jobbol.com.br/vaga/222591-arquiteto-de-plataforma-servicenow?cidade=1597",
       "min_amount": null,
       "max_amount": null,
       "currency": null,
       "interval": null,
       "emails": null,
-      "description": "Consultoria de recursos humanos especializada em TI busca profissional Arquiteto de Plataforma ServiceNow em Salvador.\n\nA Decision é uma empresa fundada em 1999, especializada em soluções de Gestão de Recursos Humanos, Tecnologia da Informação, projetos e consultoria. Seu portfólio inclui serviços de outsourcing, hunting, BPO e backoffice, atendendo empresas de diferentes segmentos. Possui escritórios em São Paulo, Campinas, Rio de Janeiro, Curitiba e Porto Alegre.\n\n**Responsabilidades:**\n\nAtuar como referência de arquitetura ServiceNow em ambientes enterprise. Definir estratégias, roadmaps e padrões arquiteturais para a plataforma. Liderar revisões de arquitetura e iniciativas de governança. Apoiar a evolução de CMDB, CSDM, Service Modeling e governança de dados. Avaliar a saúde da plataforma, escalabilidade, manutenção e preparação para upgrades. Identificar dívidas técnicas e customizações excessivas, propondo estratégias sustentáveis de evolução. Definir estratégias de integração, APIs, upgrades e releases. Apoiar iniciativas de automação, Now Assist, Generative AI, Agentic AI e governança de IA. Apresentar estratégias e roadmaps para stakeholders e lideranças seniores.\n\nEnsino superior completo Necessário experiência\n  \n**Remuneração e Benefícios:**\n\n* Salário: Faixa salarial será informada na entrevista.\n* Benefícios a combinar\n\n**Informações adicionais:**\n\n* #VagaUrgente\n* Contrato: Home Office - Modalidade 100% remota.\n* Período: Tempo Integral\n* Jornada: A combinar",
+      "description": "Consultoria de recursos humanos especializada em TI busca profissional Arquiteto de Plataforma ServiceNow em Recife.\n\nA Decision é uma empresa fundada em 1999, especializada em soluções de Gestão de Recursos Humanos, Tecnologia da Informação, projetos e consultoria. Seu portfólio inclui serviços de outsourcing, hunting, BPO e backoffice, atendendo empresas de diferentes segmentos. Possui escritórios em São Paulo, Campinas, Rio de Janeiro, Curitiba e Porto Alegre.\n\n**Responsabilidades:**\n\nAtuar como referência de arquitetura ServiceNow em ambientes enterprise. Definir estratégias, roadmaps e padrões arquiteturais para a plataforma. Liderar revisões de arquitetura e iniciativas de governança. Apoiar a evolução de CMDB, CSDM, Service Modeling e governança de dados. Avaliar a saúde da plataforma, escalabilidade, manutenção e preparação para upgrades. Identificar dívidas técnicas e customizações excessivas, propondo estratégias sustentáveis de evolução. Definir estratégias de integração, APIs, upgrades e releases. Apoiar iniciativas de automação, Now Assist, Generative AI, Agentic AI e governança de IA. Apresentar estratégias e roadmaps para stakeholders e lideranças seniores.\n\nEnsino superior completo Necessário experiência\n  \n**Remuneração e Benefícios:**\n\n* Salário: Faixa salarial será informada na entrevista.\n* Benefícios a combinar\n\n**Informações adicionais:**\n\n* #VagaUrgente\n* Contrato: Home Office - Modalidade 100% remota.\n* Período: Tempo Integral\n* Jornada: A combinar",
       "search_term": "arquiteta",
       "search_mode": "remote",
       "validation": "Validada",
-      "validated_url": "https://www.jobbol.com.br/vaga/222591-arquiteto-de-plataforma-servicenow?cidade=2163",
+      "validated_url": "https://www.jobbol.com.br/vaga/222591-arquiteto-de-plataforma-servicenow?cidade=1597",
       "validation_detail": {
-        "url": "https://www.jobbol.com.br/vaga/222591-arquiteto-de-plataforma-servicenow?cidade=2163",
+        "url": "https://www.jobbol.com.br/vaga/222591-arquiteto-de-plataforma-servicenow?cidade=1597",
         "status_code": 200,
-        "final_url": "https://www.jobbol.com.br/vaga/222591-arquiteto-de-plataforma-servicenow?cidade=2163",
+        "final_url": "https://www.jobbol.com.br/vaga/222591-arquiteto-de-plataforma-servicenow?cidade=1597",
         "result": "Validada"
       }
     },
@@ -84,34 +119,6 @@
     },
     {
       "site": "indeed",
-      "title": "Desenhista de AutoCAD (2D)",
-      "company": "PADRAO APOIO ADMINISTRATIVO E CONSULTORIA EMPRESARIAL LTDA",
-      "location": "Belo Horizonte, MG, Brazil",
-      "is_remote": false,
-      "job_type": null,
-      "job_level": null,
-      "date_posted": "2026-12-04",
-      "job_url": "https://br.indeed.com/viewjob?jk=1bb2e1af6fd3993a",
-      "job_url_direct": "https://padraoconsultoriarh.pandape.com.br/Detail/4000287?ov=5&xtor=AL-366332663",
-      "min_amount": 2500.0,
-      "max_amount": 2500.0,
-      "currency": "BRL",
-      "interval": "monthly",
-      "emails": null,
-      "description": "Empresa do ramo de Construção localizada no bairro Padre Eustáquio contrata Desenhista de AutoCAD (2D).\n\n**Resumo da vaga:** Profissional para atuar na elaboração de desenhos técnicos 2D de pisos industriais no AutoCAD, no apoio administrativo e organizacional da área comercial (propostas, planilhas e rotinas), e na gestão de compras e controle de materiais para execução das obras — atuando diretamente no relacionamento com fornecedores e como ponte entre fornecedores e clientes.\n\n**Principais Responsabilidades**\n\n**Desenho Técnico em AutoCAD (2D):**\n\n* Elaborar, ajustar e detalhar plantas e layouts 2D de pisos industriais (paginação de juntas, áreas, locação de elementos, cortes e detalhamentos conforme orientação técnica/engenharia).\n* Conferir medidas, cotas e camadas (layers), mantendo padrão de organização e legibilidade dos arquivos DWG e exportações em PDF.\n* Atualizar plantas conforme revisões de projeto, escopo ou medições.\n\n**Apoio Administrativo e Organização Comercial:**\n\n* Organizar o fluxo de demandas comerciais, prazos de retorno, cadastros e histórico de atendimentos/negociações.\n* Montar, formatar e revisar propostas comerciais com base nas diretrizes e parâmetros definidos pela equipe.\n* Criar, alimentar e manter planilhas de controle (orçamentos, acompanhamento de propostas, custos, cronogramas e indicadores).\n* Centralizar documentos, escopos, plantas recebidas de clientes e anexos necessários para o fechamento e abertura de obras.\n\n**Compras, Controle de Materiais e Interface Fornecedor–Cliente:**\n\n* Realizar cotações, compras e programação de entrega dos materiais necessários para a execução dos pisos de concreto (concreto usinado, fibras, telas, barras de transferência, selantes, insumos e afins).\n* Controlar quantitativos, pedidos, saldos, prazos de entrega e conferência de notas fiscais/faturamentos em planilhas dedicadas.\n* Gerenciar o relacionamento com fornecedores, acompanhando prazos, condições comerciais e logística de entrega nas obras.\n* Atuar como ponte entre fornecedores e clientes — alinhando cronogramas de entrega, janelas de descarga, faturamento direto (quando aplicável) e eventuais ajustes operacionais.\n\n**Requisitos e Qualificações**\n\n* Domínio prático de AutoCAD 2D (leitura, edição, cotagem, blocos, camadas, plotagem e organização de arquivos).\n* Boa familiaridade com planilhas eletrônicas (Excel ou Google Sheets — fórmulas básicas/intermediárias, filtros, tabelas e controle de quantitativos/custos).\n* Forte senso de organização, atenção a detalhes e capacidade de gerenciar múltiplas demandas e prazos simultâneos.\n* Boa comunicação verbal e escrita para negociar com fornecedores, alinhar entregas com clientes e redigir propostas com clareza.\n\n**Diferenciais**\n\n* Experiência prévia com projetos ou execução de pisos industriais de concreto, galpões ou construção civil.\n* Vivência nas áreas de compras/suprimentos, logística de obra ou apoio comercial.\n* Conhecimento dos insumos aplicados em pisos de concreto e leitura de projetos arquitetônicos/estruturais.\n\n**Remuneração, Horário e Benefícios**\n\n**Regime e Remuneração:** CLT (Carteira Assinada): R$ 2.500,00/mês ou PJ: R$ 3.400,00/mês\n\n**Horário de Trabalho:**\n\n* Segunda a quinta-feira: Trabalho presencial no escritório, das 08h00 às 16h30 (com 1 hora de intervalo para almoço).\n* Sexta-feira: Trabalho remoto (home office), das 08h00 às 16h30 (com 1 hora de intervalo para almoço).\n\n**Benefícios:** Vale transporte. Cesta básica. Almoço fornecido no escritório nos dias de trabalho presencial.\n\n  \n\nEscolaridade Mínima: Ensino Médio (2º Grau)",
-      "search_term": "desenhista",
-      "search_mode": "hybrid",
-      "validation": "Validada",
-      "validated_url": "https://padraoconsultoriarh.pandape.com.br/Detail/4000287?ov=5&xtor=AL-366332663",
-      "validation_detail": {
-        "url": "https://padraoconsultoriarh.pandape.com.br/Detail/4000287?ov=5&xtor=AL-366332663",
-        "status_code": 200,
-        "final_url": "https://padraoconsultoriarh.pandape.infojobs.com.br/Detail/4000287?ov=5&xtor=AL-366332663",
-        "result": "Validada"
-      }
-    },
-    {
-      "site": "indeed",
       "title": "Projetista CAD - Diversos benefícios",
       "company": "Caderno Nacional",
       "location": "Belo Horizonte, MG, Brazil",
@@ -139,6 +146,62 @@
       }
     },
     {
+      "site": "indeed",
+      "title": "Desenhista de AutoCAD (2D)",
+      "company": "PADRAO APOIO ADMINISTRATIVO E CONSULTORIA EMPRESARIAL LTDA",
+      "location": "Belo Horizonte, MG, Brazil",
+      "is_remote": false,
+      "job_type": null,
+      "job_level": null,
+      "date_posted": "2026-12-04",
+      "job_url": "https://br.indeed.com/viewjob?jk=1bb2e1af6fd3993a",
+      "job_url_direct": "https://padraoconsultoriarh.pandape.com.br/Detail/4000287?ov=5&xtor=AL-366332663",
+      "min_amount": 2500.0,
+      "max_amount": 2500.0,
+      "currency": "BRL",
+      "interval": "monthly",
+      "emails": null,
+      "description": "Empresa do ramo de Construção localizada no bairro Padre Eustáquio contrata Desenhista de AutoCAD (2D).\n\n**Resumo da vaga:** Profissional para atuar na elaboração de desenhos técnicos 2D de pisos industriais no AutoCAD, no apoio administrativo e organizacional da área comercial (propostas, planilhas e rotinas), e na gestão de compras e controle de materiais para execução das obras — atuando diretamente no relacionamento com fornecedores e como ponte entre fornecedores e clientes.\n\n**Principais Responsabilidades**\n\n**Desenho Técnico em AutoCAD (2D):**\n\n* Elaborar, ajustar e detalhar plantas e layouts 2D de pisos industriais (paginação de juntas, áreas, locação de elementos, cortes e detalhamentos conforme orientação técnica/engenharia).\n* Conferir medidas, cotas e camadas (layers), mantendo padrão de organização e legibilidade dos arquivos DWG e exportações em PDF.\n* Atualizar plantas conforme revisões de projeto, escopo ou medições.\n\n**Apoio Administrativo e Organização Comercial:**\n\n* Organizar o fluxo de demandas comerciais, prazos de retorno, cadastros e histórico de atendimentos/negociações.\n* Montar, formatar e revisar propostas comerciais com base nas diretrizes e parâmetros definidos pela equipe.\n* Criar, alimentar e manter planilhas de controle (orçamentos, acompanhamento de propostas, custos, cronogramas e indicadores).\n* Centralizar documentos, escopos, plantas recebidas de clientes e anexos necessários para o fechamento e abertura de obras.\n\n**Compras, Controle de Materiais e Interface Fornecedor–Cliente:**\n\n* Realizar cotações, compras e programação de entrega dos materiais necessários para a execução dos pisos de concreto (concreto usinado, fibras, telas, barras de transferência, selantes, insumos e afins).\n* Controlar quantitativos, pedidos, saldos, prazos de entrega e conferência de notas fiscais/faturamentos em planilhas dedicadas.\n* Gerenciar o relacionamento com fornecedores, acompanhando prazos, condições comerciais e logística de entrega nas obras.\n* Atuar como ponte entre fornecedores e clientes — alinhando cronogramas de entrega, janelas de descarga, faturamento direto (quando aplicável) e eventuais ajustes operacionais.\n\n**Requisitos e Qualificações**\n\n* Domínio prático de AutoCAD 2D (leitura, edição, cotagem, blocos, camadas, plotagem e organização de arquivos).\n* Boa familiaridade com planilhas eletrônicas (Excel ou Google Sheets — fórmulas básicas/intermediárias, filtros, tabelas e controle de quantitativos/custos).\n* Forte senso de organização, atenção a detalhes e capacidade de gerenciar múltiplas demandas e prazos simultâneos.\n* Boa comunicação verbal e escrita para negociar com fornecedores, alinhar entregas com clientes e redigir propostas com clareza.\n\n**Diferenciais**\n\n* Experiência prévia com projetos ou execução de pisos industriais de concreto, galpões ou construção civil.\n* Vivência nas áreas de compras/suprimentos, logística de obra ou apoio comercial.\n* Conhecimento dos insumos aplicados em pisos de concreto e leitura de projetos arquitetônicos/estruturais.\n\n**Remuneração, Horário e Benefícios**\n\n**Regime e Remuneração:** CLT (Carteira Assinada): R$ 2.500,00/mês ou PJ: R$ 3.400,00/mês\n\n**Horário de Trabalho:**\n\n* Segunda a quinta-feira: Trabalho presencial no escritório, das 08h00 às 16h30 (com 1 hora de intervalo para almoço).\n* Sexta-feira: Trabalho remoto (home office), das 08h00 às 16h30 (com 1 hora de intervalo para almoço).\n\n**Benefícios:** Vale transporte. Cesta básica. Almoço fornecido no escritório nos dias de trabalho presencial.\n\n  \n\nEscolaridade Mínima: Ensino Médio (2º Grau)",
+      "search_term": "desenhista",
+      "search_mode": "hybrid",
+      "validation": "Validada",
+      "validated_url": "https://padraoconsultoriarh.pandape.com.br/Detail/4000287?ov=5&xtor=AL-366332663",
+      "validation_detail": {
+        "url": "https://padraoconsultoriarh.pandape.com.br/Detail/4000287?ov=5&xtor=AL-366332663",
+        "status_code": 200,
+        "final_url": "https://padraoconsultoriarh.pandape.infojobs.com.br/Detail/4000287?ov=5&xtor=AL-366332663",
+        "result": "Validada"
+      }
+    },
+    {
+      "site": "linkedin",
+      "title": "Projetista - Filial Uberlandia",
+      "company": "Loja Elétrica Ltda.",
+      "location": "Belo Horizonte, Minas Gerais, Brazil",
+      "is_remote": false,
+      "job_type": null,
+      "job_level": null,
+      "date_posted": "2026-12-07",
+      "job_url": "https://www.linkedin.com/jobs/view/4499457662",
+      "job_url_direct": null,
+      "min_amount": null,
+      "max_amount": null,
+      "currency": null,
+      "interval": null,
+      "emails": null,
+      "description": null,
+      "search_term": "projetista de arquitetura",
+      "search_mode": "hybrid",
+      "validation": "Validada",
+      "validated_url": "https://www.linkedin.com/jobs/view/4499457662",
+      "validation_detail": {
+        "url": "https://www.linkedin.com/jobs/view/4499457662",
+        "status_code": 200,
+        "final_url": "https://www.linkedin.com/jobs/view/4499457662",
+        "result": "Validada"
+      }
+    },
+    {
       "site": "linkedin",
       "title": "Arquiteto de Plataforma ServiceNow",
       "company": "Jobbol",
@@ -155,43 +218,15 @@
       "interval": null,
       "emails": null,
       "description": null,
-      "search_term": "analista de arquitetura",
+      "search_term": "projetista de arquitetura",
       "search_mode": "hybrid",
-      "validation": "Não validada",
-      "validated_url": null,
+      "validation": "Validada",
+      "validated_url": "https://www.linkedin.com/jobs/view/4498863560",
       "validation_detail": {
         "url": "https://www.linkedin.com/jobs/view/4498863560",
-        "status_code": 429,
+        "status_code": 200,
         "final_url": "https://www.linkedin.com/jobs/view/4498863560",
-        "result": "Não validada"
-      }
-    },
-    {
-      "site": "linkedin",
-      "title": "Arquiteto(a) Júnior",
-      "company": "LCM Construção e Comércio S/A",
-      "location": "Belo Horizonte, Minas Gerais, Brazil",
-      "is_remote": false,
-      "job_type": null,
-      "job_level": null,
-      "date_posted": "2026-12-03",
-      "job_url": "https://www.linkedin.com/jobs/view/4495731993",
-      "job_url_direct": null,
-      "min_amount": null,
-      "max_amount": null,
-      "currency": null,
-      "interval": null,
-      "emails": null,
-      "description": null,
-      "search_term": "analista de arquitetura",
-      "search_mode": "hybrid",
-      "validation": "Não validada",
-      "validated_url": null,
-      "validation_detail": {
-        "url": "https://www.linkedin.com/jobs/view/4495731993",
-        "status_code": 429,
-        "final_url": "https://www.linkedin.com/jobs/view/4495731993",
-        "result": "Não validada"
+        "result": "Validada"
       }
     },
     {
@@ -211,7 +246,7 @@
       "interval": null,
       "emails": null,
       "description": null,
-      "search_term": "arquiteta",
+      "search_term": "projetista de arquitetura",
       "search_mode": "hybrid",
       "validation": "Validada",
       "validated_url": "https://www.linkedin.com/jobs/view/4495369300",
@@ -239,15 +274,43 @@
       "interval": null,
       "emails": null,
       "description": null,
-      "search_term": "arquiteta",
+      "search_term": "projetista de arquitetura",
       "search_mode": "hybrid",
-      "validation": "Validada",
-      "validated_url": "https://www.linkedin.com/jobs/view/4473995762",
+      "validation": "Não validada",
+      "validated_url": null,
       "validation_detail": {
         "url": "https://www.linkedin.com/jobs/view/4473995762",
-        "status_code": 200,
+        "status_code": 429,
         "final_url": "https://www.linkedin.com/jobs/view/4473995762",
-        "result": "Validada"
+        "result": "Não validada"
+      }
+    },
+    {
+      "site": "linkedin",
+      "title": "Arquiteto(a) Júnior",
+      "company": "LCM Construção e Comércio S/A",
+      "location": "Belo Horizonte, Minas Gerais, Brazil",
+      "is_remote": false,
+      "job_type": null,
+      "job_level": null,
+      "date_posted": "2026-12-03",
+      "job_url": "https://www.linkedin.com/jobs/view/4495731993",
+      "job_url_direct": null,
+      "min_amount": null,
+      "max_amount": null,
+      "currency": null,
+      "interval": null,
+      "emails": null,
+      "description": null,
+      "search_term": "projetista de arquitetura",
+      "search_mode": "hybrid",
+      "validation": "Não validada",
+      "validated_url": null,
+      "validation_detail": {
+        "url": "https://www.linkedin.com/jobs/view/4495731993",
+        "status_code": 429,
+        "final_url": "https://www.linkedin.com/jobs/view/4495731993",
+        "result": "Não validada"
       }
     },
     {
@@ -256,8 +319,8 @@
       "company": "Constance Calçados",
       "location": "Belo Horizonte, Minas Gerais, Brazil",
       "is_remote": false,
-      "job_type": "contract",
-      "job_level": "entry level",
+      "job_type": null,
+      "job_level": null,
       "date_posted": "2026-12-03",
       "job_url": "https://www.linkedin.com/jobs/view/4497350327",
       "job_url_direct": null,
@@ -266,16 +329,16 @@
       "currency": null,
       "interval": null,
       "emails": null,
-      "description": "**Descrição da vaga**\nResponsável pelo desenvolvimento de projetos arquitetônicos de novas lojas e reformas da franquia, assegurando a aplicação do padrão arquitetônico e da identidade visual da marca. Garantir qualidade técnica, inovação, agilidade e alinhamento com as necessidades dos franqueados e parceiros, com foco na expansão da rede e na potencialização dos resultados comerciais.\n  \n  \nPRÉ REQUISITO\n  \n  \nAutoCAD\n  \n  \nPacote Office\n  \n  \nConhecimento em BIM (desejável)\n  \n  \nSymbol\"> \\_Analisar levantamento arquitetônico de novas\n  \n  \nlojas e/ou reformas\n  \n  \n\\_Contato com shoppings para solicitação de\n  \n  \nmaterial técnico\n  \n  \n\\_Levantamento de dados juntos aos shoppings para\n  \n  \ndesenvolvimento dos projetos executivos;\n  \n  \n\\_Desenvolver 3D para validar o estudo de fachada;\n  \n  \n\\_Desenvolver os projetos executivos e\n  \n  \ndetalhamentos de novas lojas;\n  \n  \n\\_Desenvolver os projetos executivos de reforma e\n  \n  \ndetalhamentos para atualização do padrão;\n  \n  \n\\_Acompanhar e cobrar a validação dos projetos de\n  \n  \narquitetura e complementares com os shoppings;\n  \n  \n\\_Compatibilizar os projetos arquitetônicos com\n  \n  \ncomplementares;\n  \n  \n\\_Preencher diariamente a planilha de controle de\n  \n  \naprovação dos projetos, para que toda a equipe de implantação\n  \n  \npossa consultar e\n  \n  \nestar alinhada com os status dos projetos em andamento\n  \n  \n\\_Prestar suporte ao franqueado e ao responsável;\n  \n  \npela obra durante o processo de execução, assegurando o\n  \n  \ncumprimento do padrão\n  \n  \nda franqueadora;\n  \n  \n\\_Realizar reunião mensal de metas junto a equipe de arquitetura;\n  \n  \n**Requisitos**\n\n* Escolaridade Educação Superior completa - Educação Superior em Arquitetura\n* Experiência 2 anos - Experiência em projeto executivo de arquitetura, detalhamento de mobiliário e compatibilização de disciplinas complementares",
-      "search_term": "arquiteta",
+      "description": null,
+      "search_term": "projetista de arquitetura",
       "search_mode": "hybrid",
-      "validation": "Validada",
-      "validated_url": "https://www.linkedin.com/jobs/view/4497350327",
+      "validation": "Não validada",
+      "validated_url": null,
       "validation_detail": {
         "url": "https://www.linkedin.com/jobs/view/4497350327",
-        "status_code": 200,
+        "status_code": 429,
         "final_url": "https://www.linkedin.com/jobs/view/4497350327",
-        "result": "Validada"
+        "result": "Não validada"
       }
     },
     {
