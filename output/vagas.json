@@ -1,27 +1,24 @@
 {
-  "generated_at": "2026-12-12T02:10:46+00:00",
+  "generated_at": "2026-12-12T08:13:09+00:00",
   "hours_old": 168,
   "sites": {
     "linkedin": {
-      "ok_queries": 9,
-      "failed_queries": 5,
-      "raw_results": 135,
+      "ok_queries": 12,
+      "failed_queries": 2,
+      "raw_results": 180,
       "errors": [
-        "analista de arquitetura (hybrid): response status code 429 (blocked: use a proxy)",
-        "arquiteto (remote): response status code 429 (blocked: use a proxy)",
-        "cadista (hybrid): response status code 429 (blocked: use a proxy)",
-        "cadista (remote): response status code 429 (blocked: use a proxy)",
+        "arquiteta (remote): response status code 429 (blocked: use a proxy)",
         "desenhista (hybrid): response status code 429 (blocked: use a proxy)"
       ]
     },
     "indeed": {
       "ok_queries": 14,
       "failed_queries": 0,
-      "raw_results": 72,
+      "raw_results": 66,
       "errors": []
     }
   },
-  "total_jobs": 11,
+  "total_jobs": 14,
   "jobs": [
     {
       "site": "indeed",
@@ -175,8 +172,8 @@
       "company": "Arcadis",
       "location": "Belo Horizonte, Minas Gerais, Brazil",
       "is_remote": false,
-      "job_type": null,
-      "job_level": null,
+      "job_type": "fulltime",
+      "job_level": "not applicable",
       "date_posted": "2026-12-09",
       "job_url": "https://www.linkedin.com/jobs/view/4456942069",
       "job_url_direct": null,
@@ -185,16 +182,16 @@
       "currency": null,
       "interval": null,
       "emails": null,
-      "description": null,
+      "description": "Sobre a Arcadis:\n  \n  \nA Arcadis é a empresa líder mundial em soluções sustentáveis de design, engenharia e consultoria para ativos naturais e construídos. Somos mais de 34.000 pessoas, em mais de 30 países, dedicadas a melhorar a qualidade de vida. Todos têm um papel importante a desempenhar. Com o poder de muitas mentes curiosas, podemos resolver os desafios mais complexos do mundo e ter um impacto ainda maiores juntos.\n  \n  \n**Descrição da função:**\nAtuar no desenvolvimento de projetos de infraestrutura de transportes, com foco em empreendimentos rodoviários e ferroviários. O profissional participará de equipes multidisciplinares responsáveis pela elaboração de projetos de geometria, terraplenagem, drenagem, saneamento e infraestrutura civil, contribuindo para a entrega de soluções técnicas de alta qualidade. A posição exige forte capacidade de comunicação, colaboração entre áreas e interesse contínuo em aprendizado e desenvolvimento profissional.\n  \n  \n**Localização:**\nSão Paulo (SP), Belo Horizonte (MG) ou São Luís (MA).\n  \n  \n**Responsabilidades da função:**\n\n* Desenvolver e apoiar projetos de infraestrutura de transportes, incluindo rodovias e ferrovias.\n* Elaborar estudos e projetos de geometria viária, terraplenagem, drenagem e saneamento.\n* Participar da modelagem e detalhamento técnico utilizando ferramentas de engenharia.\n* Atuar em projetos de terraplenagem de platôs e movimentação de terra.\n* Trabalhar em conjunto com equipes multidisciplinares, garantindo integração entre as diversas disciplinas do projeto.\n* Produzir desenhos, relatórios técnicos e demais documentos de engenharia.\n* Participar de reuniões técnicas e colaborar com clientes, parceiros e equipes internas.\n* Buscar continuamente novos conhecimentos, metodologias e ferramentas aplicáveis aos projetos.\n\n**Qualificações e experiência:**\n**Formação**\n\n* Técnico em Edificações, Técnico em Estradas ou áreas correlatas; ou\n* Graduação em Engenharia Civil.\n\n**Conhecimentos Técnicos**\n\n* Experiência ou conhecimento em projetos de infraestrutura de transportes.\n* Conhecimento em projetos rodoviários e ferroviários.\n* Conhecimento em geometria viária, terraplenagem, drenagem e saneamento.\n* Experiência com movimentação de terra e terraplenagem de platôs será considerada um diferencial.\n\n**Ferramentas**\n\n* AutoCAD.\n* Civil 3D.\n* Conhecimento em modelagem e desenvolvimento de projetos de infraestrutura utilizando Civil 3D.\n\nPor que escolher a Arcadis?\n  \n  \nSó podemos alcançar nossos objetivos quando todos têm a capacidade de ser o melhor que podem ser. Acreditamos que a contribuição de todos é importante. É por isso que somos pioneiros em uma abordagem baseada em habilidades, onde você pode aproveitar suas experiências e conhecimento único para traçar seu caminho profissional e maximizar o impacto que podemos gerar juntos.\n  \n  \nVocê realizará um trabalho significativo e, não importa qual seja o cargo, ajudando a oferecer soluções sustentáveis para um planeta mais próspero. Faça sua marca, em sua carreira, colegas, clientes, vida e no mundo ao seu redor.\n  \n  \nJuntos, podemos criar um legado duradouro.\n  \n  \nNosso Compromisso com Igualdade, Diversidade, Inclusão e Pertencimento:\n  \n  \nQueremos que você possa trazer o melhor de si para o trabalho todos os dias, é por isso que levamos a igualdade e a inclusão a sério e nos responsabilizamos por nossas ações. Nossa ambição é ser um empregador de escolha e oferecer um ótimo ambiente de trabalho para todas as nossas pessoas.\n  \n  \nJunte-se à Arcadis. Crie um legado.",
       "search_term": "arquiteta",
       "search_mode": "hybrid",
-      "validation": "Validada",
-      "validated_url": "https://www.linkedin.com/jobs/view/4456942069",
+      "validation": "Não validada",
+      "validated_url": null,
       "validation_detail": {
         "url": "https://www.linkedin.com/jobs/view/4456942069",
-        "status_code": 200,
+        "status_code": 429,
         "final_url": "https://www.linkedin.com/jobs/view/4456942069",
-        "result": "Validada"
+        "result": "Não validada"
       }
     },
     {
@@ -203,8 +200,8 @@
       "company": "Loja Elétrica Ltda.",
       "location": "Belo Horizonte, Minas Gerais, Brazil",
       "is_remote": false,
-      "job_type": null,
-      "job_level": null,
+      "job_type": "fulltime",
+      "job_level": "entry level",
       "date_posted": "2026-12-08",
       "job_url": "https://www.linkedin.com/jobs/view/4496847988",
       "job_url_direct": null,
@@ -213,7 +210,7 @@
       "currency": null,
       "interval": null,
       "emails": null,
-      "description": null,
+      "description": "**DESCRIÇÃO**\nJunte-se a mais completa do Brasil!\n  \n  \nA Loja Elétrica é uma empresa mineira, líder no segmento de distribuição de materiais elétricos. Buscamos um Projetista que contribua com a evolução dos demais membros da equipe, compartilhando conhecimento e responsabilidades. Que seja proativo (a), com capacidade analítica e senso crítico para oferecer soluções de forma assertiva, com foco na qualidade de entrega de serviços ao cliente final!\n  \n  \n**O Que Você Vai Fazer**\nAtender os clientes e profissionais da área de projetos, prestando assessoria técnica no desenvolvimento de projetos luminotécnicos.\n  \n  \nRealizar a leitura de projetos e analisar as especificações técnicas, realizando os cálculos para definição da quantidade de luminárias necessárias, distribuindo-as na planta e detalhando o projeto para execução.\n  \n  \nRealizar visitas técnicas e comerciais a clientes.\n  \n  \nDirecionar a lista de produtos levantados no projeto aos responsáveis pela negociação da venda.\n  \n  \nApresentar os orçamentos aos clientes, solicitando as encomendas de materiais quando necessário e acompanhar o processo desde o pedido de compra até a entrega ao cliente.\n  \n  \nGerir a carteira de profissionais da área de projetos luminotécnicos.\n  \n  \nIndicar profissionais capacitados para a instalação de peças a clientes externos.\n  \n  \nRealizar cotações de orçamentos recebidos via sistema.\n  \n  \n**Modelo De Trabalho**\nPresencial\n  \n  \nCarga horária de 44 hs semanais.\n  \n  \nHorário: 08:30 às 17:300 de segunda-feira à sexta-feira e sábados de 12:00 às 16:00.\n  \n  \n**Formação**\nEnsino Superior completo em Arquitetura e Urbanismo ou Designer de Interiores.\n  \n  \nPacote Office\n  \n  \nAutocad\n  \n  \n**Oferecemos**\nAlimentação na empresa\n  \n  \nVale Transporte;\n  \n  \nPlano de Saúde SulAmérica;\n  \n  \nPlano Odontológico SulAmérica;\n  \n  \nConvênio com o Sesc;\n  \n  \nParceria com instituições de ensino;\n  \n  \nCompra especial com desconto em produtos comercializados pela empresa;\n  \n  \nConvênio Farmácia: Drogaria Araújo;\n  \n  \nSeguro de vida;\n  \n  \nOportunidade de crescimento;\n  \n  \nUniversidade Corporativa;\n  \n  \nCesta de Natal;\n  \n  \nBrinde aniversário;\n  \n  \nWellhub (Gympass);\n  \n  \n“Trabalhamos para promover a cultura inclusiva que busca a equidade e valoriza as diferenças”.\n  \n  \n\n* Local de trabalho: Belo Horizonte, MG\n* Regime de contratação de tipo: Efetivo – CLT\n* Jornada: Período Integral\n* Área e especialização profissional: Arquitetura, Decoração, Design - Projetista\n* Nível hierárquico: Analista\n\n**REQUISITOS**\nEscolaridade Mínima: Ensino Superior",
       "search_term": "arquiteta",
       "search_mode": "hybrid",
       "validation": "Validada",
@@ -259,8 +256,8 @@
       "company": "LBR Engenharia e Consultoria Ltda",
       "location": "Belo Horizonte, Minas Gerais, Brazil",
       "is_remote": false,
-      "job_type": "fulltime",
-      "job_level": "not applicable",
+      "job_type": null,
+      "job_level": null,
       "date_posted": "2026-12-10",
       "job_url": "https://www.linkedin.com/jobs/view/4499102165",
       "job_url_direct": null,
@@ -269,16 +266,16 @@
       "currency": null,
       "interval": null,
       "emails": null,
-      "description": "A LBR Engenharia e Consultoria, desde sua fundação, ocorrida em 1996, preza pela excelência, na prestação de serviços de engenharia consultiva, sempre buscando soluções inovadoras que garantam qualidade, eficiência, ética, respeito ambiental e satisfação não só de seus clientes, mas de todos os envolvidos. mas de todos os envolvidos.\n  \n  \nSe você deseja crescer profissionalmente em um ambiente dinâmico e desafiador, venha fazer parte do nosso time e contribuir para o sucesso da nossa empresa!\n  \n  \n**Responsabilidades e atribuições**\n\n* Realização de registros e medições;\n* Levantamento de quantitativos;\n* Verificação de conformidade dos serviços, condições de segurança e sinalização;\n* Apoio à coleta de informações para relatórios técnicos e de qualidade;\n* Revisões de desenhos em AutoCAD 2D, 3D.\n\n**Requisitos e qualificações**\n**Requisitos:**\n\n* Formação técnica em Edificações, Estradas, Transportes ou áreas correlatas;\n* Vivências em atividades técnicas de engenharia, preferencialmente em fiscalização, acompanhamento de obras ou controle de qualidade;\n* Domínio de desenhos técnicos, AutoCAD, ArcGIS e georreferenciamento;\n* Pacote Office;\n* CNH categoria B válida;\n* Disponibilidade para viagens.\n\n**Competências**\n\n* Organização;\n* Proatividade;\n* Facilidade e agilidade para resolver problemas;\n* Comunicação e escuta ativa.\n\n**Informações adicionais**\n**Local de trabalho**\n: Belo Horizonte - SP\n  \n  \n**Modelo de trabalho**\n: 100% Presencial\n  \n  \n**Horário:**\nSeg a Sexta das 08h30 às 17h30\n  \n  \nO que oferecemos:\n  \n  \n🍽️Vale-refeição;\n  \n  \n🩺Assistência médica (opcional);\n  \n  \n🦷Assistência odontológica (opcional);\n  \n  \n🚍Carro da empresa;\n  \n  \n🏥Seguro de Vida;\n  \n  \n💪🏻Total Pass;\n  \n  \n🏖️ Convênio Sesc;\n  \n  \n💰PLR – Conforme tabela do Sindicato;\n  \n  \n🫂 Oriente-me (plataforma de saúde mental);\n  \n  \n🛍️ Clube de Vantagens (Descontos em E-commerce, Educação, Serviços).",
+      "description": null,
       "search_term": "assistente de arquitetura",
       "search_mode": "hybrid",
-      "validation": "Não validada",
-      "validated_url": null,
+      "validation": "Validada",
+      "validated_url": "https://www.linkedin.com/jobs/view/4499102165",
       "validation_detail": {
         "url": "https://www.linkedin.com/jobs/view/4499102165",
-        "status_code": 429,
+        "status_code": 200,
         "final_url": "https://www.linkedin.com/jobs/view/4499102165",
-        "result": "Não validada"
+        "result": "Validada"
       }
     },
     {
@@ -306,6 +303,90 @@
         "url": "https://www.linkedin.com/jobs/view/3994760663",
         "status_code": 200,
         "final_url": "https://www.linkedin.com/jobs/view/3994760663",
+        "result": "Validada"
+      }
+    },
+    {
+      "site": "linkedin",
+      "title": "Projetista de Infraestrutura Pleno",
+      "company": "Belgo Arames",
+      "location": "Contagem, Minas Gerais, Brazil",
+      "is_remote": false,
+      "job_type": "fulltime",
+      "job_level": "mid-senior level",
+      "date_posted": "2026-12-09",
+      "job_url": "https://www.linkedin.com/jobs/view/4500440000",
+      "job_url_direct": null,
+      "min_amount": null,
+      "max_amount": null,
+      "currency": null,
+      "interval": null,
+      "emails": null,
+      "description": "Aqui, são as pessoas que estão no centro da nossa estratégia. Com profissionais talentosos, responsáveis e comprometidos criamos produtos e soluções que impactam cada canto do país, geram resultados e proporcionam uma vida melhor.\n\nVenha construir a indústria do futuro em um ambiente inovador, íntegro e inclusivo, onde o respeito é um valor inegociável e você pode ser quem você é.\n\n**Responsabilidades e atribuições**\n\n* Elaborar e detalhar, com autonomia, projetos de infraestrutura industrial: plantas de tubulação, isométricos, listas de materiais e desenhos de referência para a execução civil;\n* Dimensionar tubulações, sistemas de bombeamento, despoeiramento e utilidades, submetendo os cálculos à validação do engenheiro responsável;\n* Desenvolver estudos de layout, estimativas de custo e cronogramas para subsidiar a decisão de viabilidade do cliente interno, em conjunto com o engenheiro responsável;\n* Elaborar projetos conceituais conforme as normas nacionais, internacionais e os padrões internos da Bekaert;\n* Redigir especificações técnicas de fornecimento para a área de Compras e apoiar a análise técnica das propostas;\n* Realizar levantamentos de campo de máquinas e equipamentos e acompanhar a instalação e o comissionamento quando necessário;\n* Propor e participar de análises de risco para adequação dos projetos à legislação vigente (incluindo NR-12) e aos procedimentos internos;\n* Gerenciar as revisões e a documentação dos projetos junto ao arquivo técnico da Belgo.\n\n**Requisitos obrigatórios**\n\n* Ensino superior completo em Engenharia Mecânica, Tecnologia em Mecatrônica ou similar\n* Experiência comprovada em projetos industriais de tubulação, utilidades ou instalação de máquinas\n* AutoCAD (avançado) e Plant 3D, incluindo a geração de isométricos\n* Dimensionamento de tubulações, bombas e equipamentos de utilidades\n* Leitura e interpretação de desenhos mecânicos, hidráulicos e pneumáticos\n* Gestão de documentação técnica em PDM\n* Pacote Microsoft Office (Excel intermediário)\n* Inglês técnico para leitura de normas, manuais e padrões do grupo\n* CNH categoria B, em função das viagens",
+      "search_term": "cadista",
+      "search_mode": "hybrid",
+      "validation": "Validada",
+      "validated_url": "https://www.linkedin.com/jobs/view/4500440000",
+      "validation_detail": {
+        "url": "https://www.linkedin.com/jobs/view/4500440000",
+        "status_code": 200,
+        "final_url": "https://www.linkedin.com/jobs/view/4500440000",
+        "result": "Validada"
+      }
+    },
+    {
+      "site": "linkedin",
+      "title": "BR- Piping Designer | (Projetista de Tubulação )",
+      "company": "Hatch",
+      "location": "Belo Horizonte, Minas Gerais, Brazil",
+      "is_remote": false,
+      "job_type": null,
+      "job_level": null,
+      "date_posted": "2026-12-08",
+      "job_url": "https://www.linkedin.com/jobs/view/4490161549",
+      "job_url_direct": null,
+      "min_amount": null,
+      "max_amount": null,
+      "currency": null,
+      "interval": null,
+      "emails": null,
+      "description": null,
+      "search_term": "cadista",
+      "search_mode": "hybrid",
+      "validation": "Não validada",
+      "validated_url": null,
+      "validation_detail": {
+        "url": "https://www.linkedin.com/jobs/view/4490161549",
+        "status_code": 429,
+        "final_url": "https://www.linkedin.com/jobs/view/4490161549",
+        "result": "Não validada"
+      }
+    },
+    {
+      "site": "linkedin",
+      "title": "Projetista Sênior de Tubulação",
+      "company": "G Mining Services / G Services Miniers",
+      "location": "Belo Horizonte, Minas Gerais, Brazil",
+      "is_remote": false,
+      "job_type": null,
+      "job_level": null,
+      "date_posted": "2026-12-07",
+      "job_url": "https://www.linkedin.com/jobs/view/4498647147",
+      "job_url_direct": null,
+      "min_amount": null,
+      "max_amount": null,
+      "currency": null,
+      "interval": null,
+      "emails": null,
+      "description": null,
+      "search_term": "cadista",
+      "search_mode": "hybrid",
+      "validation": "Validada",
+      "validated_url": "https://www.linkedin.com/jobs/view/4498647147",
+      "validation_detail": {
+        "url": "https://www.linkedin.com/jobs/view/4498647147",
+        "status_code": 200,
+        "final_url": "https://www.linkedin.com/jobs/view/4498647147",
         "result": "Validada"
       }
     },
