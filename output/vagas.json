@@ -1,23 +1,27 @@
 {
-  "generated_at": "2026-12-14T00:22:54+00:00",
+  "generated_at": "2026-12-14T06:44:58+00:00",
   "hours_old": 168,
   "sites": {
     "linkedin": {
-      "ok_queries": 9,
-      "failed_queries": 5,
-      "raw_results": 145,
+      "ok_queries": 5,
+      "failed_queries": 9,
+      "raw_results": 95,
       "errors": [
         "analista de arquitetura (hybrid): response status code 429 (blocked: use a proxy)",
+        "analista de arquitetura (remote): response status code 429 (blocked: use a proxy)",
+        "arquiteta (hybrid): response status code 429 (blocked: use a proxy)",
+        "arquiteto (hybrid): response status code 429 (blocked: use a proxy)",
         "arquiteto (remote): response status code 429 (blocked: use a proxy)",
         "assistente de arquitetura (hybrid): response status code 429 (blocked: use a proxy)",
         "cadista (hybrid): response status code 429 (blocked: use a proxy)",
-        "desenhista (hybrid): response status code 429 (blocked: use a proxy)"
+        "desenhista (hybrid): response status code 429 (blocked: use a proxy)",
+        "desenhista (remote): response status code 429 (blocked: use a proxy)"
       ]
     },
     "indeed": {
       "ok_queries": 14,
       "failed_queries": 0,
-      "raw_results": 71,
+      "raw_results": 76,
       "errors": []
     }
   },
@@ -186,7 +190,7 @@
       "interval": null,
       "emails": null,
       "description": null,
-      "search_term": "arquiteta",
+      "search_term": "projetista de arquitetura",
       "search_mode": "hybrid",
       "validation": "Validada",
       "validated_url": "https://www.linkedin.com/jobs/view/4456942069",
@@ -203,8 +207,8 @@
       "company": "Loja Elétrica Ltda.",
       "location": "Belo Horizonte, Minas Gerais, Brazil",
       "is_remote": false,
-      "job_type": null,
-      "job_level": null,
+      "job_type": "fulltime",
+      "job_level": "entry level",
       "date_posted": "2026-12-08",
       "job_url": "https://www.linkedin.com/jobs/view/4496847988",
       "job_url_direct": null,
@@ -213,8 +217,8 @@
       "currency": null,
       "interval": null,
       "emails": null,
-      "description": null,
-      "search_term": "arquiteta",
+      "description": "**DESCRIÇÃO**\nJunte-se a mais completa do Brasil!\n  \n  \nA Loja Elétrica é uma empresa mineira, líder no segmento de distribuição de materiais elétricos. Buscamos um Projetista que contribua com a evolução dos demais membros da equipe, compartilhando conhecimento e responsabilidades. Que seja proativo (a), com capacidade analítica e senso crítico para oferecer soluções de forma assertiva, com foco na qualidade de entrega de serviços ao cliente final!\n  \n  \n**O Que Você Vai Fazer**\nAtender os clientes e profissionais da área de projetos, prestando assessoria técnica no desenvolvimento de projetos luminotécnicos.\n  \n  \nRealizar a leitura de projetos e analisar as especificações técnicas, realizando os cálculos para definição da quantidade de luminárias necessárias, distribuindo-as na planta e detalhando o projeto para execução.\n  \n  \nRealizar visitas técnicas e comerciais a clientes.\n  \n  \nDirecionar a lista de produtos levantados no projeto aos responsáveis pela negociação da venda.\n  \n  \nApresentar os orçamentos aos clientes, solicitando as encomendas de materiais quando necessário e acompanhar o processo desde o pedido de compra até a entrega ao cliente.\n  \n  \nGerir a carteira de profissionais da área de projetos luminotécnicos.\n  \n  \nIndicar profissionais capacitados para a instalação de peças a clientes externos.\n  \n  \nRealizar cotações de orçamentos recebidos via sistema.\n  \n  \n**Modelo De Trabalho**\nPresencial\n  \n  \nCarga horária de 44 hs semanais.\n  \n  \nHorário: 08:30 às 17:300 de segunda-feira à sexta-feira e sábados de 12:00 às 16:00.\n  \n  \n**Formação**\nEnsino Superior completo em Arquitetura e Urbanismo ou Designer de Interiores.\n  \n  \nPacote Office\n  \n  \nAutocad\n  \n  \n**Oferecemos**\nAlimentação na empresa\n  \n  \nVale Transporte;\n  \n  \nPlano de Saúde SulAmérica;\n  \n  \nPlano Odontológico SulAmérica;\n  \n  \nConvênio com o Sesc;\n  \n  \nParceria com instituições de ensino;\n  \n  \nCompra especial com desconto em produtos comercializados pela empresa;\n  \n  \nConvênio Farmácia: Drogaria Araújo;\n  \n  \nSeguro de vida;\n  \n  \nOportunidade de crescimento;\n  \n  \nUniversidade Corporativa;\n  \n  \nCesta de Natal;\n  \n  \nBrinde aniversário;\n  \n  \nWellhub (Gympass);\n  \n  \n“Trabalhamos para promover a cultura inclusiva que busca a equidade e valoriza as diferenças”.\n  \n  \n\n* Local de trabalho: Belo Horizonte, MG\n* Regime de contratação de tipo: Efetivo – CLT\n* Jornada: Período Integral\n* Área e especialização profissional: Arquitetura, Decoração, Design - Projetista\n* Nível hierárquico: Analista\n\n**REQUISITOS**\nEscolaridade Mínima: Ensino Superior",
+      "search_term": "projetista de arquitetura",
       "search_mode": "hybrid",
       "validation": "Validada",
       "validated_url": "https://www.linkedin.com/jobs/view/4496847988",
