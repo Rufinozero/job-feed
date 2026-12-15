@@ -1,58 +1,27 @@
 {
-  "generated_at": "2026-12-14T21:08:12+00:00",
+  "generated_at": "2026-12-15T05:50:46+00:00",
   "hours_old": 168,
   "sites": {
     "linkedin": {
       "ok_queries": 10,
       "failed_queries": 4,
-      "raw_results": 170,
+      "raw_results": 150,
       "errors": [
-        "analista de arquitetura (hybrid): response status code 429 (blocked: use a proxy)",
-        "arquiteto (remote): response status code 429 (blocked: use a proxy)",
-        "projetista de arquitetura (remote): response status code 429 (blocked: use a proxy)",
+        "arquiteta (remote): response status code 429 (blocked: use a proxy)",
+        "arquiteto (hybrid): response status code 429 (blocked: use a proxy)",
+        "projetista de arquitetura (hybrid): response status code 429 (blocked: use a proxy)",
         "desenhista (hybrid): response status code 429 (blocked: use a proxy)"
       ]
     },
     "indeed": {
       "ok_queries": 14,
       "failed_queries": 0,
-      "raw_results": 74,
+      "raw_results": 68,
       "errors": []
     }
   },
-  "total_jobs": 12,
+  "total_jobs": 13,
   "jobs": [
-    {
-      "site": "indeed",
-      "title": "ANALISTA DE ARQUITETURA III",
-      "company": "Lojas Renner",
-      "location": "Porto Alegre, RS, Brazil",
-      "is_remote": false,
-      "job_type": null,
-      "job_level": null,
-      "date_posted": "2026-12-08",
-      "job_url": "https://br.indeed.com/viewjob?jk=90ff268c8769c86e",
-      "job_url_direct": "https://renner.gupy.io/job/eyJqb2JJZCI6MTI5OTU1NDcsInNvdXJjZSI6ImluZGVlZCJ9?jobBoardSource=indeed",
-      "min_amount": null,
-      "max_amount": null,
-      "currency": null,
-      "interval": null,
-      "emails": null,
-      "description": "Quer contribuir com o Ecossistema das Lojas Renner S.A.? Olha o que essa oportunidade desenvolverá no dia a dia:\n\nEstamos em busca de um(a) **Arquiteto(a) Sênior de Projetos e Obras** para integrar o time de Arquitetura, atuando no planejamento, desenvolvimento, coordenação e acompanhamento de projetos arquitetônicos e obras das marcas **Ashua, Camicado e Youcom**.\n\nEsta posição terá papel estratégico na condução de projetos de expansão e reformas de lojas, garantindo a aplicação dos conceitos arquitetônicos, padronização, qualidade das entregas, eficiência operacional e cumprimento dos cronogramas estabelecidos.\n\nBuscamos um profissional com visão técnica ampla, forte capacidade de gestão, experiência em projetos de varejo e habilidade para atuar em um ambiente dinâmico, com múltiplos projetos simultaneamente e interface constante com áreas internas e parceiros externos.\n\n  \n  \n  \n**Responsabilidades e atribuições**  \n\n* Desenvolver estudos preliminares e projetos arquitetônicos para lojas novas e reformas, assegurando a aderência aos conceitos e padrões da companhia.\n* Coordenar escritórios de arquitetura e projetistas terceirizados durante todas as etapas dos projetos.\n* Realizar compatibilização de projetos complementares e técnicos.\n* Acompanhar a execução das obras, monitorando cronogramas, qualidade, custos e cumprimento de escopo.\n* Realizar visitas técnicas em obras em andamento.\n* Analisar tecnicamente soluções e propor melhorias durante a execução dos projetos.\n* Atuar no relacionamento e gestão de fornecedores, projetistas, prestadores de serviço e gerenciadoras.\n* Conduzir negociações e avaliações técnicas para desenvolvimento e manutenção da base de parceiros.\n* Liderar tecnicamente projetos e obras de maior porte e complexidade, com autonomia para tomada de decisões.\n* Elaborar análises técnicas, recomendações e alternativas de solução para suporte à liderança.\n* Atuar na revisão de escopos, contratos, orçamento, cronogramas e indicadores de desempenho das obras.\n* Garantir a integração das premissas das áreas de Visual Merchandising, Marketing, TI e Operações nos projetos.\n* Propor inovações, melhorias de processos, padronizações e soluções tecnológicas visando ganho de eficiência e qualidade nas entregas.\n* Acompanhar e controlar indicadores físicos e financeiros dos projetos e obras.\n\n  \n  \n  \n  \n**Requisitos e qualificações**  \n\n#### **Requisitos :**\n\n* Formação superior completa em **Arquitetura e Urbanismo** ou **Engenharia Civil**.\n* Experiência sólida em projetos arquitetônicos e execução de obras, preferencialmente no segmento de varejo.\n* Experiência em compatibilização de projetos complementares e técnicos.\n* Domínio avançado de **AutoCAD** e **Revit**.\n* Conhecimento em gestão de projetos, obras, cronogramas, orçamentos e controle físico-financeiro.\n* Conhecimento de normas técnicas aplicáveis à construção civil.\n* Experiência em gestão de fornecedores e prestadores de serviços.\n* Vivência em ambientes com múltiplos projetos simultâneos e prazos desafiadores.\n\n#### **Desejável :**\n\n* Pós-graduação ou especialização em Gerenciamento de Projetos e Obras.\n* Experiência em projetos de conceito para arquitetura de varejo.\n* Experiência com obras comerciais, reformas de lojas em operação, expansão de unidades e projetos estratégicos de varejo.\n* Conhecimento em ferramentas e metodologias BIM.\n* Conhecimento em ferramentas de renderização.\n* Experiência superior a cinco anos em projetos arquitetônicos e gestão de obras.\n\n  \n  \n  \n  \n**Informações adicionais**\n\n**Fique por dentro dos nossos benefícios!**\n\n* Consulte elegibilidade do seu cargo.\n\nPara facilitar o seu dia a dia:\n\n* Vale-Transporte e/ou Fretado para vagas dos nossos CDs\\*;\n* Vale-Refeição/Alimentação;\n* Vale-Cesta de Natal;\n* Auxílio Home Office (para contratos de trabalho híbrido ou remoto)\\*;\n* Cartão de crédito multicompras;\n* Desconto de Colaborador nas nossas lojas.\n\nPara sua saúde e bem-estar:\n\n* Assistência Médica;\n* Dr. Be (telemedicina, telepsicologia, coaching nutricional e coaching esportivo);\n* Wellhub (Gympass);\n* Programas e Campanhas desenvolvidos para promover o autocuidado da saúde e bem-estar dos nossos colaboradores e seus familiares.\n\nPara sua flexibilidade e rotina:\n\n* Metodologia Balance aplicada junto a liderança e time fortalecendo a comunicação e reconhecimento, bem-estar e estilo de trabalho/ferramentas.\n\nConheça nossa SER (Associação dos Colaboradores Renner S.A.) que dá acesso à mais benefícios:\n\n* Plano odontológico;\n* Univers - desconto nas farmácias Raia e Drogasil;\n* Convênio de saúde para Pets;\n* Assessoria de Corrida;\n* Desconto em universidades, escolas, cursos de idioma e profissionalizantes;\n* Ingressos de cinemas, parques e muito mais.\n\nPessoas com deficiência são bem-vindas em todas as nossas oportunidades.\n\nO que é que te encanta?\n\n  \n\nMuito além da maior varejista de moda do país, somos um Ecossistema no qual criamos o futuro, inovamos e solucionamos diferentes desafios. Todos os dias aprendemos algo novo, desenvolvemos habilidades e aprimoramos talentos.\n\nAqui, temos o sentimento de pertencimento, respeitamos o diverso e trabalhamos em um ambiente no qual cuidamos e somos cuidados. Nossa consciência ambiental e social está presente em todas as ações, pois temos compromisso claro com os colaboradores, clientes e fornecedores.\n\nSe o que te encanta é poder aprender, compartilhar e ensinar. Se o que te encanta é o respeito, a diversidade e a inclusão. Seu lugar é aqui.\n\nJunte-se ao time de 24 mil colaboradores que estão reunidos para encantar ao lado das marcas Renner, Camicado, Youcom, Ashua e Realize.\n\nE aí, vem fazer moda responsável com a gente?\n\n  \n\n#OQueTeEncantaNosEncanta",
-      "search_term": "analista de arquitetura",
-      "search_mode": "remote",
-      "validation": "Validada",
-      "validated_url": "https://renner.gupy.io/job/eyJqb2JJZCI6MTI5OTU1NDcsInNvdXJjZSI6ImluZGVlZCJ9?jobBoardSource=indeed",
-      "validation_detail": {
-        "url": "https://renner.gupy.io/job/eyJqb2JJZCI6MTI5OTU1NDcsInNvdXJjZSI6ImluZGVlZCJ9?jobBoardSource=indeed",
-        "status_code": 200,
-        "final_url": "https://renner.gupy.io/job/eyJqb2JJZCI6MTI5OTU1NDcsInNvdXJjZSI6ImluZGVlZCJ9?jobBoardSource=indeed",
-        "result": "Validada",
-        "status_hints": [
-          "status=published"
-        ]
-      }
-    },
     {
       "site": "indeed",
       "title": "PROJETISTA (Yudo SA)",
@@ -78,6 +47,65 @@
         "url": "https://www.jobbol.com.br/vaga/228574-projetista?cidade=3812",
         "status_code": 200,
         "final_url": "https://www.jobbol.com.br/vaga/228574-projetista",
+        "result": "Validada"
+      }
+    },
+    {
+      "site": "indeed",
+      "title": "Técnico de Qualidade (Cadista) - Belo Horizonte/ MG",
+      "company": "LBR engenharia",
+      "location": "Belo Horizonte, MG, Brazil",
+      "is_remote": false,
+      "job_type": null,
+      "job_level": null,
+      "date_posted": "2026-12-11",
+      "job_url": "https://br.indeed.com/viewjob?jk=cac8772482bcaa39",
+      "job_url_direct": "https://lbrengenharia.gupy.io/job/eyJqb2JJZCI6MTMwMDQ3NzgsInNvdXJjZSI6ImluZGVlZCJ9?jobBoardSource=indeed",
+      "min_amount": null,
+      "max_amount": null,
+      "currency": null,
+      "interval": null,
+      "emails": null,
+      "description": "A LBR Engenharia e Consultoria, desde sua fundação, ocorrida em 1996, preza pela excelência, na prestação de serviços de engenharia consultiva, sempre buscando soluções inovadoras que garantam qualidade, eficiência, ética, respeito ambiental e satisfação não só de seus clientes, mas de todos os envolvidos. mas de todos os envolvidos.\n\nSe você deseja crescer profissionalmente em um ambiente dinâmico e desafiador, venha fazer parte do nosso time e contribuir para o sucesso da nossa empresa!\n\n **Responsabilidades e atribuições**  \n\n* Realização de registros e medições;\n* Levantamento de quantitativos;\n* Verificação de conformidade dos serviços, condições de segurança e sinalização;\n* Apoio à coleta de informações para relatórios técnicos e de qualidade;\n* Revisões de desenhos em AutoCAD 2D, 3D.\n\n  \n  \n  \n**Requisitos e qualificações**\n\n**Requisitos:**\n\n* Formação técnica em Edificações, Estradas, Transportes ou áreas correlatas;\n* Vivências em atividades técnicas de engenharia, preferencialmente em fiscalização, acompanhamento de obras ou controle de qualidade;\n* Domínio de desenhos técnicos, AutoCAD, ArcGIS e georreferenciamento;\n* Pacote Office;\n* CNH categoria B válida;\n* Disponibilidade para viagens.\n\n**Competências**\n\n* Organização;\n* Proatividade;\n* Facilidade e agilidade para resolver problemas;\n* Comunicação e escuta ativa.\n\n  \n**Informações adicionais**\n\n**Local de trabalho**: Belo Horizonte - SP\n\n**Modelo de trabalho**: 100% Presencial\n\n**Horário:** Seg a Sexta das 08h30 às 17h30\n\nO que oferecemos:\n\nVale-refeição;\n\nAssistência médica (opcional);\n\nAssistência odontológica (opcional);\n\nCarro da empresa;\n\nSeguro de Vida;\n\nTotal Pass;\n\nConvênio Sesc;\n\nPLR – Conforme tabela do Sindicato;\n\nOriente-me (plataforma de saúde mental);\n\nClube de Vantagens (Descontos em E-commerce, Educação, Serviços).\n\nNós convidamos você a se tornar parte de uma equipe dinâmica e talentosa, onde poderá desenvolver suas habilidades e crescer profissionalmente. Na nossa empresa, valorizamos o trabalho em equipe, a inovação e o compromisso com a excelência. Se você busca um ambiente de trabalho estimulante, com oportunidades de aprendizado contínuo e projetos desafiadores, venha fazer parte do nosso time!",
+      "search_term": "cadista",
+      "search_mode": "hybrid",
+      "validation": "Validada",
+      "validated_url": "https://lbrengenharia.gupy.io/job/eyJqb2JJZCI6MTMwMDQ3NzgsInNvdXJjZSI6ImluZGVlZCJ9?jobBoardSource=indeed",
+      "validation_detail": {
+        "url": "https://lbrengenharia.gupy.io/job/eyJqb2JJZCI6MTMwMDQ3NzgsInNvdXJjZSI6ImluZGVlZCJ9?jobBoardSource=indeed",
+        "status_code": 200,
+        "final_url": "https://lbrengenharia.gupy.io/job/eyJqb2JJZCI6MTMwMDQ3NzgsInNvdXJjZSI6ImluZGVlZCJ9?jobBoardSource=indeed",
+        "result": "Validada",
+        "status_hints": [
+          "status=published"
+        ]
+      }
+    },
+    {
+      "site": "indeed",
+      "title": "Desenhista Projetista - Metalurgia",
+      "company": "Metalfisa Metalurgica",
+      "location": "Contagem, MG, Brazil",
+      "is_remote": false,
+      "job_type": null,
+      "job_level": null,
+      "date_posted": "2026-12-08",
+      "job_url": "https://br.indeed.com/viewjob?jk=56dee44fafe2dc75",
+      "job_url_direct": "https://metalfisa.vagas.solides.com.br/vaga/963981?origem=indeed",
+      "min_amount": null,
+      "max_amount": null,
+      "currency": null,
+      "interval": null,
+      "emails": null,
+      "description": "Venha fazer parte desse time que só cresce!\n\n* + Fazer desenhos, estruturas, ciclos dos produtos em desenvolvimento.\n  + Estimar tempo estabelecendo prioridades no cumprimento dos cronogramas e cumprir prazos dos pedidos de engenharia de sua responsabilidade.\n  + Elaborar documentação, buscando toda informação técnica necessária para o desenvolvimento do produto, como normas, cálculos, ferramentas, entre outros.\n  + Arquivar documentação.\n  + Fazer revisões nos produtos quando solicitados pelos clientes ou através de melhorias solicitadas pela produção.\n  + Acompanhar produção, dar suporte e buscar melhoria nos produtos e processos.\n  + Fazer projetos de produtos novos.\n\nCONHECIMENTO EM SOLID EDGE\n\nCONHECIMENTO EM PROTHEUS SERÁ UM DIFERENCIAL",
+      "search_term": "desenhista",
+      "search_mode": "hybrid",
+      "validation": "Validada",
+      "validated_url": "https://metalfisa.vagas.solides.com.br/vaga/963981?origem=indeed",
+      "validation_detail": {
+        "url": "https://metalfisa.vagas.solides.com.br/vaga/963981?origem=indeed",
+        "status_code": 200,
+        "final_url": "https://metalfisa.vagas.solides.com.br/vaga/963981?origem=indeed",
         "result": "Validada"
       }
     },
@@ -115,8 +143,8 @@
       "company": "Arcadis",
       "location": "Belo Horizonte, Minas Gerais, Brazil",
       "is_remote": false,
-      "job_type": null,
-      "job_level": null,
+      "job_type": "fulltime",
+      "job_level": "not applicable",
       "date_posted": "2026-12-09",
       "job_url": "https://www.linkedin.com/jobs/view/4456942069",
       "job_url_direct": null,
@@ -125,16 +153,16 @@
       "currency": null,
       "interval": null,
       "emails": null,
-      "description": null,
+      "description": "Sobre a Arcadis:\n  \n  \nA Arcadis é a empresa líder mundial em soluções sustentáveis de design, engenharia e consultoria para ativos naturais e construídos. Somos mais de 34.000 pessoas, em mais de 30 países, dedicadas a melhorar a qualidade de vida. Todos têm um papel importante a desempenhar. Com o poder de muitas mentes curiosas, podemos resolver os desafios mais complexos do mundo e ter um impacto ainda maiores juntos.\n  \n  \n**Descrição da função:**\nAtuar no desenvolvimento de projetos de infraestrutura de transportes, com foco em empreendimentos rodoviários e ferroviários. O profissional participará de equipes multidisciplinares responsáveis pela elaboração de projetos de geometria, terraplenagem, drenagem, saneamento e infraestrutura civil, contribuindo para a entrega de soluções técnicas de alta qualidade. A posição exige forte capacidade de comunicação, colaboração entre áreas e interesse contínuo em aprendizado e desenvolvimento profissional.\n  \n  \n**Localização:**\nSão Paulo (SP), Belo Horizonte (MG) ou São Luís (MA).\n  \n  \n**Responsabilidades da função:**\n\n* Desenvolver e apoiar projetos de infraestrutura de transportes, incluindo rodovias e ferrovias.\n* Elaborar estudos e projetos de geometria viária, terraplenagem, drenagem e saneamento.\n* Participar da modelagem e detalhamento técnico utilizando ferramentas de engenharia.\n* Atuar em projetos de terraplenagem de platôs e movimentação de terra.\n* Trabalhar em conjunto com equipes multidisciplinares, garantindo integração entre as diversas disciplinas do projeto.\n* Produzir desenhos, relatórios técnicos e demais documentos de engenharia.\n* Participar de reuniões técnicas e colaborar com clientes, parceiros e equipes internas.\n* Buscar continuamente novos conhecimentos, metodologias e ferramentas aplicáveis aos projetos.\n\n**Qualificações e experiência:**\n**Formação**\n\n* Técnico em Edificações, Técnico em Estradas ou áreas correlatas; ou\n* Graduação em Engenharia Civil.\n\n**Conhecimentos Técnicos**\n\n* Experiência ou conhecimento em projetos de infraestrutura de transportes.\n* Conhecimento em projetos rodoviários e ferroviários.\n* Conhecimento em geometria viária, terraplenagem, drenagem e saneamento.\n* Experiência com movimentação de terra e terraplenagem de platôs será considerada um diferencial.\n\n**Ferramentas**\n\n* AutoCAD.\n* Civil 3D.\n* Conhecimento em modelagem e desenvolvimento de projetos de infraestrutura utilizando Civil 3D.\n\nPor que escolher a Arcadis?\n  \n  \nSó podemos alcançar nossos objetivos quando todos têm a capacidade de ser o melhor que podem ser. Acreditamos que a contribuição de todos é importante. É por isso que somos pioneiros em uma abordagem baseada em habilidades, onde você pode aproveitar suas experiências e conhecimento único para traçar seu caminho profissional e maximizar o impacto que podemos gerar juntos.\n  \n  \nVocê realizará um trabalho significativo e, não importa qual seja o cargo, ajudando a oferecer soluções sustentáveis para um planeta mais próspero. Faça sua marca, em sua carreira, colegas, clientes, vida e no mundo ao seu redor.\n  \n  \nJuntos, podemos criar um legado duradouro.\n  \n  \nNosso Compromisso com Igualdade, Diversidade, Inclusão e Pertencimento:\n  \n  \nQueremos que você possa trazer o melhor de si para o trabalho todos os dias, é por isso que levamos a igualdade e a inclusão a sério e nos responsabilizamos por nossas ações. Nossa ambição é ser um empregador de escolha e oferecer um ótimo ambiente de trabalho para todas as nossas pessoas.\n  \n  \nJunte-se à Arcadis. Crie um legado.",
       "search_term": "arquiteta",
       "search_mode": "hybrid",
-      "validation": "Validada",
-      "validated_url": "https://www.linkedin.com/jobs/view/4456942069",
+      "validation": "Não validada",
+      "validated_url": null,
       "validation_detail": {
         "url": "https://www.linkedin.com/jobs/view/4456942069",
-        "status_code": 200,
+        "status_code": 429,
         "final_url": "https://www.linkedin.com/jobs/view/4456942069",
-        "result": "Validada"
+        "result": "Não validada"
       }
     },
     {
@@ -171,8 +199,8 @@
       "company": "ISQ Brasil",
       "location": "Belo Horizonte, Minas Gerais, Brazil",
       "is_remote": false,
-      "job_type": "fulltime",
-      "job_level": "entry level",
+      "job_type": null,
+      "job_level": null,
       "date_posted": "2026-12-11",
       "job_url": "https://www.linkedin.com/jobs/view/4499181462",
       "job_url_direct": null,
@@ -181,8 +209,8 @@
       "currency": null,
       "interval": null,
       "emails": null,
-      "description": "**Descrição**\nVocê está buscando uma oportunidade que permita crescer e se desenvolver em um ambiente dinâmico e colaborativo? Temos uma posição aberta, ideal para quem deseja fazer parte de uma equipe comprometida com a excelência. Aqui, você encontrará um espaço para aplicar suas habilidades, contribuir com soluções e participar ativamente de um processo que impacta diretamente na qualidade dos produtos e serviços oferecidos. Valorizamos o potencial de cada colaborador e incentivamos o aprendizado contínuo, proporcionando a chance de se destacar e conquistar novos desafios. Se você tem interesse em atuar em um time que preza pela qualidade e pela inovação, não deixe essa oportunidade passar. Venha fazer parte de um ambiente estimulante, onde suas contribuições serão reconhecidas e valorizadas. Junte-se a nós e inicie uma nova etapa na sua carreira!\n  \n  \n**Responsabilidades e atribuições**\n\n* Desenvolver modelos tridimensionais de média e alta complexidade a partir de levantamentos de campo, nuvens de pontos e documentação existente.\n* Elaborar desenhos de fabricação, recuperação, adequação e montagem.\n* Desenvolver soluções de detalhamento para reparos e reforços estruturais.\n* Realizar tratamento e modelagem de nuvens de pontos provenientes de escaneamento 3D.\n* Executar levantamentos utilizando scanner tridimensional sem supervisão.\n* Realizar verificações de interferência e construtibilidade.\n* Elaborar listas de materiais e documentação de apoio à fabricação e montagem.\n* Garantir o atendimento aos procedimentos e padrões de qualidade da empresa.\n* Orientar estagiários, desenhistas e projetistas juniores.\n\n**Requisitos e qualificações**\n\n* Curso técnico conluído\n* Domínio intermediário a avançado dos softwares de modelagem e detalhamento utilizados pela empresa.\n* Conhecimento sólido de desenho técnico, leitura e interpretação de documentos de engenharia.\n* Capacidade de elaboração e revisão de modelos tridimensionais de média e alta complexidade.\n* Conhecimento em elaboração e conferência de listas de materiais (BOM).\n* Conhecimento em análises de interferência, fabricação e montagem.\n* Operação autônoma de scanner tridimensional e processamento de nuvens de pontos.\n* Conhecimento dos procedimentos, normas e padrões internos da empresa.\n* Conhecimento dos processos industriais relacionados aos projetos desenvolvidos.\n* Modelagem tridimensional avançada.\n* Detalhamento técnico de conjuntos, equipamentos e estruturas.\n* Compatibilização de projetos multidisciplinares.\n* Identificação e correção de inconsistências técnicas.\n* Análise crítica de documentos e entregáveis.\n* Revisão técnica de desenhos e modelos.\n* Planejamento e organização das atividades de projeto.\n* Senso de responsabilidade e comprometimento com prazos.\n* Capacidade analítica e resolução de problemas.\n* Atenção aos detalhes.\n* Organização e gestão do tempo.\n* Trabalho em equipe.\n* Comunicação clara e objetiva.\n* Proatividade na identificação de oportunidades de melhoria.\n* Postura colaborativa no apoio ao desenvolvimento de profissionais menos experientes.\n\n**Benefícios**\n\n* Vale Alimentação/Refeição\n* Plano de Saúde\n* Convênio com drogarias Araújo, Drogasil e Raia\n* TotalPass\n* Gympass\n* Convênio com o SESC\n* Seguro de vida\n* Vale transporte\n* C4life (Apoio psicológico, orientação jurídica e financeira)\n* Licenca Maternidade e Paternidade estendidas (Rede Cidadã)\n* Day Off\n* Plano Odontológico\n* Programa de Bônus\n* Plano de Carreiras\n* Parceria com instituições de ensino, descontos em graduação, pós-graduação e muito mais!",
-      "search_term": "projetista de arquitetura",
+      "description": null,
+      "search_term": "assistente de arquitetura",
       "search_mode": "hybrid",
       "validation": "Validada",
       "validated_url": "https://www.linkedin.com/jobs/view/4499181462",
@@ -199,8 +227,8 @@
       "company": "EME Engenharia Ambiental",
       "location": "Belo Horizonte, Minas Gerais, Brazil",
       "is_remote": false,
-      "job_type": "fulltime",
-      "job_level": "entry level",
+      "job_type": null,
+      "job_level": null,
       "date_posted": "2026-12-11",
       "job_url": "https://www.linkedin.com/jobs/view/4499177401",
       "job_url_direct": null,
@@ -209,7 +237,7 @@
       "currency": null,
       "interval": null,
       "emails": null,
-      "description": "**Sobre a vaga:**\n\nEstamos em busca de um(a) \n**Analista de Saneamento Júnior ou**\n**Analista Ambiental Júnior**\n\nou\n para integrar nossa equipe e apoiar no desenvolvimento de projetos e atividades voltadas à Gestão/Licenciamento Ambiental, além de Programas Municipais de Saneamento.\n\n**Principais responsabilidades**\n\n* Apoiar na elaboração de relatórios e estudos ambientais;\n* Apoiar na elaboração de relatórios de Programas Municipais de Saneamento Básico;\n* Auxiliar em processos de licenciamento ambiental;\n* Realizar coleta e organização de dados ambientais;\n* Acompanhar atividades de campo e monitoramentos;\n* Elaborar planilhas, relatórios técnicos e apresentações;\n* Realizar atividades de campo.\n\n**Requisitos**\n\n* Graduação em \n  **Engenharia Ambiental, Engenharia Civil**\n  ou áreas correlatas;\n* Conhecimento básico de legislação ambiental brasileira;\n* Pacote Office (principalmente Excel e Word);\n* Boa capacidade de organização e análise de dados;\n* Boa comunicação escrita e verbal.\n\n**Diferenciais**\n\n* Experiência prévia (estágio ou projetos) na área ambiental;\n* Conhecimento em licenciamento ambiental;\n* Familiaridade com ferramentas de geoprocessamento (ex.: QGIS ou ArcGIS)\n* CNH categoria B.",
+      "description": null,
       "search_term": "assistente de arquitetura",
       "search_mode": "hybrid",
       "validation": "Validada",
@@ -227,8 +255,8 @@
       "company": "LBR Engenharia e Consultoria Ltda",
       "location": "Belo Horizonte, Minas Gerais, Brazil",
       "is_remote": false,
-      "job_type": "fulltime",
-      "job_level": "not applicable",
+      "job_type": null,
+      "job_level": null,
       "date_posted": "2026-12-10",
       "job_url": "https://www.linkedin.com/jobs/view/4499102165",
       "job_url_direct": null,
@@ -237,16 +265,16 @@
       "currency": null,
       "interval": null,
       "emails": null,
-      "description": "A LBR Engenharia e Consultoria, desde sua fundação, ocorrida em 1996, preza pela excelência, na prestação de serviços de engenharia consultiva, sempre buscando soluções inovadoras que garantam qualidade, eficiência, ética, respeito ambiental e satisfação não só de seus clientes, mas de todos os envolvidos. mas de todos os envolvidos.\n  \n  \nSe você deseja crescer profissionalmente em um ambiente dinâmico e desafiador, venha fazer parte do nosso time e contribuir para o sucesso da nossa empresa!\n  \n  \n**Responsabilidades e atribuições**\n\n* Realização de registros e medições;\n* Levantamento de quantitativos;\n* Verificação de conformidade dos serviços, condições de segurança e sinalização;\n* Apoio à coleta de informações para relatórios técnicos e de qualidade;\n* Revisões de desenhos em AutoCAD 2D, 3D.\n\n**Requisitos e qualificações**\n**Requisitos:**\n\n* Formação técnica em Edificações, Estradas, Transportes ou áreas correlatas;\n* Vivências em atividades técnicas de engenharia, preferencialmente em fiscalização, acompanhamento de obras ou controle de qualidade;\n* Domínio de desenhos técnicos, AutoCAD, ArcGIS e georreferenciamento;\n* Pacote Office;\n* CNH categoria B válida;\n* Disponibilidade para viagens.\n\n**Competências**\n\n* Organização;\n* Proatividade;\n* Facilidade e agilidade para resolver problemas;\n* Comunicação e escuta ativa.\n\n**Informações adicionais**\n**Local de trabalho**\n: Belo Horizonte - SP\n  \n  \n**Modelo de trabalho**\n: 100% Presencial\n  \n  \n**Horário:**\nSeg a Sexta das 08h30 às 17h30\n  \n  \nO que oferecemos:\n  \n  \n🍽️Vale-refeição;\n  \n  \n🩺Assistência médica (opcional);\n  \n  \n🦷Assistência odontológica (opcional);\n  \n  \n🚍Carro da empresa;\n  \n  \n🏥Seguro de Vida;\n  \n  \n💪🏻Total Pass;\n  \n  \n🏖️ Convênio Sesc;\n  \n  \n💰PLR – Conforme tabela do Sindicato;\n  \n  \n🫂 Oriente-me (plataforma de saúde mental);\n  \n  \n🛍️ Clube de Vantagens (Descontos em E-commerce, Educação, Serviços).",
+      "description": null,
       "search_term": "assistente de arquitetura",
       "search_mode": "hybrid",
-      "validation": "Não validada",
-      "validated_url": null,
+      "validation": "Validada",
+      "validated_url": "https://www.linkedin.com/jobs/view/4499102165",
       "validation_detail": {
         "url": "https://www.linkedin.com/jobs/view/4499102165",
-        "status_code": 429,
+        "status_code": 200,
         "final_url": "https://www.linkedin.com/jobs/view/4499102165",
-        "result": "Não validada"
+        "result": "Validada"
       }
     },
     {
@@ -268,13 +296,13 @@
       "description": "**Descrição da empresa**\nAFRY é uma empresa europeia líder em serviços de engenharia, projetos e consultoria, com alcance global. Nós aceleraremos a transição para uma sociedade mais sustentável. mais de 19 mil especialistas no mundo dedicados nas áreas de infraestrutura, indústria, energia e digitalização, criando soluções sustentáveis para as próximas gerações.\n  \n  \nNo Brasil, possui cerca de 1.400 colaboradores corajosos, dedicados e trabalhadores em equipe, e atende mais de 50 clientes de diversos setores.\n  \n  \n*Making Future*\n**Descrição do emprego**\n\n* Prestar suporte na elaboração de documentação na disciplina de utilidades de acordo com normas e padrões internas e/ou cliente;\n* Desejável experiência em projetos voltados para sistemas e utilidades, contemplando bombeamentos de água e ar comprimido, além de sistemas de HVAC. Atuação na elaboração de fluxogramas de engenharia, memórias de cálculo, relatórios técnicos e folhas de dados\n\n**Qualificações**\nBase teórica consolidada nas disciplinas de transferência de calor e fluídodinâmica;\n  \n  \nCurso técnico em mecatrônica, química e/ou mecânica\n  \n  \nSerá um diferencial se estiver cursando Engenharia mecatrônica, química e/ou mecânica\n  \n  \n**Informação adicional**\n\n* Experiência em projetos voltados para sistemas de utilidades\n* Inglês será um diferencial;\n* Suporte direto ao supervisor de engenharia de utilidades;\n* Conhecimento e domínio em AutoCad\n\n*At AFRY, we engineer change in everything we do. Change happens when brave ideas come together. When we collaborate, innovate technology, and embrace challenging points of view. That’s how we're making future. We are actively looking for qualified candidates to join our inclusive and diverse teams across the globe. Join us in accelerating the transition towards a sustainable future.*",
       "search_term": "assistente de arquitetura",
       "search_mode": "hybrid",
-      "validation": "Validada",
-      "validated_url": "https://www.linkedin.com/jobs/view/3994760663",
+      "validation": "Não validada",
+      "validated_url": null,
       "validation_detail": {
         "url": "https://www.linkedin.com/jobs/view/3994760663",
-        "status_code": 200,
+        "status_code": 429,
         "final_url": "https://www.linkedin.com/jobs/view/3994760663",
-        "result": "Validada"
+        "result": "Não validada"
       }
     },
     {
@@ -311,8 +339,8 @@
       "company": "HIDRÁULICA FEDERAL",
       "location": "Greater Belo Horizonte",
       "is_remote": false,
-      "job_type": "fulltime",
-      "job_level": "entry level",
+      "job_type": null,
+      "job_level": null,
       "date_posted": "2026-12-09",
       "job_url": "https://www.linkedin.com/jobs/view/4501996498",
       "job_url_direct": null,
@@ -321,7 +349,7 @@
       "currency": null,
       "interval": null,
       "emails": null,
-      "description": "Vaga para desenhista projetista mecânico.\n  \n  \n**Requisitos**\nEnsino médio completo.\n  \n  \nConfira os detalhes para essa vaga!!!",
+      "description": null,
       "search_term": "cadista",
       "search_mode": "hybrid",
       "validation": "Validada",
@@ -352,13 +380,13 @@
       "description": null,
       "search_term": "cadista",
       "search_mode": "hybrid",
-      "validation": "Não validada",
-      "validated_url": null,
+      "validation": "Validada",
+      "validated_url": "https://www.linkedin.com/jobs/view/4490161549",
       "validation_detail": {
         "url": "https://www.linkedin.com/jobs/view/4490161549",
-        "status_code": 429,
+        "status_code": 200,
         "final_url": "https://www.linkedin.com/jobs/view/4490161549",
-        "result": "Não validada"
+        "result": "Validada"
       }
     }
   ]
