@@ -1,16 +1,22 @@
 {
-  "generated_at": "2026-12-16T04:28:39+00:00",
+  "generated_at": "2026-12-16T08:32:00+00:00",
   "hours_old": 168,
   "sites": {
     "linkedin": {
-      "ok_queries": 8,
-      "failed_queries": 6,
-      "raw_results": 130,
+      "ok_queries": 2,
+      "failed_queries": 12,
+      "raw_results": 60,
       "errors": [
         "analista de arquitetura (hybrid): response status code 429 (blocked: use a proxy)",
+        "analista de arquitetura (remote): response status code 429 (blocked: use a proxy)",
+        "arquiteta (hybrid): response status code 429 (blocked: use a proxy)",
+        "arquiteta (remote): response status code 429 (blocked: use a proxy)",
+        "arquiteto (hybrid): response status code 429 (blocked: use a proxy)",
+        "arquiteto (remote): response status code 429 (blocked: use a proxy)",
         "projetista de arquitetura (hybrid): response status code 429 (blocked: use a proxy)",
-        "assistente de arquitetura (remote): response status code 429 (blocked: use a proxy)",
+        "assistente de arquitetura (hybrid): response status code 429 (blocked: use a proxy)",
         "cadista (hybrid): response status code 429 (blocked: use a proxy)",
+        "cadista (remote): response status code 429 (blocked: use a proxy)",
         "desenhista (hybrid): response status code 429 (blocked: use a proxy)",
         "desenhista (remote): response status code 429 (blocked: use a proxy)"
       ]
@@ -18,11 +24,11 @@
     "indeed": {
       "ok_queries": 14,
       "failed_queries": 0,
-      "raw_results": 71,
+      "raw_results": 65,
       "errors": []
     }
   },
-  "total_jobs": 7,
+  "total_jobs": 5,
   "jobs": [
     {
       "site": "indeed",
@@ -84,6 +90,34 @@
       }
     },
     {
+      "site": "indeed",
+      "title": "Projetista Master",
+      "company": "ERG ENGENHARIA",
+      "location": "Brumadinho, MG, Brazil",
+      "is_remote": false,
+      "job_type": null,
+      "job_level": null,
+      "date_posted": "2026-12-15",
+      "job_url": "https://br.indeed.com/viewjob?jk=979aebb1bbe090dd",
+      "job_url_direct": "https://erg-engenharia.careers.ats.bizneo.cloud/jobs/projetista-master",
+      "min_amount": 6499.0,
+      "max_amount": 6500.0,
+      "currency": "BRL",
+      "interval": "monthly",
+      "emails": null,
+      "description": "Analisar e dar orientação para levantamentos topográficos utilizando geotecnologias em escritório e campo;\n\nProcessar dados obtidos por estações totais, níveis, GNSS’s, lasers e VANT’s;\n\nProcessar poligonais (com estação total e pontos GNSS);\n\nAnalisar e dar orientação no desenvolvimento de produtos de topografia;\n\nDesenvolver projetos, plantas, as builts;\n\nProjetar, analisar e compatibilizar projetos conforme as normas técnicas e procedimentos;\n\nPlanejar e controlar atividades (dentro de um cronograma);\n\nPrestar suporte técnico às equipes de campo;\n\nElaborar relatórios técnicos dos projetos desenvolvidos;\n\nConsultar e seguir normas técnicas da (ABNT);\n\nColaborar na definição das diretrizes dos projetos;\n\nElaborar e conferir projetos.\n\nElaborar medições de volumes por superfície e áreas entre contratadas e fiscalização.\n\nDesenvolver projetos e malhas em 3D; tratar e processar nuvens de pontos.\n\nVerificar aderência da execução com o projeto.\n\nLincar projeto, planejamento, execução, e apresentação.\n\n  \n  \n  \n  \n\n**Requerimentos mínimos**\n-------------------------\n\nEscolaridade Ensino técnico ou superior completo em Edificações, Estradas, Agrimensura, Engenharia Civil ou áreas afins.\n\n  \n\nExperiência comprovada.\n\nConhecimentos/Habilidades necessários Conhecimento em topografia e geotecnologias e engenharia; Processamento de dados de drone/VANT, GNSS, estação total e laser scanner. Habilidade em software de desenvolvimento de projeto e processamento de geotecnologias.\n\nConhecimentos/Habilidades desejáveis Carteira de habilitação categoria B ativa.",
+      "search_term": "desenhista",
+      "search_mode": "hybrid",
+      "validation": "Validada",
+      "validated_url": "https://erg-engenharia.careers.ats.bizneo.cloud/jobs/projetista-master",
+      "validation_detail": {
+        "url": "https://erg-engenharia.careers.ats.bizneo.cloud/jobs/projetista-master",
+        "status_code": 200,
+        "final_url": "https://erg-engenharia.careers.ats.bizneo.cloud/jobs/projetista-master",
+        "result": "Validada"
+      }
+    },
+    {
       "site": "linkedin",
       "title": "SPE-828-26 - ANALISTA DE ENGENHARIA JÚNIOR COM FOCO EM ARQUITETURA - EDIFÍCIO SEDE - BELO HORIZONTE/MG",
       "company": "Sesc em Minas Gerais",
@@ -136,90 +170,6 @@
         "url": "https://www.linkedin.com/jobs/view/4456942069",
         "status_code": 200,
         "final_url": "https://www.linkedin.com/jobs/view/4456942069",
-        "result": "Validada"
-      }
-    },
-    {
-      "site": "linkedin",
-      "title": "Desenhista/Projetista Pleno - Belo Horizonte/MG",
-      "company": "ISQ Brasil",
-      "location": "Belo Horizonte, Minas Gerais, Brazil",
-      "is_remote": false,
-      "job_type": "fulltime",
-      "job_level": "entry level",
-      "date_posted": "2026-12-11",
-      "job_url": "https://www.linkedin.com/jobs/view/4499181462",
-      "job_url_direct": null,
-      "min_amount": null,
-      "max_amount": null,
-      "currency": null,
-      "interval": null,
-      "emails": null,
-      "description": "**Descrição**\nVocê está buscando uma oportunidade que permita crescer e se desenvolver em um ambiente dinâmico e colaborativo? Temos uma posição aberta, ideal para quem deseja fazer parte de uma equipe comprometida com a excelência. Aqui, você encontrará um espaço para aplicar suas habilidades, contribuir com soluções e participar ativamente de um processo que impacta diretamente na qualidade dos produtos e serviços oferecidos. Valorizamos o potencial de cada colaborador e incentivamos o aprendizado contínuo, proporcionando a chance de se destacar e conquistar novos desafios. Se você tem interesse em atuar em um time que preza pela qualidade e pela inovação, não deixe essa oportunidade passar. Venha fazer parte de um ambiente estimulante, onde suas contribuições serão reconhecidas e valorizadas. Junte-se a nós e inicie uma nova etapa na sua carreira!\n  \n  \n**Responsabilidades e atribuições**\n\n* Desenvolver modelos tridimensionais de média e alta complexidade a partir de levantamentos de campo, nuvens de pontos e documentação existente.\n* Elaborar desenhos de fabricação, recuperação, adequação e montagem.\n* Desenvolver soluções de detalhamento para reparos e reforços estruturais.\n* Realizar tratamento e modelagem de nuvens de pontos provenientes de escaneamento 3D.\n* Executar levantamentos utilizando scanner tridimensional sem supervisão.\n* Realizar verificações de interferência e construtibilidade.\n* Elaborar listas de materiais e documentação de apoio à fabricação e montagem.\n* Garantir o atendimento aos procedimentos e padrões de qualidade da empresa.\n* Orientar estagiários, desenhistas e projetistas juniores.\n\n**Requisitos e qualificações**\n\n* Curso técnico conluído\n* Domínio intermediário a avançado dos softwares de modelagem e detalhamento utilizados pela empresa.\n* Conhecimento sólido de desenho técnico, leitura e interpretação de documentos de engenharia.\n* Capacidade de elaboração e revisão de modelos tridimensionais de média e alta complexidade.\n* Conhecimento em elaboração e conferência de listas de materiais (BOM).\n* Conhecimento em análises de interferência, fabricação e montagem.\n* Operação autônoma de scanner tridimensional e processamento de nuvens de pontos.\n* Conhecimento dos procedimentos, normas e padrões internos da empresa.\n* Conhecimento dos processos industriais relacionados aos projetos desenvolvidos.\n* Modelagem tridimensional avançada.\n* Detalhamento técnico de conjuntos, equipamentos e estruturas.\n* Compatibilização de projetos multidisciplinares.\n* Identificação e correção de inconsistências técnicas.\n* Análise crítica de documentos e entregáveis.\n* Revisão técnica de desenhos e modelos.\n* Planejamento e organização das atividades de projeto.\n* Senso de responsabilidade e comprometimento com prazos.\n* Capacidade analítica e resolução de problemas.\n* Atenção aos detalhes.\n* Organização e gestão do tempo.\n* Trabalho em equipe.\n* Comunicação clara e objetiva.\n* Proatividade na identificação de oportunidades de melhoria.\n* Postura colaborativa no apoio ao desenvolvimento de profissionais menos experientes.\n\n**Benefícios**\n\n* Vale Alimentação/Refeição\n* Plano de Saúde\n* Convênio com drogarias Araújo, Drogasil e Raia\n* TotalPass\n* Gympass\n* Convênio com o SESC\n* Seguro de vida\n* Vale transporte\n* C4life (Apoio psicológico, orientação jurídica e financeira)\n* Licenca Maternidade e Paternidade estendidas (Rede Cidadã)\n* Day Off\n* Plano Odontológico\n* Programa de Bônus\n* Plano de Carreiras\n* Parceria com instituições de ensino, descontos em graduação, pós-graduação e muito mais!",
-      "search_term": "assistente de arquitetura",
-      "search_mode": "hybrid",
-      "validation": "Validada",
-      "validated_url": "https://www.linkedin.com/jobs/view/4499181462",
-      "validation_detail": {
-        "url": "https://www.linkedin.com/jobs/view/4499181462",
-        "status_code": 200,
-        "final_url": "https://www.linkedin.com/jobs/view/4499181462",
-        "result": "Validada"
-      }
-    },
-    {
-      "site": "linkedin",
-      "title": "Analista Projetista de Saneamento Júnior",
-      "company": "EME Engenharia Ambiental",
-      "location": "Belo Horizonte, Minas Gerais, Brazil",
-      "is_remote": false,
-      "job_type": null,
-      "job_level": null,
-      "date_posted": "2026-12-11",
-      "job_url": "https://www.linkedin.com/jobs/view/4499177401",
-      "job_url_direct": null,
-      "min_amount": null,
-      "max_amount": null,
-      "currency": null,
-      "interval": null,
-      "emails": null,
-      "description": null,
-      "search_term": "assistente de arquitetura",
-      "search_mode": "hybrid",
-      "validation": "Validada",
-      "validated_url": "https://www.linkedin.com/jobs/view/4499177401",
-      "validation_detail": {
-        "url": "https://www.linkedin.com/jobs/view/4499177401",
-        "status_code": 200,
-        "final_url": "https://www.linkedin.com/jobs/view/4499177401",
-        "result": "Validada"
-      }
-    },
-    {
-      "site": "linkedin",
-      "title": "Técnico de Qualidade (Cadista) - Belo Horizonte/ MG",
-      "company": "LBR Engenharia e Consultoria Ltda",
-      "location": "Belo Horizonte, Minas Gerais, Brazil",
-      "is_remote": false,
-      "job_type": null,
-      "job_level": null,
-      "date_posted": "2026-12-10",
-      "job_url": "https://www.linkedin.com/jobs/view/4499102165",
-      "job_url_direct": null,
-      "min_amount": null,
-      "max_amount": null,
-      "currency": null,
-      "interval": null,
-      "emails": null,
-      "description": null,
-      "search_term": "assistente de arquitetura",
-      "search_mode": "hybrid",
-      "validation": "Validada",
-      "validated_url": "https://www.linkedin.com/jobs/view/4499102165",
-      "validation_detail": {
-        "url": "https://www.linkedin.com/jobs/view/4499102165",
-        "status_code": 200,
-        "final_url": "https://www.linkedin.com/jobs/view/4499102165",
         "result": "Validada"
       }
     }
