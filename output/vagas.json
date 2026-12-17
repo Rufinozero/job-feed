@@ -1,18 +1,15 @@
 {
-  "generated_at": "2026-12-16T23:29:49+00:00",
+  "generated_at": "2026-12-17T15:31:54+00:00",
   "hours_old": 168,
   "sites": {
     "linkedin": {
-      "ok_queries": 6,
-      "failed_queries": 8,
-      "raw_results": 110,
+      "ok_queries": 9,
+      "failed_queries": 5,
+      "raw_results": 145,
       "errors": [
         "analista de arquitetura (hybrid): response status code 429 (blocked: use a proxy)",
         "analista de arquitetura (remote): response status code 429 (blocked: use a proxy)",
-        "arquiteto (hybrid): response status code 429 (blocked: use a proxy)",
-        "arquiteto (remote): response status code 429 (blocked: use a proxy)",
         "projetista de arquitetura (hybrid): response status code 429 (blocked: use a proxy)",
-        "projetista de arquitetura (remote): response status code 429 (blocked: use a proxy)",
         "assistente de arquitetura (remote): response status code 429 (blocked: use a proxy)",
         "cadista (hybrid): response status code 429 (blocked: use a proxy)"
       ]
@@ -20,12 +17,96 @@
     "indeed": {
       "ok_queries": 14,
       "failed_queries": 0,
-      "raw_results": 61,
+      "raw_results": 73,
       "errors": []
     }
   },
-  "total_jobs": 6,
+  "total_jobs": 10,
   "jobs": [
+    {
+      "site": "indeed",
+      "title": "DESENHISTA DE INCÊNDIO - Cidade Jardim (Prevent Engenharia)",
+      "company": "Jobbol",
+      "location": "Belo Horizonte, MG, Brazil",
+      "is_remote": false,
+      "job_type": "fulltime",
+      "job_level": null,
+      "date_posted": "2026-12-17",
+      "job_url": "https://br.indeed.com/viewjob?jk=e7ebd1d8a17ee229",
+      "job_url_direct": "https://www.jobbol.com.br/vaga/239539-desenhista-de-incendio?cidade=2310",
+      "min_amount": null,
+      "max_amount": null,
+      "currency": null,
+      "interval": null,
+      "emails": null,
+      "description": "Empresa de Engenharia busca profissional Desenhista de Incêndio em Belo Horizonte (Cidade Jardim).\n\nA Prevent Engenharia é uma empresa dedicada à prestação de serviços de engenharia. Com foco na qualidade e segurança, atua em diversos segmentos do setor. Seu compromisso é oferecer soluções eficientes e inovadoras para seus clientes.\n\n**Responsabilidades:**\n\nElaborar desenhos técnicos relacionados à prevenção e combate a incêndio, conforme orientações recebidas. Apoiar a organização e atualização de projetos e documentos técnicos da área. Realizar ajustes e revisões em plantas e representações gráficas de acordo com as necessidades do trabalho. Auxiliar na compatibilização de informações técnicas com a equipe responsável pelos projetos.\n\nAtuações anteriores em Desenhista de Sistemas de Combate a Incêndio, Desenhista de Segurança Contra Incêndio, Desenhista de Projetos de Prevenção de Incêndios ou Desenhista de Sistemas de Alarme de Incêndio podem indicar afinidade com algumas das atividades desta posição.\n\nTécnico completo Necessário experiência\n  \n**Remuneração e Benefícios:**\n\n* Salário: Faixa salarial será informada na entrevista.\n\n* Gympass |Plano de saúde |Plano odontológico |Seguro de Vida |Vale Alimentação |Vale Transporte\nCesta Natalidade.\n**Informações adicionais:**\n\n* Contrato: Efetivo - Presencial.\n* Período: Tempo Integral\n* Jornada: A combinar",
+      "search_term": "desenhista",
+      "search_mode": "hybrid",
+      "validation": "Validada",
+      "validated_url": "https://www.jobbol.com.br/vaga/239539-desenhista-de-incendio?cidade=2310",
+      "validation_detail": {
+        "url": "https://www.jobbol.com.br/vaga/239539-desenhista-de-incendio?cidade=2310",
+        "status_code": 200,
+        "final_url": "https://www.jobbol.com.br/vaga/239539-desenhista-de-incendio",
+        "result": "Validada"
+      }
+    },
+    {
+      "site": "indeed",
+      "title": "DESENHISTA DE METÁLICA - Cidade Jardim (Prevent Engenharia)",
+      "company": "Jobbol",
+      "location": "Belo Horizonte, MG, Brazil",
+      "is_remote": false,
+      "job_type": "fulltime",
+      "job_level": null,
+      "date_posted": "2026-12-17",
+      "job_url": "https://br.indeed.com/viewjob?jk=30c1f7d96af98d4c",
+      "job_url_direct": "https://www.jobbol.com.br/vaga/239534-desenhista-de-metalica?cidade=2310",
+      "min_amount": null,
+      "max_amount": null,
+      "currency": null,
+      "interval": null,
+      "emails": null,
+      "description": "Empresa de Engenharia busca profissional Desenhista de Metálica em Belo Horizonte (Cidade Jardim).\n\nA Prevent Engenharia é uma empresa dedicada à prestação de serviços de engenharia. Com foco na qualidade e segurança, atua em diversos segmentos do setor. Seu compromisso é oferecer soluções eficientes e inovadoras para seus clientes.\n\n**Responsabilidades:**\n\nElaborar desenhos técnicos e projetos de estruturas metálicas conforme especificações. Interpretar plantas e documentos técnicos para desenvolvimento dos desenhos. Colaborar com a equipe de engenharia para ajustes e melhorias nos projetos. Acompanhar a execução dos desenhos para garantir conformidade com o planejamento.\n\nAtuações anteriores em Desenhista de Estruturas Metálicas, Desenhista de Estruturas de Aço, Desenhista de Componentes Metálicos ou Desenhista de Projetos Metálicos podem indicar afinidade com algumas das atividades desta posição.\n\nTécnico completo Necessário experiência\n  \n**Remuneração e Benefícios:**\n\n* Salário: Faixa salarial será informada na entrevista.\n\n* Gympass |Plano de saúde |Plano odontológico |Seguro de Vida |Vale Alimentação |Vale Transporte\nCesta Natalidade.\n**Informações adicionais:**\n\n* Contrato: Efetivo - Presencial.\n* Período: Tempo Integral\n* Jornada: A combinar",
+      "search_term": "desenhista",
+      "search_mode": "hybrid",
+      "validation": "Validada",
+      "validated_url": "https://www.jobbol.com.br/vaga/239534-desenhista-de-metalica?cidade=2310",
+      "validation_detail": {
+        "url": "https://www.jobbol.com.br/vaga/239534-desenhista-de-metalica?cidade=2310",
+        "status_code": 200,
+        "final_url": "https://www.jobbol.com.br/vaga/239534-desenhista-de-metalica",
+        "result": "Validada"
+      }
+    },
+    {
+      "site": "indeed",
+      "title": "PROJETISTA DE TUBULAÇÃO - Cidade Jardim (Prevent Engenharia)",
+      "company": "Jobbol",
+      "location": "Belo Horizonte, MG, Brazil",
+      "is_remote": false,
+      "job_type": "fulltime",
+      "job_level": null,
+      "date_posted": "2026-12-17",
+      "job_url": "https://br.indeed.com/viewjob?jk=cb0a27d1a97181f0",
+      "job_url_direct": "https://www.jobbol.com.br/vaga/239532-projetista-de-tubulacao?cidade=2310",
+      "min_amount": null,
+      "max_amount": null,
+      "currency": null,
+      "interval": null,
+      "emails": null,
+      "description": "Empresa de Engenharia busca profissional Projetista de Tubulação em Belo Horizonte (Cidade Jardim).\n\nA Prevent Engenharia é uma empresa dedicada à prestação de serviços de engenharia. Com foco na qualidade e segurança, atua em diversos segmentos do setor. Seu compromisso é oferecer soluções eficientes e inovadoras para seus clientes.\n\n**Responsabilidades:**\n\nElaborar desenhos e documentos técnicos de tubulação conforme as especificações do projeto. Apoiar a definição de traçados, dimensões e interferências em conjunto com a equipe responsável. Acompanhar ajustes de projeto e atualizar informações técnicas sempre que necessário. Organizar e manter a documentação técnica relacionada aos projetos sob sua responsabilidade.\n\nAtuações anteriores em Engenheiro de Tubulação, Designer de Tubulação, Projetista de Sistemas de Tubulação ou Especialista em Tubulação podem indicar afinidade com algumas das atividades desta posição.\n\nTécnico completo Necessário experiência\n  \n**Remuneração e Benefícios:**\n\n* Salário: Faixa salarial será informada na entrevista.\n\n* Gympass |Plano de saúde |Plano odontológico |Seguro de Vida |Vale Alimentação |Vale Transporte\nCesta Natalidade.\n**Informações adicionais:**\n\n* Contrato: Efetivo - Presencial.\n* Período: Tempo Integral\n* Jornada: A combinar",
+      "search_term": "desenhista",
+      "search_mode": "hybrid",
+      "validation": "Validada",
+      "validated_url": "https://www.jobbol.com.br/vaga/239532-projetista-de-tubulacao?cidade=2310",
+      "validation_detail": {
+        "url": "https://www.jobbol.com.br/vaga/239532-projetista-de-tubulacao?cidade=2310",
+        "status_code": 200,
+        "final_url": "https://www.jobbol.com.br/vaga/239532-projetista-de-tubulacao",
+        "result": "Validada"
+      }
+    },
     {
       "site": "indeed",
       "title": "PROJETISTA HIDROSSANITÁRIO",
@@ -55,6 +136,34 @@
       }
     },
     {
+      "site": "indeed",
+      "title": "Projetista Master",
+      "company": "ERG ENGENHARIA",
+      "location": "Brumadinho, MG, Brazil",
+      "is_remote": false,
+      "job_type": null,
+      "job_level": null,
+      "date_posted": "2026-12-15",
+      "job_url": "https://br.indeed.com/viewjob?jk=979aebb1bbe090dd",
+      "job_url_direct": "https://erg-engenharia.careers.ats.bizneo.cloud/jobs/projetista-master",
+      "min_amount": 6499.0,
+      "max_amount": 6500.0,
+      "currency": "BRL",
+      "interval": "monthly",
+      "emails": null,
+      "description": "Analisar e dar orientação para levantamentos topográficos utilizando geotecnologias em escritório e campo;\n\nProcessar dados obtidos por estações totais, níveis, GNSS’s, lasers e VANT’s;\n\nProcessar poligonais (com estação total e pontos GNSS);\n\nAnalisar e dar orientação no desenvolvimento de produtos de topografia;\n\nDesenvolver projetos, plantas, as builts;\n\nProjetar, analisar e compatibilizar projetos conforme as normas técnicas e procedimentos;\n\nPlanejar e controlar atividades (dentro de um cronograma);\n\nPrestar suporte técnico às equipes de campo;\n\nElaborar relatórios técnicos dos projetos desenvolvidos;\n\nConsultar e seguir normas técnicas da (ABNT);\n\nColaborar na definição das diretrizes dos projetos;\n\nElaborar e conferir projetos.\n\nElaborar medições de volumes por superfície e áreas entre contratadas e fiscalização.\n\nDesenvolver projetos e malhas em 3D; tratar e processar nuvens de pontos.\n\nVerificar aderência da execução com o projeto.\n\nLincar projeto, planejamento, execução, e apresentação.\n\n  \n  \n  \n  \n\n**Requerimentos mínimos**\n-------------------------\n\nEscolaridade Ensino técnico ou superior completo em Edificações, Estradas, Agrimensura, Engenharia Civil ou áreas afins.\n\n  \n\nExperiência comprovada.\n\nConhecimentos/Habilidades necessários Conhecimento em topografia e geotecnologias e engenharia; Processamento de dados de drone/VANT, GNSS, estação total e laser scanner. Habilidade em software de desenvolvimento de projeto e processamento de geotecnologias.\n\nConhecimentos/Habilidades desejáveis Carteira de habilitação categoria B ativa.",
+      "search_term": "desenhista",
+      "search_mode": "hybrid",
+      "validation": "Validada",
+      "validated_url": "https://erg-engenharia.careers.ats.bizneo.cloud/jobs/projetista-master",
+      "validation_detail": {
+        "url": "https://erg-engenharia.careers.ats.bizneo.cloud/jobs/projetista-master",
+        "status_code": 200,
+        "final_url": "https://erg-engenharia.careers.ats.bizneo.cloud/jobs/projetista-master",
+        "result": "Validada"
+      }
+    },
+    {
       "site": "linkedin",
       "title": "SPE-828-26 - ANALISTA DE ENGENHARIA JÚNIOR COM FOCO EM ARQUITETURA - EDIFÍCIO SEDE - BELO HORIZONTE/MG",
       "company": "Sesc em Minas Gerais",
@@ -73,13 +182,13 @@
       "description": null,
       "search_term": "arquiteta",
       "search_mode": "hybrid",
-      "validation": "Validada",
-      "validated_url": "https://www.linkedin.com/jobs/view/4500758258",
+      "validation": "Não validada",
+      "validated_url": null,
       "validation_detail": {
         "url": "https://www.linkedin.com/jobs/view/4500758258",
-        "status_code": 200,
+        "status_code": 429,
         "final_url": "https://www.linkedin.com/jobs/view/4500758258",
-        "result": "Validada"
+        "result": "Não validada"
       }
     },
     {
@@ -116,8 +225,8 @@
       "company": "ISQ Brasil",
       "location": "Belo Horizonte, Minas Gerais, Brazil",
       "is_remote": false,
-      "job_type": null,
-      "job_level": null,
+      "job_type": "fulltime",
+      "job_level": "entry level",
       "date_posted": "2026-12-11",
       "job_url": "https://www.linkedin.com/jobs/view/4499181462",
       "job_url_direct": null,
@@ -126,7 +235,7 @@
       "currency": null,
       "interval": null,
       "emails": null,
-      "description": null,
+      "description": "**Descrição**\nVocê está buscando uma oportunidade que permita crescer e se desenvolver em um ambiente dinâmico e colaborativo? Temos uma posição aberta, ideal para quem deseja fazer parte de uma equipe comprometida com a excelência. Aqui, você encontrará um espaço para aplicar suas habilidades, contribuir com soluções e participar ativamente de um processo que impacta diretamente na qualidade dos produtos e serviços oferecidos. Valorizamos o potencial de cada colaborador e incentivamos o aprendizado contínuo, proporcionando a chance de se destacar e conquistar novos desafios. Se você tem interesse em atuar em um time que preza pela qualidade e pela inovação, não deixe essa oportunidade passar. Venha fazer parte de um ambiente estimulante, onde suas contribuições serão reconhecidas e valorizadas. Junte-se a nós e inicie uma nova etapa na sua carreira!\n  \n  \n**Responsabilidades e atribuições**\n\n* Desenvolver modelos tridimensionais de média e alta complexidade a partir de levantamentos de campo, nuvens de pontos e documentação existente.\n* Elaborar desenhos de fabricação, recuperação, adequação e montagem.\n* Desenvolver soluções de detalhamento para reparos e reforços estruturais.\n* Realizar tratamento e modelagem de nuvens de pontos provenientes de escaneamento 3D.\n* Executar levantamentos utilizando scanner tridimensional sem supervisão.\n* Realizar verificações de interferência e construtibilidade.\n* Elaborar listas de materiais e documentação de apoio à fabricação e montagem.\n* Garantir o atendimento aos procedimentos e padrões de qualidade da empresa.\n* Orientar estagiários, desenhistas e projetistas juniores.\n\n**Requisitos e qualificações**\n\n* Curso técnico conluído\n* Domínio intermediário a avançado dos softwares de modelagem e detalhamento utilizados pela empresa.\n* Conhecimento sólido de desenho técnico, leitura e interpretação de documentos de engenharia.\n* Capacidade de elaboração e revisão de modelos tridimensionais de média e alta complexidade.\n* Conhecimento em elaboração e conferência de listas de materiais (BOM).\n* Conhecimento em análises de interferência, fabricação e montagem.\n* Operação autônoma de scanner tridimensional e processamento de nuvens de pontos.\n* Conhecimento dos procedimentos, normas e padrões internos da empresa.\n* Conhecimento dos processos industriais relacionados aos projetos desenvolvidos.\n* Modelagem tridimensional avançada.\n* Detalhamento técnico de conjuntos, equipamentos e estruturas.\n* Compatibilização de projetos multidisciplinares.\n* Identificação e correção de inconsistências técnicas.\n* Análise crítica de documentos e entregáveis.\n* Revisão técnica de desenhos e modelos.\n* Planejamento e organização das atividades de projeto.\n* Senso de responsabilidade e comprometimento com prazos.\n* Capacidade analítica e resolução de problemas.\n* Atenção aos detalhes.\n* Organização e gestão do tempo.\n* Trabalho em equipe.\n* Comunicação clara e objetiva.\n* Proatividade na identificação de oportunidades de melhoria.\n* Postura colaborativa no apoio ao desenvolvimento de profissionais menos experientes.\n\n**Benefícios**\n\n* Vale Alimentação/Refeição\n* Plano de Saúde\n* Convênio com drogarias Araújo, Drogasil e Raia\n* TotalPass\n* Gympass\n* Convênio com o SESC\n* Seguro de vida\n* Vale transporte\n* C4life (Apoio psicológico, orientação jurídica e financeira)\n* Licenca Maternidade e Paternidade estendidas (Rede Cidadã)\n* Day Off\n* Plano Odontológico\n* Programa de Bônus\n* Plano de Carreiras\n* Parceria com instituições de ensino, descontos em graduação, pós-graduação e muito mais!",
       "search_term": "assistente de arquitetura",
       "search_mode": "hybrid",
       "validation": "Validada",
@@ -157,13 +266,13 @@
       "description": null,
       "search_term": "assistente de arquitetura",
       "search_mode": "hybrid",
-      "validation": "Validada",
-      "validated_url": "https://www.linkedin.com/jobs/view/4499177401",
+      "validation": "Não validada",
+      "validated_url": null,
       "validation_detail": {
         "url": "https://www.linkedin.com/jobs/view/4499177401",
-        "status_code": 200,
+        "status_code": 429,
         "final_url": "https://www.linkedin.com/jobs/view/4499177401",
-        "result": "Validada"
+        "result": "Não validada"
       }
     },
     {
