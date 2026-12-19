@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T14:18:44+00:00",
+  "generated_at": "2026-12-19T19:40:27+00:00",
   "hours_old": 168,
   "sites": {
     "linkedin": {
@@ -331,8 +331,8 @@
       "company": "Jobbol",
       "location": "Belo Horizonte, Minas Gerais, Brazil",
       "is_remote": false,
-      "job_type": null,
-      "job_level": null,
+      "job_type": "fulltime",
+      "job_level": "entry level",
       "date_posted": "2026-12-17",
       "job_url": "https://www.linkedin.com/jobs/view/4503738153",
       "job_url_direct": null,
@@ -341,7 +341,7 @@
       "currency": null,
       "interval": null,
       "emails": null,
-      "description": null,
+      "description": "Empresa de Engenharia busca profissional Desenhista de Metálica em Belo Horizonte (Cidade Jardim).\n  \n  \n**Responsabilidades**\nElaborar desenhos técnicos e projetos de estruturas metálicas conforme especificações. Interpretar plantas e documentos técnicos para desenvolvimento dos desenhos. Colaborar com a equipe de engenharia para ajustes e melhorias nos projetos. Acompanhar a execução dos desenhos para garantir conformidade com o planejamento.\n  \n  \nAtuações anteriores em Desenhista de Estruturas Metálicas, Desenhista de Estruturas de Aço, Desenhista de Componentes Metálicos ou Desenhista de Projetos Metálicos podem indicar afinidade com algumas das atividades desta posição.\n  \n  \n**Requisitos Desejáveis**\n**Escolaridade:**\nTécnico completo\n  \n  \n**Experiência:**\nNecessário experiência\n  \n  \n**Remuneração e Benefícios**\n\n* Salário: Faixa salarial será informada na entrevista.\n* Gympass |Plano de saúde |Plano odontológico |Seguro de Vida |Vale Alimentação |Vale Transporte\n* Cesta Natalidade.\n\n**Informações Adicionais**\n\n* Contrato: Efetivo. Presencial. Candidatos de Nova Lima, Sabará, Contagem ou Raposos também são considerados para esta vaga.\n* Período: Tempo Integral\n* Jornada: A combinar",
       "search_term": "assistente de arquitetura",
       "search_mode": "hybrid",
       "validation": "Validada",
@@ -359,8 +359,8 @@
       "company": "AFRY",
       "location": "Greater Belo Horizonte",
       "is_remote": false,
-      "job_type": null,
-      "job_level": null,
+      "job_type": "fulltime",
+      "job_level": "not applicable",
       "date_posted": "2026-12-16",
       "job_url": "https://www.linkedin.com/jobs/view/3994762578",
       "job_url_direct": null,
@@ -369,16 +369,16 @@
       "currency": null,
       "interval": null,
       "emails": null,
-      "description": null,
+      "description": "**Descrição da empresa**\nAFRY é uma empresa europeia líder em serviços de engenharia, projetos e consultoria, com alcance global. Nós aceleraremos a transição para uma sociedade mais sustentável. mais de 19 mil especialistas no mundo dedicados nas áreas de infraestrutura, indústria, energia e digitalização, criando soluções sustentáveis para as próximas gerações.\n  \n  \nNo Brasil, possui cerca de 1.400 colaboradores corajosos, dedicados e trabalhadores em equipe, e atende mais de 50 clientes de diversos setores.\n  \n  \n*Making Future*\n**Descrição do emprego**\n\n* Prestar suporte na elaboração de documentação na disciplina de utilidades de acordo com normas e padrões internas e/ou cliente;\n* Desejável experiência em projetos voltados para sistemas e utilidades, contemplando bombeamentos de água e ar comprimido, além de sistemas de HVAC. Atuação na elaboração de fluxogramas de engenharia, memórias de cálculo, relatórios técnicos e folhas de dados\n\n**Qualificações**\nBase teórica consolidada nas disciplinas de transferência de calor e fluidodinâmica;\n  \n  \nCurso técnico em mecatrônica, química e/ou mecânica\n  \n  \nDesejavel que esteja graduando Engenharias afins\n  \n  \n**Informação adicional**\n\n* Experiências anteriores em projetos voltados para sistemas de utilidades\n* Inglês será um diferencial;\n* Suporte direto ao supervisor de engenharia de utilidades;\n* Conhecimento e domínio em AutoCad\n\n*At AFRY, we engineer change in everything we do. Change happens when brave ideas come together. When we collaborate, innovate technology, and embrace challenging points of view. That’s how we're making future. We are actively looking for qualified candidates to join our inclusive and diverse teams across the globe. Join us in accelerating the transition towards a sustainable future.*",
       "search_term": "assistente de arquitetura",
       "search_mode": "hybrid",
-      "validation": "Validada",
-      "validated_url": "https://www.linkedin.com/jobs/view/3994762578",
+      "validation": "Não validada",
+      "validated_url": null,
       "validation_detail": {
         "url": "https://www.linkedin.com/jobs/view/3994762578",
-        "status_code": 200,
+        "status_code": 429,
         "final_url": "https://www.linkedin.com/jobs/view/3994762578",
-        "result": "Validada"
+        "result": "Não validada"
       }
     },
     {
