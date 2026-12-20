@@ -1,12 +1,15 @@
 {
-  "generated_at": "2026-12-19T19:40:27+00:00",
+  "generated_at": "2026-12-20T14:51:25+00:00",
   "hours_old": 168,
   "sites": {
     "linkedin": {
-      "ok_queries": 14,
-      "failed_queries": 0,
-      "raw_results": 210,
-      "errors": []
+      "ok_queries": 12,
+      "failed_queries": 2,
+      "raw_results": 180,
+      "errors": [
+        "projetista de arquitetura (hybrid): response status code 429 (blocked: use a proxy)",
+        "cadista (remote): response status code 429 (blocked: use a proxy)"
+      ]
     },
     "indeed": {
       "ok_queries": 14,
@@ -15,8 +18,36 @@
       "errors": []
     }
   },
-  "total_jobs": 14,
+  "total_jobs": 15,
   "jobs": [
+    {
+      "site": "indeed",
+      "title": "IT Analyst I (Arquitetura) - PcD",
+      "company": "Santander",
+      "location": "São Paulo, SP, Brazil",
+      "is_remote": false,
+      "job_type": "fulltime",
+      "job_level": null,
+      "date_posted": "2026-12-18",
+      "job_url": "https://br.indeed.com/viewjob?jk=0c1059215e31f631",
+      "job_url_direct": "https://santander.wd3.myworkdayjobs.com/en-US/SantanderCareers/job/SAO-PAULO/IT-Analyst-I--Arquitetura----PcD_Req1641027",
+      "min_amount": null,
+      "max_amount": null,
+      "currency": null,
+      "interval": null,
+      "emails": null,
+      "description": "IT Analyst I (Arquitetura) - PcDCountry: Brazil\n\n**Começa Agora**\n\nO Santander (www.santander.com) está evoluindo de uma marca global de grande impacto para uma organização orientada pela tecnologia, e as nossas pessoas estão no centro dessa jornada. Juntos, estamos conduzindo uma transformação centrada no cliente, que valoriza pensamento ousado, inovação e a coragem de desafiar o que é possível. Mais do que uma mudança estratégica, é uma oportunidade para quem busca aprender, crescer e fazer a diferença real. Temos um propósito claro: ajudar mais pessoas e empresas a prosperarem. E fazemos isso com uma forte cultura de risco, onde todos, em todos os níveis, têm um papel ativo e responsável na gestão de riscos.\n\nA F1RST é o futuro e sua carreira está aqui! Nossa cultura é baseada em “Pessoas, Inovação e Resultados”.\n  \n  \nFazemos parte do maior banco Internacional do Brasil, um dos maiores bancos do mundo. Promovendo serviços e experiências para os mais de 60 milhões de clientes de todo o ecossistema Santander.\n  \n  \nVenha fazer parte do time que tem como propósito apoiar as pessoas e fazer os negócios prosperarem.\n  \n  \nSomos apaixonados por tecnologia. Somos F1RST Digital Services.\n\n### **Descrição da vaga**\n\nA F1RST está à procura de um(a) Analista Júnior, vaga destinada a Pessoas com Deficiência (PCD), com base em São Paulo. A posição atuará na implementação de componentes de arquitetura de solução dos produtos de negócio do banco (cartões, Wealth Management & Investments e pagamentos) em DA&A - Cards WM&I & Payments, contribuindo para a construção de aplicações escaláveis e para a evolução das práticas de tecnologia da equipe. Estamos transformando a maneira como trabalhamos por meio da inovação, da tecnologia de ponta e de um ambiente que incentiva novas ideias.\n  \n  \n**Aqui seu papel será:**\n\n* Implementação dos componentes da solução em arquitetura de solução e integração (APIs, microsserviços, mensageria/eventos, dados, cloud), com supervisão;\n* Comunicação do andamento das atividades para a liderança;\n* Aplicação dos controles de segurança e conformidade nas entregas;\n* Uso de IA e das práticas de AI-DLC no trabalho;\n* Comunicação com outros times de tecnologia do Santander;\nUtilização plena da metodologia do Santander, cumprindo normas e controles.  \n\n  \n\n**O que buscamos em você:**\n\nNosso time é formado por pessoas com histórias, experiências e perspectivas únicas, e é isso que nos fortalece como organização. Buscamos talentos que queiram crescer, contribuir e evoluir com a gente, em um ambiente inclusivo, que valoriza e respeita as individualidades de cada pessoa. O Santander incentiva a diversidade e promove oportunidades iguais para todas as pessoas.\n\n  \n\n**Experiência exigida:**\n\n* Conhecimento básico de linguagens de programação e/ou engenharia de software;\n* Conhecimento das ferramentas do pacote Office 365;\nInglês: básico (conversação e escrita);  \n\n  \n\n**Formação:**\n\nFormação em tecnologia ou áreas correlatas.  \n\n\n\n**Competências:**  \n**Hard Skills**\n\n* Conhecimentos básicos em arquitetura de solução e integração (APIs, microsserviços, mensageria/eventos, dados, cloud);\n* Conhecimentos básicos de uso de IA no trabalho;\n* Conhecimento dos domínios regulatórios do contexto (BACEN, LGPD, PCI/cartões, PIX, antifraude/PLD);\n* Espanhol;\nConhecimento em VBA  \n\n**Softskills:**\n\n* Comunicação clara;\nOrganização;  \n\n  \n\n**Valorizamos o seu impacto:**\n\nSua contribuição importa e será reconhecida: Oferecemos um pacote de remuneração justo e competitivo, alinhado ao valor que você gera. Sabemos que reconhecimento vai além dos números. Nosso conjunto de benefícios foi pensado para apoiar sua vida pessoal, seu bem-estar e seu desenvolvimento profissional, em todas as fases da sua jornada:\n\n* Auxílio refeição;\n* Convênio médico;\n* Convênio Odontológico: Plano básico e intermediário;\n* Vale Transporte;\n* Flex Férias: 24 dias úteis de férias podendo ser divididos em até 6 vezes, e a cada 2 meses trabalhados você já pode aproveitar 4 dias úteis;\n* DayOff Aniversário;\n* Parceiros de academia: Wellhub, Totalpass;\n* Flex Working: Modelo de trabalho híbrido: 2 dias Home Office e 3 dias presenciais;\n* Plataformas de treinamento com mais de 100 mil cursos;\n* Linhas de carreira para o seu desenvolvimento profissional;\n* Flex Learning: Incentivo para estudos exclusivo a funcionários com Alta Performance;\n* Auxílio Creche;\n* Programa Nascer;\n* Licença Maternidade e Paternidade estendida;\n* Seguro de Vida;\n* Be Healthy - Programa que incentiva todos a terem hábitos mais saudáveis;\n* PAPE - Programa de apoio pessoal especializado.\n\nEstamos aqui para te apoiar, reconhecer suas conquistas e celebrar cada evolução, em todas as etapas da sua jornada. O Santander se orgulha de ser uma organização onde existem oportunidades iguais, independentemente de idade, gênero, deficiência, estado civil, raça, religião ou orientação sexual. Temos o compromisso de oferecer um processo de candidatura inclusivo e acessível a todas as pessoas candidatas. Se você se identificou com esta oportunidade, candidate-se. Pronto para dar o próximo passo na sua jornada?\n\n  \n\n#LI-Hybrid",
+      "search_term": "analista de arquitetura",
+      "search_mode": "remote",
+      "validation": "Não validada",
+      "validated_url": null,
+      "validation_detail": {
+        "url": "https://br.indeed.com/viewjob?jk=0c1059215e31f631",
+        "status_code": 401,
+        "final_url": "https://br.indeed.com/viewjob?jk=0c1059215e31f631",
+        "result": "Não validada"
+      }
+    },
     {
       "site": "indeed",
       "title": "PROJETISTA DE METÁLICA - Cidade Jardim (Prevent Engenharia)",
@@ -275,8 +306,8 @@
       "company": "Intertechne",
       "location": "Belo Horizonte, Minas Gerais, Brazil",
       "is_remote": false,
-      "job_type": null,
-      "job_level": null,
+      "job_type": "fulltime",
+      "job_level": "entry level",
       "date_posted": "2026-12-18",
       "job_url": "https://www.linkedin.com/jobs/view/4502973713",
       "job_url_direct": null,
@@ -285,16 +316,16 @@
       "currency": null,
       "interval": null,
       "emails": null,
-      "description": null,
+      "description": "Na\n**Intertechne**\n, somos mais do que projetistas e gerenciadores de obras: somos apaixonados pelo que fazemos.\n  \n  \nAcreditamos que contribuir para a implantação de obras essenciais à sobrevivência e ao bem-estar humano é um verdadeiro privilégio. Há 39 anos, iniciamos uma jornada marcada por desafios superados e conquistas memoráveis, sempre movidos pela paixão pelo universo da engenharia.\n  \n  \n**Nossa atuação ultrapassa fronteiras:**\nEstamos presentes em mais de 15 países, com projetos nos setores de Água e Energia, Infraestrutura, Óleo e Gás, Mineração, Novas Energias, Meio Ambiente e Gerenciamento. Em cada uma dessas áreas, contamos com líderes comprometidos em entregar soluções de excelência, porque esse é o jeito Intertechne de fazer acontecer!\n  \n  \nEstamos em busca de um(a) Engenheiro Projetista, para agregar ao time da Unidade de Infraestrutura.\n  \n  \n**Requisitos e Qualificações:**\n\n* Formação Técnica em estradas/edificações Ou Graduação cursando/completa em Engenharia Civil;\n* Experiência em desenvolvimento de projetos geométricos e de terraplenagem para infraestrutura civil;\n* Domínio nos softwares: AutoCAD, Auto CAD Civil 3D, Vehicle Tracking;\n* Conhecimento intermediário do Pacote Office;\n* Experiência em projetos rodoviários e aeroportuários será considerada diferencial.\n\n**Responsabilidades e Atribuições:**\n\n* Desenvolver/modelar projetos e desenhos de geometria;\n* Calcular e distribuir materiais de terraplenagem para obras de infraestrutura civil;\n* Produzir plantas, perfis, seções, detalhes construtivos e demais documentos gráficos;\n* Elaborar relatórios necessários ao projeto;\n* Organizar e manter atualizados os arquivos e documentação técnica dos projetos;\n* Participar de reuniões com clientes.\n\n**Comodidades:**\nAqui, valorizamos o bem-estar, o desenvolvimento e a qualidade de vida dos nossos profissionais. Conheça as comodidades oferecidas aos nossos prestadores de serviço:\n  \n  \nSaúde e Segurança\n  \n  \n\n* Reembolso para contratação de Plano de Saúde, extensível a dependentes elegíveis;\n* Seguro de Vida.\n\nQualidade de Vida e Bem-Estar\n  \n  \n\n* TotalPass (benefício voltado à saúde física e mental);\n* Day Off no aniversário;\n* Recesso Remunerado.\n\n️ Facilidades para o Dia a Dia\n  \n  \n\n* Rede de convênios e parcerias com restaurantes, lojas, instituições de ensino e diversos estabelecimentos.\n\n✨ Por que trabalhar conosco? Fazendo parte da nossa equipe, você encontrará um ambiente acolhedor, benefícios que apoiam seu desenvolvimento pessoal e profissional, além de iniciativas voltadas ao bem-estar, reconhecimento e equilíbrio entre vida pessoal e carreira.",
       "search_term": "arquiteta",
       "search_mode": "hybrid",
-      "validation": "Validada",
-      "validated_url": "https://www.linkedin.com/jobs/view/4502973713",
+      "validation": "Não validada",
+      "validated_url": null,
       "validation_detail": {
         "url": "https://www.linkedin.com/jobs/view/4502973713",
-        "status_code": 200,
+        "status_code": 429,
         "final_url": "https://www.linkedin.com/jobs/view/4502973713",
-        "result": "Validada"
+        "result": "Não validada"
       }
     },
     {
@@ -303,8 +334,8 @@
       "company": "Jobbol",
       "location": "Belo Horizonte, Minas Gerais, Brazil",
       "is_remote": false,
-      "job_type": "fulltime",
-      "job_level": "entry level",
+      "job_type": null,
+      "job_level": null,
       "date_posted": "2026-12-17",
       "job_url": "https://www.linkedin.com/jobs/view/4503722605",
       "job_url_direct": null,
@@ -313,7 +344,7 @@
       "currency": null,
       "interval": null,
       "emails": null,
-      "description": "Empresa de Engenharia busca profissional Projetista de Metálica em Belo Horizonte (Cidade Jardim).\n  \n  \n**Responsabilidades**\nElaborar desenhos técnicos e projetos de estruturas metálicas conforme especificações. Analisar e interpretar plantas, croquis e documentos técnicos para desenvolvimento dos projetos. Colaborar com equipes de engenharia e produção para garantir a viabilidade dos projetos. Realizar ajustes e revisões nos projetos conforme feedback e requisitos técnicos.\n  \n  \nAtuações anteriores em Engenheiro Projetista de Estruturas Metálicas, Designer de Estruturas Metálicas, Arquiteto de Estruturas Metálicas ou Técnico em Projetos Metálicos podem indicar afinidade com algumas das atividades desta posição.\n  \n  \n**Requisitos Desejáveis**\n**Escolaridade:**\nTécnico completo\n  \n  \n**Experiência:**\nNecessário experiência\n  \n  \n**Remuneração e Benefícios**\n\n* Salário: Faixa salarial será informada na entrevista.\n* Gympass |Plano de saúde |Plano odontológico |Seguro de Vida |Vale Alimentação |Vale Transporte\n* Cesta Natalidade.\n\n**Informações Adicionais**\n\n* Contrato: Efetivo. Presencial. Candidatos de Nova Lima, Sabará, Contagem ou Raposos também são considerados para esta vaga.\n* Período: Tempo Integral\n* Jornada: A combinar",
+      "description": null,
       "search_term": "assistente de arquitetura",
       "search_mode": "hybrid",
       "validation": "Validada",
@@ -331,8 +362,8 @@
       "company": "Jobbol",
       "location": "Belo Horizonte, Minas Gerais, Brazil",
       "is_remote": false,
-      "job_type": "fulltime",
-      "job_level": "entry level",
+      "job_type": null,
+      "job_level": null,
       "date_posted": "2026-12-17",
       "job_url": "https://www.linkedin.com/jobs/view/4503738153",
       "job_url_direct": null,
@@ -341,7 +372,7 @@
       "currency": null,
       "interval": null,
       "emails": null,
-      "description": "Empresa de Engenharia busca profissional Desenhista de Metálica em Belo Horizonte (Cidade Jardim).\n  \n  \n**Responsabilidades**\nElaborar desenhos técnicos e projetos de estruturas metálicas conforme especificações. Interpretar plantas e documentos técnicos para desenvolvimento dos desenhos. Colaborar com a equipe de engenharia para ajustes e melhorias nos projetos. Acompanhar a execução dos desenhos para garantir conformidade com o planejamento.\n  \n  \nAtuações anteriores em Desenhista de Estruturas Metálicas, Desenhista de Estruturas de Aço, Desenhista de Componentes Metálicos ou Desenhista de Projetos Metálicos podem indicar afinidade com algumas das atividades desta posição.\n  \n  \n**Requisitos Desejáveis**\n**Escolaridade:**\nTécnico completo\n  \n  \n**Experiência:**\nNecessário experiência\n  \n  \n**Remuneração e Benefícios**\n\n* Salário: Faixa salarial será informada na entrevista.\n* Gympass |Plano de saúde |Plano odontológico |Seguro de Vida |Vale Alimentação |Vale Transporte\n* Cesta Natalidade.\n\n**Informações Adicionais**\n\n* Contrato: Efetivo. Presencial. Candidatos de Nova Lima, Sabará, Contagem ou Raposos também são considerados para esta vaga.\n* Período: Tempo Integral\n* Jornada: A combinar",
+      "description": null,
       "search_term": "assistente de arquitetura",
       "search_mode": "hybrid",
       "validation": "Validada",
@@ -359,8 +390,8 @@
       "company": "AFRY",
       "location": "Greater Belo Horizonte",
       "is_remote": false,
-      "job_type": "fulltime",
-      "job_level": "not applicable",
+      "job_type": null,
+      "job_level": null,
       "date_posted": "2026-12-16",
       "job_url": "https://www.linkedin.com/jobs/view/3994762578",
       "job_url_direct": null,
@@ -369,16 +400,16 @@
       "currency": null,
       "interval": null,
       "emails": null,
-      "description": "**Descrição da empresa**\nAFRY é uma empresa europeia líder em serviços de engenharia, projetos e consultoria, com alcance global. Nós aceleraremos a transição para uma sociedade mais sustentável. mais de 19 mil especialistas no mundo dedicados nas áreas de infraestrutura, indústria, energia e digitalização, criando soluções sustentáveis para as próximas gerações.\n  \n  \nNo Brasil, possui cerca de 1.400 colaboradores corajosos, dedicados e trabalhadores em equipe, e atende mais de 50 clientes de diversos setores.\n  \n  \n*Making Future*\n**Descrição do emprego**\n\n* Prestar suporte na elaboração de documentação na disciplina de utilidades de acordo com normas e padrões internas e/ou cliente;\n* Desejável experiência em projetos voltados para sistemas e utilidades, contemplando bombeamentos de água e ar comprimido, além de sistemas de HVAC. Atuação na elaboração de fluxogramas de engenharia, memórias de cálculo, relatórios técnicos e folhas de dados\n\n**Qualificações**\nBase teórica consolidada nas disciplinas de transferência de calor e fluidodinâmica;\n  \n  \nCurso técnico em mecatrônica, química e/ou mecânica\n  \n  \nDesejavel que esteja graduando Engenharias afins\n  \n  \n**Informação adicional**\n\n* Experiências anteriores em projetos voltados para sistemas de utilidades\n* Inglês será um diferencial;\n* Suporte direto ao supervisor de engenharia de utilidades;\n* Conhecimento e domínio em AutoCad\n\n*At AFRY, we engineer change in everything we do. Change happens when brave ideas come together. When we collaborate, innovate technology, and embrace challenging points of view. That’s how we're making future. We are actively looking for qualified candidates to join our inclusive and diverse teams across the globe. Join us in accelerating the transition towards a sustainable future.*",
+      "description": null,
       "search_term": "assistente de arquitetura",
       "search_mode": "hybrid",
-      "validation": "Não validada",
-      "validated_url": null,
+      "validation": "Validada",
+      "validated_url": "https://www.linkedin.com/jobs/view/3994762578",
       "validation_detail": {
         "url": "https://www.linkedin.com/jobs/view/3994762578",
-        "status_code": 429,
+        "status_code": 200,
         "final_url": "https://www.linkedin.com/jobs/view/3994762578",
-        "result": "Não validada"
+        "result": "Validada"
       }
     },
     {
@@ -387,8 +418,8 @@
       "company": "Jobbol",
       "location": "Belo Horizonte, Minas Gerais, Brazil",
       "is_remote": false,
-      "job_type": "fulltime",
-      "job_level": "entry level",
+      "job_type": null,
+      "job_level": null,
       "date_posted": "2026-12-17",
       "job_url": "https://www.linkedin.com/jobs/view/4503732250",
       "job_url_direct": null,
@@ -397,16 +428,16 @@
       "currency": null,
       "interval": null,
       "emails": null,
-      "description": "Empresa de Engenharia busca profissional Desenhista de Incêndio em Belo Horizonte (Cidade Jardim).\n  \n  \n**Responsabilidades**\nElaborar desenhos técnicos relacionados à prevenção e combate a incêndio, conforme orientações recebidas. Apoiar a organização e atualização de projetos e documentos técnicos da área. Realizar ajustes e revisões em plantas e representações gráficas de acordo com as necessidades do trabalho. Auxiliar na compatibilização de informações técnicas com a equipe responsável pelos projetos.\n  \n  \nAtuações anteriores em Desenhista de Sistemas de Combate a Incêndio, Desenhista de Segurança Contra Incêndio, Desenhista de Projetos de Prevenção de Incêndios ou Desenhista de Sistemas de Alarme de Incêndio podem indicar afinidade com algumas das atividades desta posição.\n  \n  \n**Requisitos Desejáveis**\n**Escolaridade:**\nTécnico completo\n  \n  \n**Experiência:**\nNecessário experiência\n  \n  \n**Remuneração e Benefícios**\n\n* Salário: Faixa salarial será informada na entrevista.\n* Gympass |Plano de saúde |Plano odontológico |Seguro de Vida |Vale Alimentação |Vale Transporte\n* Cesta Natalidade.\n\n**Informações Adicionais**\n\n* Contrato: Efetivo. Presencial. Candidatos de Nova Lima, Sabará, Contagem ou Raposos também são considerados para esta vaga.\n* Período: Tempo Integral\n* Jornada: A combinar",
+      "description": null,
       "search_term": "cadista",
       "search_mode": "hybrid",
-      "validation": "Validada",
-      "validated_url": "https://www.linkedin.com/jobs/view/4503732250",
+      "validation": "Não validada",
+      "validated_url": null,
       "validation_detail": {
         "url": "https://www.linkedin.com/jobs/view/4503732250",
-        "status_code": 200,
+        "status_code": 429,
         "final_url": "https://www.linkedin.com/jobs/view/4503732250",
-        "result": "Validada"
+        "result": "Não validada"
       }
     }
   ]
