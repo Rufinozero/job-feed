@@ -1,24 +1,29 @@
 {
-  "generated_at": "2026-12-22T21:28:28+00:00",
+  "generated_at": "2026-12-23T16:35:13+00:00",
   "hours_old": 168,
   "sites": {
     "linkedin": {
-      "ok_queries": 12,
-      "failed_queries": 2,
-      "raw_results": 180,
+      "ok_queries": 7,
+      "failed_queries": 7,
+      "raw_results": 145,
       "errors": [
+        "analista de arquitetura (hybrid): response status code 429 (blocked: use a proxy)",
         "arquiteta (hybrid): response status code 429 (blocked: use a proxy)",
-        "projetista de arquitetura (hybrid): response status code 429 (blocked: use a proxy)"
+        "arquiteta (remote): response status code 429 (blocked: use a proxy)",
+        "arquiteto (remote): response status code 429 (blocked: use a proxy)",
+        "assistente de arquitetura (remote): response status code 429 (blocked: use a proxy)",
+        "cadista (remote): response status code 429 (blocked: use a proxy)",
+        "desenhista (remote): response status code 429 (blocked: use a proxy)"
       ]
     },
     "indeed": {
       "ok_queries": 14,
       "failed_queries": 0,
-      "raw_results": 89,
+      "raw_results": 88,
       "errors": []
     }
   },
-  "total_jobs": 16,
+  "total_jobs": 15,
   "jobs": [
     {
       "site": "indeed",
@@ -104,34 +109,6 @@
         "url": "https://jobs.arcadis.com/careers/job/563671533693000?domain=arcadis.com",
         "status_code": 200,
         "final_url": "https://jobs.arcadis.com/careers/job/563671533693000?domain=arcadis.com",
-        "result": "Validada"
-      }
-    },
-    {
-      "site": "indeed",
-      "title": "Projetista",
-      "company": "Investir Recursos Humanos",
-      "location": "Pedro Leopoldo, MG, Brazil",
-      "is_remote": false,
-      "job_type": null,
-      "job_level": null,
-      "date_posted": "2026-12-18",
-      "job_url": "https://br.indeed.com/viewjob?jk=53ced9793e6407b2",
-      "job_url_direct": "https://investirrh.vagas.solides.com.br/vaga/968382?origem=indeed",
-      "min_amount": null,
-      "max_amount": null,
-      "currency": null,
-      "interval": null,
-      "emails": null,
-      "description": "Estamos em busca de um(a) profissional com formação técnica, conhecimento em projetos mecânicos e domínio de ferramentas de desenho e modelagem 3D. A pessoa será responsável pelo desenvolvimento de projetos, detalhamento técnico e suporte às etapas de fabricação e montagem.\n\n**Informações da vaga**\n\n**Local:** Pedro Leopoldo/MG\n\n**Modalidade:** Presencial\n\n**Horário:** Segunda a sexta-feira, das 7h30 às 17h09.\n\n**Benefícios:** Plano de saúde e vale-alimentação.\n\n**Principais responsabilidades**\n\nDesenvolver projetos mecânicos desde a concepção até o detalhamento final.\n\nElaborar desenhos técnicos em 2D e modelagens em 3D.\n\nOrganizar e gerenciar arquivos e revisões de projetos no sistema PDM.\n\nElaborar listas de materiais e especificações técnicas.\n\nRealizar dimensionamento de componentes mecânicos.\n\nDesenvolver projetos considerando os processos de fabricação, soldagem, usinagem e montagem.\n\nGarantir a organização e atualização da documentação técnica dos projetos.\n\n**Requisitos e qualificações**\n\nFormação técnica em áreas relacionadas à Mecânica ou Projetos Mecânicos.\n\nDomínio do SolidWorks para modelagem 3D e elaboração de desenhos 2D.\n\nConhecimento em dimensionamento de componentes mecânicos.\n\nConhecimento de processos de fabricação, soldagem, usinagem e montagem.\n\nFamiliaridade com organização e gerenciamento de arquivos em sistema PDM.\n\nResidir em Pedro Leopoldo/MG ou região.\n\n**Perfil profissional**\n\nBuscamos um(a) profissional com raciocínio técnico, atenção aos detalhes, organização e capacidade de desenvolver soluções mecânicas, acompanhando as necessidades de fabricação e montagem.",
-      "search_term": "desenhista",
-      "search_mode": "hybrid",
-      "validation": "Validada",
-      "validated_url": "https://investirrh.vagas.solides.com.br/vaga/968382?origem=indeed",
-      "validation_detail": {
-        "url": "https://investirrh.vagas.solides.com.br/vaga/968382?origem=indeed",
-        "status_code": 200,
-        "final_url": "https://investirrh.vagas.solides.com.br/vaga/968382?origem=indeed",
         "result": "Validada"
       }
     },
@@ -248,30 +225,58 @@
       }
     },
     {
-      "site": "indeed",
-      "title": "PROJETISTA HIDROSSANITÁRIO",
-      "company": "PROERG ENGENHARIA E PROJETOS",
-      "location": "Belo Horizonte, MG, Brazil",
+      "site": "linkedin",
+      "title": "Projetista Pleno Estruturas Metálicas",
+      "company": "AFRY",
+      "location": "Greater Belo Horizonte",
       "is_remote": false,
-      "job_type": null,
-      "job_level": null,
-      "date_posted": "2026-12-16",
-      "job_url": "https://br.indeed.com/viewjob?jk=d7a5b42277da1197",
-      "job_url_direct": "https://www.empregare.com/pt-br/vaga-projetista-hidrossanitario-projetos-hidr_192564",
+      "job_type": "contract",
+      "job_level": "mid-senior level",
+      "date_posted": "2026-12-21",
+      "job_url": "https://www.linkedin.com/jobs/view/4472079747",
+      "job_url_direct": null,
       "min_amount": null,
       "max_amount": null,
       "currency": null,
       "interval": null,
       "emails": null,
-      "description": "**Descrição e Responsabilidades:**  \n**Horário:** De segunda à sexta, das 8h às 17h com 1h de almoço  \n**Nível:** Não Informado  \n**Regime de contratação:** Efetivo – CLT\n\n**REQUISITOS**\n\n* Experiência em projetos hidrossanitários prediais;\n* AutoCAD Avançado;\n* Formação técnica ou superior na área.\n\n**DIFERENCIAIS**\n\n* Conhecimento em Revit/BIM.\n\n **Requisitos:**\n\n**LOCAL DE TRABALHO**\n\nBairro Gutierrez – Belo Horizonte/MG.\n\n**ENVIE SEU CURRÍCULO**\n\n* E-mail: [E-MAIL REMOVIDO]\n* WhatsApp: [TELEFONE REMOVIDO]\n\n  \n**Benefícios:**  \nAssistência médica, Auxílio combustível, Auxílio creche, Bônus por resultado, Informado na entrevista, Vale-alimentação, Vale-transporte",
-      "search_term": "desenhista",
+      "description": "**Descrição da empresa**\nAFRY é uma empresa europeia líder em serviços de engenharia, projetos e consultoria, com alcance global. Nós aceleraremos a transição para uma sociedade mais sustentável. mais de 19 mil especialistas no mundo dedicados nas áreas de infraestrutura, indústria, energia e digitalização, criando soluções sustentáveis para as próximas gerações.\n  \n  \nNo Brasil, possui cerca de 1.400 colaboradores corajosos, dedicados e trabalhadores em equipe, e atende mais de 50 clientes de diversos setores.\n  \n  \n*Making Future*\n**Descrição da vaga**\nElaboração de desenhos de projeto e detalhamento de estruturas metálicas para obras industriais em plataformas 2D e 3D;\n  \n  \nDentre as atribuições, destacam-se:\n  \n  \n\n* Elaboração de desenhos de projeto básico e executivo 2D e 3D\n* Elaboração de desenhos de detalhamento de fabricação (detalhe e montagem);\n* Elaboração de Planilhas de Quantidades\n* Apoio a equipe na elaboração dos projetos\n* Verificação de desenhos de projeto\n* Participação em reuniões internas e externas (cliente)\n* Apoio a outras disciplinas;\n\n**Qualificações**\n\n* Ensino Médio / Técnico completo\n* 7 a 8 anos de atuação como projetista em projetos industriais\n* Conhecimento das normas técnicas pertinentes\n* Desejável experiência em projetos de mineração de grande porte\n* Experiência em extração de desenhos da plataforma 3D\n* Inglês intermediário\n* Pacote MS Office, com ênfase em MS Excel \\*\n* TEKLA / Revit\n* AutoCAD\n\n**Informações adicionais**\n\n* Trabalho presencial em Belo Horizonte; regime híbrido.\n\n*At AFRY, we engineer change in everything we do. Change happens when brave ideas come together. When we collaborate, innovate technology, and embrace challenging points of view. That’s how we're making future. We are actively looking for qualified candidates to join our inclusive and diverse teams across the globe. Join us in accelerating the transition towards a sustainable future.*",
+      "search_term": "projetista de arquitetura",
       "search_mode": "hybrid",
       "validation": "Validada",
-      "validated_url": "https://www.empregare.com/pt-br/vaga-projetista-hidrossanitario-projetos-hidr_192564",
+      "validated_url": "https://www.linkedin.com/jobs/view/4472079747",
       "validation_detail": {
-        "url": "https://www.empregare.com/pt-br/vaga-projetista-hidrossanitario-projetos-hidr_192564",
+        "url": "https://www.linkedin.com/jobs/view/4472079747",
         "status_code": 200,
-        "final_url": "https://www.empregare.com/pt-br/vaga-projetista-hidrossanitario-projetos-hidr_192564",
+        "final_url": "https://www.linkedin.com/jobs/view/4472079747",
+        "result": "Validada"
+      }
+    },
+    {
+      "site": "linkedin",
+      "title": "Projetista de Tubulação Sênior",
+      "company": "AFRY",
+      "location": "Greater Belo Horizonte",
+      "is_remote": false,
+      "job_type": null,
+      "job_level": null,
+      "date_posted": "2026-12-19",
+      "job_url": "https://www.linkedin.com/jobs/view/4471120336",
+      "job_url_direct": null,
+      "min_amount": null,
+      "max_amount": null,
+      "currency": null,
+      "interval": null,
+      "emails": null,
+      "description": null,
+      "search_term": "projetista de arquitetura",
+      "search_mode": "hybrid",
+      "validation": "Validada",
+      "validated_url": "https://www.linkedin.com/jobs/view/4471120336",
+      "validation_detail": {
+        "url": "https://www.linkedin.com/jobs/view/4471120336",
+        "status_code": 200,
+        "final_url": "https://www.linkedin.com/jobs/view/4471120336",
         "result": "Validada"
       }
     },
@@ -281,8 +286,8 @@
       "company": "Intertechne",
       "location": "Belo Horizonte, Minas Gerais, Brazil",
       "is_remote": false,
-      "job_type": "fulltime",
-      "job_level": "entry level",
+      "job_type": null,
+      "job_level": null,
       "date_posted": "2026-12-18",
       "job_url": "https://www.linkedin.com/jobs/view/4502973713",
       "job_url_direct": null,
@@ -291,8 +296,8 @@
       "currency": null,
       "interval": null,
       "emails": null,
-      "description": "Na\n**Intertechne**\n, somos mais do que projetistas e gerenciadores de obras: somos apaixonados pelo que fazemos.\n  \n  \nAcreditamos que contribuir para a implantação de obras essenciais à sobrevivência e ao bem-estar humano é um verdadeiro privilégio. Há 39 anos, iniciamos uma jornada marcada por desafios superados e conquistas memoráveis, sempre movidos pela paixão pelo universo da engenharia.\n  \n  \n**Nossa atuação ultrapassa fronteiras:**\nEstamos presentes em mais de 15 países, com projetos nos setores de Água e Energia, Infraestrutura, Óleo e Gás, Mineração, Novas Energias, Meio Ambiente e Gerenciamento. Em cada uma dessas áreas, contamos com líderes comprometidos em entregar soluções de excelência, porque esse é o jeito Intertechne de fazer acontecer!\n  \n  \nEstamos em busca de um(a) Engenheiro Projetista, para agregar ao time da Unidade de Infraestrutura.\n  \n  \n**Requisitos e Qualificações:**\n\n* Formação Técnica em estradas/edificações Ou Graduação cursando/completa em Engenharia Civil;\n* Experiência em desenvolvimento de projetos geométricos e de terraplenagem para infraestrutura civil;\n* Domínio nos softwares: AutoCAD, Auto CAD Civil 3D, Vehicle Tracking;\n* Conhecimento intermediário do Pacote Office;\n* Experiência em projetos rodoviários e aeroportuários será considerada diferencial.\n\n**Responsabilidades e Atribuições:**\n\n* Desenvolver/modelar projetos e desenhos de geometria;\n* Calcular e distribuir materiais de terraplenagem para obras de infraestrutura civil;\n* Produzir plantas, perfis, seções, detalhes construtivos e demais documentos gráficos;\n* Elaborar relatórios necessários ao projeto;\n* Organizar e manter atualizados os arquivos e documentação técnica dos projetos;\n* Participar de reuniões com clientes.\n\n**Comodidades:**\nAqui, valorizamos o bem-estar, o desenvolvimento e a qualidade de vida dos nossos profissionais. Conheça as comodidades oferecidas aos nossos prestadores de serviço:\n  \n  \nSaúde e Segurança\n  \n  \n\n* Reembolso para contratação de Plano de Saúde, extensível a dependentes elegíveis;\n* Seguro de Vida.\n\nQualidade de Vida e Bem-Estar\n  \n  \n\n* TotalPass (benefício voltado à saúde física e mental);\n* Day Off no aniversário;\n* Recesso Remunerado.\n\n️ Facilidades para o Dia a Dia\n  \n  \n\n* Rede de convênios e parcerias com restaurantes, lojas, instituições de ensino e diversos estabelecimentos.\n\n✨ Por que trabalhar conosco? Fazendo parte da nossa equipe, você encontrará um ambiente acolhedor, benefícios que apoiam seu desenvolvimento pessoal e profissional, além de iniciativas voltadas ao bem-estar, reconhecimento e equilíbrio entre vida pessoal e carreira.",
-      "search_term": "assistente de arquitetura",
+      "description": null,
+      "search_term": "projetista de arquitetura",
       "search_mode": "hybrid",
       "validation": "Validada",
       "validated_url": "https://www.linkedin.com/jobs/view/4502973713",
@@ -361,34 +366,6 @@
     },
     {
       "site": "linkedin",
-      "title": "Desenhista Projetista",
-      "company": "AFRY",
-      "location": "Greater Belo Horizonte",
-      "is_remote": false,
-      "job_type": null,
-      "job_level": null,
-      "date_posted": "2026-12-16",
-      "job_url": "https://www.linkedin.com/jobs/view/3994762578",
-      "job_url_direct": null,
-      "min_amount": null,
-      "max_amount": null,
-      "currency": null,
-      "interval": null,
-      "emails": null,
-      "description": null,
-      "search_term": "assistente de arquitetura",
-      "search_mode": "hybrid",
-      "validation": "Validada",
-      "validated_url": "https://www.linkedin.com/jobs/view/3994762578",
-      "validation_detail": {
-        "url": "https://www.linkedin.com/jobs/view/3994762578",
-        "status_code": 200,
-        "final_url": "https://www.linkedin.com/jobs/view/3994762578",
-        "result": "Validada"
-      }
-    },
-    {
-      "site": "linkedin",
       "title": "Projetista",
       "company": "Investirrh",
       "location": "Pedro Leopoldo, Minas Gerais, Brazil",
@@ -406,41 +383,13 @@
       "description": "Estamos em busca de um(a) profissional com formação técnica, conhecimento em projetos mecânicos e domínio de ferramentas de desenho e modelagem 3D. A pessoa será responsável pelo desenvolvimento de projetos, detalhamento técnico e suporte às etapas de fabricação e montagem.\n  \n  \n**Informações da vaga**\n**Local:**\nPedro Leopoldo/MG\n  \n  \n**Modalidade:**\nPresencial\n  \n  \n**Horário:**\nSegunda a sexta-feira, das 7h30 às 17h09.\n  \n  \n**Benefícios:**\nPlano de saúde e vale-alimentação.\n  \n  \n**Principais responsabilidades**\nDesenvolver projetos mecânicos desde a concepção até o detalhamento final.\n  \n  \nElaborar desenhos técnicos em 2D e modelagens em 3D.\n  \n  \nOrganizar e gerenciar arquivos e revisões de projetos no sistema PDM.\n  \n  \nElaborar listas de materiais e especificações técnicas.\n  \n  \nRealizar dimensionamento de componentes mecânicos.\n  \n  \nDesenvolver projetos considerando os processos de fabricação, soldagem, usinagem e montagem.\n  \n  \nGarantir a organização e atualização da documentação técnica dos projetos.\n  \n  \n**Requisitos e qualificações**\nFormação técnica em áreas relacionadas à Mecânica ou Projetos Mecânicos.\n  \n  \nDomínio do SolidWorks para modelagem 3D e elaboração de desenhos 2D.\n  \n  \nConhecimento em dimensionamento de componentes mecânicos.\n  \n  \nConhecimento de processos de fabricação, soldagem, usinagem e montagem.\n  \n  \nFamiliaridade com organização e gerenciamento de arquivos em sistema PDM.\n  \n  \nResidir em Pedro Leopoldo/MG ou região.\n  \n  \n**Perfil profissional**\nBuscamos um(a) profissional com raciocínio técnico, atenção aos detalhes, organização e capacidade de desenvolver soluções mecânicas, acompanhando as necessidades de fabricação e montagem.",
       "search_term": "cadista",
       "search_mode": "hybrid",
-      "validation": "Validada",
-      "validated_url": "https://www.linkedin.com/jobs/view/4504547488",
+      "validation": "Não validada",
+      "validated_url": null,
       "validation_detail": {
         "url": "https://www.linkedin.com/jobs/view/4504547488",
-        "status_code": 200,
+        "status_code": 429,
         "final_url": "https://www.linkedin.com/jobs/view/4504547488",
-        "result": "Validada"
-      }
-    },
-    {
-      "site": "linkedin",
-      "title": "Desenhista de Incêndio",
-      "company": "Jobbol",
-      "location": "Belo Horizonte, Minas Gerais, Brazil",
-      "is_remote": false,
-      "job_type": "fulltime",
-      "job_level": "entry level",
-      "date_posted": "2026-12-17",
-      "job_url": "https://www.linkedin.com/jobs/view/4503732250",
-      "job_url_direct": null,
-      "min_amount": null,
-      "max_amount": null,
-      "currency": null,
-      "interval": null,
-      "emails": null,
-      "description": "Empresa de Engenharia busca profissional Desenhista de Incêndio em Belo Horizonte (Cidade Jardim).\n  \n  \n**Responsabilidades**\nElaborar desenhos técnicos relacionados à prevenção e combate a incêndio, conforme orientações recebidas. Apoiar a organização e atualização de projetos e documentos técnicos da área. Realizar ajustes e revisões em plantas e representações gráficas de acordo com as necessidades do trabalho. Auxiliar na compatibilização de informações técnicas com a equipe responsável pelos projetos.\n  \n  \nAtuações anteriores em Desenhista de Sistemas de Combate a Incêndio, Desenhista de Segurança Contra Incêndio, Desenhista de Projetos de Prevenção de Incêndios ou Desenhista de Sistemas de Alarme de Incêndio podem indicar afinidade com algumas das atividades desta posição.\n  \n  \n**Requisitos Desejáveis**\n**Escolaridade:**\nTécnico completo\n  \n  \n**Experiência:**\nNecessário experiência\n  \n  \n**Remuneração e Benefícios**\n\n* Salário: Faixa salarial será informada na entrevista.\n* Gympass |Plano de saúde |Plano odontológico |Seguro de Vida |Vale Alimentação |Vale Transporte\n* Cesta Natalidade.\n\n**Informações Adicionais**\n\n* Contrato: Efetivo. Presencial. Candidatos de Nova Lima, Sabará, Contagem ou Raposos também são considerados para esta vaga.\n* Período: Tempo Integral\n* Jornada: A combinar",
-      "search_term": "cadista",
-      "search_mode": "hybrid",
-      "validation": "Validada",
-      "validated_url": "https://www.linkedin.com/jobs/view/4503732250",
-      "validation_detail": {
-        "url": "https://www.linkedin.com/jobs/view/4503732250",
-        "status_code": 200,
-        "final_url": "https://www.linkedin.com/jobs/view/4503732250",
-        "result": "Validada"
+        "result": "Não validada"
       }
     },
     {
@@ -468,6 +417,34 @@
         "url": "https://br.indeed.com/viewjob?jk=227ece97df5384de",
         "status_code": 401,
         "final_url": "https://br.indeed.com/viewjob?jk=227ece97df5384de",
+        "result": "Não validada"
+      }
+    },
+    {
+      "site": "indeed",
+      "title": "Projetista",
+      "company": "Investir Recursos Humanos",
+      "location": "Pedro Leopoldo, MG, Brazil",
+      "is_remote": false,
+      "job_type": null,
+      "job_level": null,
+      "date_posted": "2026-12-21",
+      "job_url": "https://br.indeed.com/viewjob?jk=d2652b97de27f2d5",
+      "job_url_direct": null,
+      "min_amount": null,
+      "max_amount": null,
+      "currency": null,
+      "interval": null,
+      "emails": null,
+      "description": "Estamos em busca de um(a) profissional com formação técnica, conhecimento em projetos mecânicos e domínio de ferramentas de desenho e modelagem 3D. A pessoa será responsável pelo desenvolvimento de projetos, detalhamento técnico e suporte às etapas de fabricação e montagem.\n\n**Informações da vaga**\n\n**Local:** Pedro Leopoldo/MG\n\n**Modalidade:** Presencial\n\n**Horário:** Segunda a sexta-feira, das 7h30 às 17h09.\n\n**Benefícios:** Plano de saúde e vale-alimentação.\n\n**Principais responsabilidades**\n\nDesenvolver projetos mecânicos desde a concepção até o detalhamento final.\n\nElaborar desenhos técnicos em 2D e modelagens em 3D.\n\nOrganizar e gerenciar arquivos e revisões de projetos no sistema PDM.\n\nElaborar listas de materiais e especificações técnicas.\n\nRealizar dimensionamento de componentes mecânicos.\n\nDesenvolver projetos considerando os processos de fabricação, soldagem, usinagem e montagem.\n\nGarantir a organização e atualização da documentação técnica dos projetos.\n\n**Requisitos e qualificações**\n\nFormação técnica em áreas relacionadas à Mecânica ou Projetos Mecânicos.\n\nDomínio do SolidWorks para modelagem 3D e elaboração de desenhos 2D.\n\nConhecimento em dimensionamento de componentes mecânicos.\n\nConhecimento de processos de fabricação, soldagem, usinagem e montagem.\n\nFamiliaridade com organização e gerenciamento de arquivos em sistema PDM.\n\nResidir em Pedro Leopoldo/MG ou região.\n\n**Perfil profissional**\n\nBuscamos um(a) profissional com raciocínio técnico, atenção aos detalhes, organização e capacidade de desenvolver soluções mecânicas, acompanhando as necessidades de fabricação e montagem.\n\nBenefícios:\n\n* Assistência médica\n* Vale-alimentação\n* Vale-transporte\n\nPergunta(s) de seleção:\n\n* Informe seu último salário.\n\nLocal do trabalho: Presencial",
+      "search_term": "desenhista",
+      "search_mode": "hybrid",
+      "validation": "Não validada",
+      "validated_url": null,
+      "validation_detail": {
+        "url": "https://br.indeed.com/viewjob?jk=d2652b97de27f2d5",
+        "status_code": 401,
+        "final_url": "https://br.indeed.com/viewjob?jk=d2652b97de27f2d5",
         "result": "Não validada"
       }
     }
