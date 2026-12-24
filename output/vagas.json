@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T21:06:45+00:00",
+  "generated_at": "2026-12-24T15:51:17+00:00",
   "hours_old": 168,
   "sites": {
     "linkedin": {
@@ -11,11 +11,11 @@
     "indeed": {
       "ok_queries": 14,
       "failed_queries": 0,
-      "raw_results": 91,
+      "raw_results": 70,
       "errors": []
     }
   },
-  "total_jobs": 16,
+  "total_jobs": 12,
   "jobs": [
     {
       "site": "indeed",
@@ -50,34 +50,6 @@
     },
     {
       "site": "indeed",
-      "title": "PROJETISTA DE METÁLICA - Cidade Jardim (Prevent Engenharia)",
-      "company": "Jobbol",
-      "location": "Belo Horizonte, MG, Brazil",
-      "is_remote": false,
-      "job_type": "fulltime",
-      "job_level": null,
-      "date_posted": "2026-12-17",
-      "job_url": "https://br.indeed.com/viewjob?jk=fb8830dbff8b181f",
-      "job_url_direct": "https://www.jobbol.com.br/vaga/239531-projetista-de-metalica?cidade=2310",
-      "min_amount": null,
-      "max_amount": null,
-      "currency": null,
-      "interval": null,
-      "emails": null,
-      "description": "Empresa de Engenharia busca profissional Projetista de Metálica em Belo Horizonte (Cidade Jardim).\n\nA Prevent Engenharia é uma empresa dedicada à prestação de serviços de engenharia. Com foco na qualidade e segurança, atua em diversos segmentos do setor. Seu compromisso é oferecer soluções eficientes e inovadoras para seus clientes.\n\n**Responsabilidades:**\n\nElaborar desenhos técnicos e projetos de estruturas metálicas conforme especificações. Analisar e interpretar plantas, croquis e documentos técnicos para desenvolvimento dos projetos. Colaborar com equipes de engenharia e produção para garantir a viabilidade dos projetos. Realizar ajustes e revisões nos projetos conforme feedback e requisitos técnicos.\n\nAtuações anteriores em Engenheiro Projetista de Estruturas Metálicas, Designer de Estruturas Metálicas, Arquiteto de Estruturas Metálicas ou Técnico em Projetos Metálicos podem indicar afinidade com algumas das atividades desta posição.\n\nTécnico completo Necessário experiência\n  \n**Remuneração e Benefícios:**\n\n* Salário: Faixa salarial será informada na entrevista.\n\n* Gympass |Plano de saúde |Plano odontológico |Seguro de Vida |Vale Alimentação |Vale Transporte\nCesta Natalidade.\n**Informações adicionais:**\n\n* #VagaUrgente\n* Contrato: Efetivo - Presencial.\n* Período: Tempo Integral\n* Jornada: A combinar",
-      "search_term": "arquiteta",
-      "search_mode": "hybrid",
-      "validation": "Validada",
-      "validated_url": "https://www.jobbol.com.br/vaga/239531-projetista-de-metalica?cidade=2310",
-      "validation_detail": {
-        "url": "https://www.jobbol.com.br/vaga/239531-projetista-de-metalica?cidade=2310",
-        "status_code": 200,
-        "final_url": "https://www.jobbol.com.br/vaga/239531-projetista-de-metalica",
-        "result": "Validada"
-      }
-    },
-    {
-      "site": "indeed",
       "title": "PROJETISTA SR_6754",
       "company": "Arcadis",
       "location": "Belo Horizonte, MG, Brazil",
@@ -101,34 +73,6 @@
         "url": "https://jobs.arcadis.com/careers/job/563671533693000?domain=arcadis.com",
         "status_code": 200,
         "final_url": "https://jobs.arcadis.com/careers/job/563671533693000?domain=arcadis.com",
-        "result": "Validada"
-      }
-    },
-    {
-      "site": "indeed",
-      "title": "Projetista",
-      "company": "Investir Recursos Humanos",
-      "location": "Pedro Leopoldo, MG, Brazil",
-      "is_remote": false,
-      "job_type": null,
-      "job_level": null,
-      "date_posted": "2026-12-18",
-      "job_url": "https://br.indeed.com/viewjob?jk=53ced9793e6407b2",
-      "job_url_direct": "https://investirrh.vagas.solides.com.br/vaga/968382?origem=indeed",
-      "min_amount": null,
-      "max_amount": null,
-      "currency": null,
-      "interval": null,
-      "emails": null,
-      "description": "Estamos em busca de um(a) profissional com formação técnica, conhecimento em projetos mecânicos e domínio de ferramentas de desenho e modelagem 3D. A pessoa será responsável pelo desenvolvimento de projetos, detalhamento técnico e suporte às etapas de fabricação e montagem.\n\n**Informações da vaga**\n\n**Local:** Pedro Leopoldo/MG\n\n**Modalidade:** Presencial\n\n**Horário:** Segunda a sexta-feira, das 7h30 às 17h09.\n\n**Benefícios:** Plano de saúde e vale-alimentação.\n\n**Principais responsabilidades**\n\nDesenvolver projetos mecânicos desde a concepção até o detalhamento final.\n\nElaborar desenhos técnicos em 2D e modelagens em 3D.\n\nOrganizar e gerenciar arquivos e revisões de projetos no sistema PDM.\n\nElaborar listas de materiais e especificações técnicas.\n\nRealizar dimensionamento de componentes mecânicos.\n\nDesenvolver projetos considerando os processos de fabricação, soldagem, usinagem e montagem.\n\nGarantir a organização e atualização da documentação técnica dos projetos.\n\n**Requisitos e qualificações**\n\nFormação técnica em áreas relacionadas à Mecânica ou Projetos Mecânicos.\n\nDomínio do SolidWorks para modelagem 3D e elaboração de desenhos 2D.\n\nConhecimento em dimensionamento de componentes mecânicos.\n\nConhecimento de processos de fabricação, soldagem, usinagem e montagem.\n\nFamiliaridade com organização e gerenciamento de arquivos em sistema PDM.\n\nResidir em Pedro Leopoldo/MG ou região.\n\n**Perfil profissional**\n\nBuscamos um(a) profissional com raciocínio técnico, atenção aos detalhes, organização e capacidade de desenvolver soluções mecânicas, acompanhando as necessidades de fabricação e montagem.",
-      "search_term": "desenhista",
-      "search_mode": "hybrid",
-      "validation": "Validada",
-      "validated_url": "https://investirrh.vagas.solides.com.br/vaga/968382?origem=indeed",
-      "validation_detail": {
-        "url": "https://investirrh.vagas.solides.com.br/vaga/968382?origem=indeed",
-        "status_code": 200,
-        "final_url": "https://investirrh.vagas.solides.com.br/vaga/968382?origem=indeed",
         "result": "Validada"
       }
     },
@@ -161,97 +105,13 @@
       }
     },
     {
-      "site": "indeed",
-      "title": "DESENHISTA DE INCÊNDIO - Cidade Jardim (Prevent Engenharia)",
-      "company": "Jobbol",
-      "location": "Belo Horizonte, MG, Brazil",
-      "is_remote": false,
-      "job_type": "fulltime",
-      "job_level": null,
-      "date_posted": "2026-12-17",
-      "job_url": "https://br.indeed.com/viewjob?jk=e7ebd1d8a17ee229",
-      "job_url_direct": "https://www.jobbol.com.br/vaga/239539-desenhista-de-incendio?cidade=2310",
-      "min_amount": null,
-      "max_amount": null,
-      "currency": null,
-      "interval": null,
-      "emails": null,
-      "description": "Empresa de Engenharia busca profissional Desenhista de Incêndio em Belo Horizonte (Cidade Jardim).\n\nA Prevent Engenharia é uma empresa dedicada à prestação de serviços de engenharia. Com foco na qualidade e segurança, atua em diversos segmentos do setor. Seu compromisso é oferecer soluções eficientes e inovadoras para seus clientes.\n\n**Responsabilidades:**\n\nElaborar desenhos técnicos relacionados à prevenção e combate a incêndio, conforme orientações recebidas. Apoiar a organização e atualização de projetos e documentos técnicos da área. Realizar ajustes e revisões em plantas e representações gráficas de acordo com as necessidades do trabalho. Auxiliar na compatibilização de informações técnicas com a equipe responsável pelos projetos.\n\nAtuações anteriores em Desenhista de Sistemas de Combate a Incêndio, Desenhista de Segurança Contra Incêndio, Desenhista de Projetos de Prevenção de Incêndios ou Desenhista de Sistemas de Alarme de Incêndio podem indicar afinidade com algumas das atividades desta posição.\n\nTécnico completo Necessário experiência\n  \n**Remuneração e Benefícios:**\n\n* Salário: Faixa salarial será informada na entrevista.\n\n* Gympass |Plano de saúde |Plano odontológico |Seguro de Vida |Vale Alimentação |Vale Transporte\nCesta Natalidade.\n**Informações adicionais:**\n\n* #VagaUrgente\n* Contrato: Efetivo - Presencial.\n* Período: Tempo Integral\n* Jornada: A combinar",
-      "search_term": "desenhista",
-      "search_mode": "hybrid",
-      "validation": "Validada",
-      "validated_url": "https://www.jobbol.com.br/vaga/239539-desenhista-de-incendio?cidade=2310",
-      "validation_detail": {
-        "url": "https://www.jobbol.com.br/vaga/239539-desenhista-de-incendio?cidade=2310",
-        "status_code": 200,
-        "final_url": "https://www.jobbol.com.br/vaga/239539-desenhista-de-incendio",
-        "result": "Validada"
-      }
-    },
-    {
-      "site": "indeed",
-      "title": "DESENHISTA DE METÁLICA - Cidade Jardim (Prevent Engenharia)",
-      "company": "Jobbol",
-      "location": "Belo Horizonte, MG, Brazil",
-      "is_remote": false,
-      "job_type": "fulltime",
-      "job_level": null,
-      "date_posted": "2026-12-17",
-      "job_url": "https://br.indeed.com/viewjob?jk=30c1f7d96af98d4c",
-      "job_url_direct": "https://www.jobbol.com.br/vaga/239534-desenhista-de-metalica?cidade=2310",
-      "min_amount": null,
-      "max_amount": null,
-      "currency": null,
-      "interval": null,
-      "emails": null,
-      "description": "Empresa de Engenharia busca profissional Desenhista de Metálica em Belo Horizonte (Cidade Jardim).\n\nA Prevent Engenharia é uma empresa dedicada à prestação de serviços de engenharia. Com foco na qualidade e segurança, atua em diversos segmentos do setor. Seu compromisso é oferecer soluções eficientes e inovadoras para seus clientes.\n\n**Responsabilidades:**\n\nElaborar desenhos técnicos e projetos de estruturas metálicas conforme especificações. Interpretar plantas e documentos técnicos para desenvolvimento dos desenhos. Colaborar com a equipe de engenharia para ajustes e melhorias nos projetos. Acompanhar a execução dos desenhos para garantir conformidade com o planejamento.\n\nAtuações anteriores em Desenhista de Estruturas Metálicas, Desenhista de Estruturas de Aço, Desenhista de Componentes Metálicos ou Desenhista de Projetos Metálicos podem indicar afinidade com algumas das atividades desta posição.\n\nTécnico completo Necessário experiência\n  \n**Remuneração e Benefícios:**\n\n* Salário: Faixa salarial será informada na entrevista.\n\n* Gympass |Plano de saúde |Plano odontológico |Seguro de Vida |Vale Alimentação |Vale Transporte\nCesta Natalidade.\n**Informações adicionais:**\n\n* #VagaUrgente\n* Contrato: Efetivo - Presencial.\n* Período: Tempo Integral\n* Jornada: A combinar",
-      "search_term": "desenhista",
-      "search_mode": "hybrid",
-      "validation": "Validada",
-      "validated_url": "https://www.jobbol.com.br/vaga/239534-desenhista-de-metalica?cidade=2310",
-      "validation_detail": {
-        "url": "https://www.jobbol.com.br/vaga/239534-desenhista-de-metalica?cidade=2310",
-        "status_code": 200,
-        "final_url": "https://www.jobbol.com.br/vaga/239534-desenhista-de-metalica",
-        "result": "Validada"
-      }
-    },
-    {
-      "site": "indeed",
-      "title": "PROJETISTA DE TUBULAÇÃO - Cidade Jardim (Prevent Engenharia)",
-      "company": "Jobbol",
-      "location": "Belo Horizonte, MG, Brazil",
-      "is_remote": false,
-      "job_type": "fulltime",
-      "job_level": null,
-      "date_posted": "2026-12-17",
-      "job_url": "https://br.indeed.com/viewjob?jk=cb0a27d1a97181f0",
-      "job_url_direct": "https://www.jobbol.com.br/vaga/239532-projetista-de-tubulacao?cidade=2310",
-      "min_amount": null,
-      "max_amount": null,
-      "currency": null,
-      "interval": null,
-      "emails": null,
-      "description": "Empresa de Engenharia busca profissional Projetista de Tubulação em Belo Horizonte (Cidade Jardim).\n\nA Prevent Engenharia é uma empresa dedicada à prestação de serviços de engenharia. Com foco na qualidade e segurança, atua em diversos segmentos do setor. Seu compromisso é oferecer soluções eficientes e inovadoras para seus clientes.\n\n**Responsabilidades:**\n\nElaborar desenhos e documentos técnicos de tubulação conforme as especificações do projeto. Apoiar a definição de traçados, dimensões e interferências em conjunto com a equipe responsável. Acompanhar ajustes de projeto e atualizar informações técnicas sempre que necessário. Organizar e manter a documentação técnica relacionada aos projetos sob sua responsabilidade.\n\nAtuações anteriores em Engenheiro de Tubulação, Designer de Tubulação, Projetista de Sistemas de Tubulação ou Especialista em Tubulação podem indicar afinidade com algumas das atividades desta posição.\n\nTécnico completo Necessário experiência\n  \n**Remuneração e Benefícios:**\n\n* Salário: Faixa salarial será informada na entrevista.\n\n* Gympass |Plano de saúde |Plano odontológico |Seguro de Vida |Vale Alimentação |Vale Transporte\nCesta Natalidade.\n**Informações adicionais:**\n\n* #VagaUrgente\n* Contrato: Efetivo - Presencial.\n* Período: Tempo Integral\n* Jornada: A combinar",
-      "search_term": "desenhista",
-      "search_mode": "hybrid",
-      "validation": "Validada",
-      "validated_url": "https://www.jobbol.com.br/vaga/239532-projetista-de-tubulacao?cidade=2310",
-      "validation_detail": {
-        "url": "https://www.jobbol.com.br/vaga/239532-projetista-de-tubulacao?cidade=2310",
-        "status_code": 200,
-        "final_url": "https://www.jobbol.com.br/vaga/239532-projetista-de-tubulacao",
-        "result": "Validada"
-      }
-    },
-    {
       "site": "linkedin",
       "title": "Projetista Pleno Estruturas Metálicas",
       "company": "AFRY",
       "location": "Greater Belo Horizonte",
       "is_remote": false,
-      "job_type": "contract",
-      "job_level": "mid-senior level",
+      "job_type": null,
+      "job_level": null,
       "date_posted": "2026-12-21",
       "job_url": "https://www.linkedin.com/jobs/view/4472079747",
       "job_url_direct": null,
@@ -260,16 +120,16 @@
       "currency": null,
       "interval": null,
       "emails": null,
-      "description": "**Descrição da empresa**\nAFRY é uma empresa europeia líder em serviços de engenharia, projetos e consultoria, com alcance global. Nós aceleraremos a transição para uma sociedade mais sustentável. mais de 19 mil especialistas no mundo dedicados nas áreas de infraestrutura, indústria, energia e digitalização, criando soluções sustentáveis para as próximas gerações.\n  \n  \nNo Brasil, possui cerca de 1.400 colaboradores corajosos, dedicados e trabalhadores em equipe, e atende mais de 50 clientes de diversos setores.\n  \n  \n*Making Future*\n**Descrição da vaga**\nElaboração de desenhos de projeto e detalhamento de estruturas metálicas para obras industriais em plataformas 2D e 3D;\n  \n  \nDentre as atribuições, destacam-se:\n  \n  \n\n* Elaboração de desenhos de projeto básico e executivo 2D e 3D\n* Elaboração de desenhos de detalhamento de fabricação (detalhe e montagem);\n* Elaboração de Planilhas de Quantidades\n* Apoio a equipe na elaboração dos projetos\n* Verificação de desenhos de projeto\n* Participação em reuniões internas e externas (cliente)\n* Apoio a outras disciplinas;\n\n**Qualificações**\n\n* Ensino Médio / Técnico completo\n* 7 a 8 anos de atuação como projetista em projetos industriais\n* Conhecimento das normas técnicas pertinentes\n* Desejável experiência em projetos de mineração de grande porte\n* Experiência em extração de desenhos da plataforma 3D\n* Inglês intermediário\n* Pacote MS Office, com ênfase em MS Excel \\*\n* TEKLA / Revit\n* AutoCAD\n\n**Informações adicionais**\n\n* Trabalho presencial em Belo Horizonte; regime híbrido.\n\n*At AFRY, we engineer change in everything we do. Change happens when brave ideas come together. When we collaborate, innovate technology, and embrace challenging points of view. That’s how we're making future. We are actively looking for qualified candidates to join our inclusive and diverse teams across the globe. Join us in accelerating the transition towards a sustainable future.*",
+      "description": null,
       "search_term": "arquiteta",
       "search_mode": "hybrid",
-      "validation": "Não validada",
-      "validated_url": null,
+      "validation": "Validada",
+      "validated_url": "https://www.linkedin.com/jobs/view/4472079747",
       "validation_detail": {
         "url": "https://www.linkedin.com/jobs/view/4472079747",
-        "status_code": 429,
+        "status_code": 200,
         "final_url": "https://www.linkedin.com/jobs/view/4472079747",
-        "result": "Não validada"
+        "result": "Validada"
       }
     },
     {
@@ -306,8 +166,8 @@
       "company": "AFRY",
       "location": "Greater Belo Horizonte",
       "is_remote": false,
-      "job_type": "fulltime",
-      "job_level": "not applicable",
+      "job_type": null,
+      "job_level": null,
       "date_posted": "2026-12-19",
       "job_url": "https://www.linkedin.com/jobs/view/4471120336",
       "job_url_direct": null,
@@ -316,7 +176,7 @@
       "currency": null,
       "interval": null,
       "emails": null,
-      "description": "**Descrição da empresa**\nAFRY é uma empresa europeia líder em serviços de engenharia, projetos e consultoria, com alcance global. Nós aceleraremos a transição para uma sociedade mais sustentável. mais de 19 mil especialistas no mundo dedicados nas áreas de infraestrutura, indústria, energia e digitalização, criando soluções sustentáveis para as próximas gerações.\n  \n  \nNo Brasil, possui cerca de 1.000 colaboradores corajosos, dedicados e trabalhadores em equipe, e atende mais de 50 clientes de diversos setores.\n  \n  \n*Making Future*\n**Descrição da vaga**\nDesenvolver modelos tridimensionais, desenhos e documentos técnicos da disciplina de Tubulação, assegurando que as soluções propostas atendam aos requisitos do projeto, às normas aplicáveis, às condições de segurança, operação, manutenção, montagem e construtibilidade.\n  \n  \nAtuar de forma integrada com toda equipe, contribuindo para a qualidade técnica dos projetos, o cumprimento dos prazos e a redução de interferências e retrabalhos.\n  \n  \n**Qualificações**\n\n* Experiência no desenvolvimento de projetos de tubulação industrial;\n* Conhecimento de representação gráfica e desenho técnico;\n* Capacidade de leitura e interpretação de fluxogrmas, arranjos gerais, plantas, cortes e isométricos;\n* Conhecimento de componentes de tubulação, válvulas, conexões, flanges e suportes;\n* Conhecimento dos princípios de roteamento de tubulações industriais;\n* Noções de materiais, classes de tubulação, fabricação, montagem e manutenção;\n* Conhecimento de ferramentas CAD, Plant3D, Navisworks... dentre outras de modelagem tridimensional utilizadas em projetos industriais;\n* Conhecimento de ferramentas do Microsoft Office;\n* Capacidade de trabalhar com normas, procedimentos, especificações e padrões técnicos\n\n**Informações adicionais**\n*At AFRY, we engineer change in everything we do. Change happens when brave ideas come together. When we collaborate, innovate technology, and embrace challenging points of view. That’s how we're making future. We are actively looking for qualified candidates to join our inclusive and diverse teams across the globe. Join us in accelerating the transition towards a sustainable future.*",
+      "description": null,
       "search_term": "projetista de arquitetura",
       "search_mode": "hybrid",
       "validation": "Validada",
@@ -375,13 +235,13 @@
       "description": "Empresa de Engenharia busca profissional Desenhista de Metálica em Belo Horizonte (Cidade Jardim).\n  \n  \n**Responsabilidades**\nElaborar desenhos técnicos e projetos de estruturas metálicas conforme especificações. Interpretar plantas e documentos técnicos para desenvolvimento dos desenhos. Colaborar com a equipe de engenharia para ajustes e melhorias nos projetos. Acompanhar a execução dos desenhos para garantir conformidade com o planejamento.\n  \n  \nAtuações anteriores em Desenhista de Estruturas Metálicas, Desenhista de Estruturas de Aço, Desenhista de Componentes Metálicos ou Desenhista de Projetos Metálicos podem indicar afinidade com algumas das atividades desta posição.\n  \n  \n**Requisitos Desejáveis**\n**Escolaridade:**\nTécnico completo\n  \n  \n**Experiência:**\nNecessário experiência\n  \n  \n**Remuneração e Benefícios**\n\n* Salário: Faixa salarial será informada na entrevista.\n* Gympass |Plano de saúde |Plano odontológico |Seguro de Vida |Vale Alimentação |Vale Transporte\n* Cesta Natalidade.\n\n**Informações Adicionais**\n\n* Contrato: Efetivo. Presencial. Candidatos de Nova Lima, Sabará, Contagem ou Raposos também são considerados para esta vaga.\n* Período: Tempo Integral\n* Jornada: A combinar",
       "search_term": "assistente de arquitetura",
       "search_mode": "hybrid",
-      "validation": "Não validada",
-      "validated_url": null,
+      "validation": "Validada",
+      "validated_url": "https://www.linkedin.com/jobs/view/4503738153",
       "validation_detail": {
         "url": "https://www.linkedin.com/jobs/view/4503738153",
-        "status_code": 429,
+        "status_code": 200,
         "final_url": "https://www.linkedin.com/jobs/view/4503738153",
-        "result": "Não validada"
+        "result": "Validada"
       }
     },
     {
@@ -465,6 +325,34 @@
         "url": "https://br.indeed.com/viewjob?jk=227ece97df5384de",
         "status_code": 401,
         "final_url": "https://br.indeed.com/viewjob?jk=227ece97df5384de",
+        "result": "Não validada"
+      }
+    },
+    {
+      "site": "indeed",
+      "title": "Projetista",
+      "company": "Investir Recursos Humanos",
+      "location": "Pedro Leopoldo, MG, Brazil",
+      "is_remote": false,
+      "job_type": null,
+      "job_level": null,
+      "date_posted": "2026-12-21",
+      "job_url": "https://br.indeed.com/viewjob?jk=d2652b97de27f2d5",
+      "job_url_direct": null,
+      "min_amount": null,
+      "max_amount": null,
+      "currency": null,
+      "interval": null,
+      "emails": null,
+      "description": "Estamos em busca de um(a) profissional com formação técnica, conhecimento em projetos mecânicos e domínio de ferramentas de desenho e modelagem 3D. A pessoa será responsável pelo desenvolvimento de projetos, detalhamento técnico e suporte às etapas de fabricação e montagem.\n\n**Informações da vaga**\n\n**Local:** Pedro Leopoldo/MG\n\n**Modalidade:** Presencial\n\n**Horário:** Segunda a sexta-feira, das 7h30 às 17h09.\n\n**Benefícios:** Plano de saúde e vale-alimentação.\n\n**Principais responsabilidades**\n\nDesenvolver projetos mecânicos desde a concepção até o detalhamento final.\n\nElaborar desenhos técnicos em 2D e modelagens em 3D.\n\nOrganizar e gerenciar arquivos e revisões de projetos no sistema PDM.\n\nElaborar listas de materiais e especificações técnicas.\n\nRealizar dimensionamento de componentes mecânicos.\n\nDesenvolver projetos considerando os processos de fabricação, soldagem, usinagem e montagem.\n\nGarantir a organização e atualização da documentação técnica dos projetos.\n\n**Requisitos e qualificações**\n\nFormação técnica em áreas relacionadas à Mecânica ou Projetos Mecânicos.\n\nDomínio do SolidWorks para modelagem 3D e elaboração de desenhos 2D.\n\nConhecimento em dimensionamento de componentes mecânicos.\n\nConhecimento de processos de fabricação, soldagem, usinagem e montagem.\n\nFamiliaridade com organização e gerenciamento de arquivos em sistema PDM.\n\nResidir em Pedro Leopoldo/MG ou região.\n\n**Perfil profissional**\n\nBuscamos um(a) profissional com raciocínio técnico, atenção aos detalhes, organização e capacidade de desenvolver soluções mecânicas, acompanhando as necessidades de fabricação e montagem.\n\nBenefícios:\n\n* Assistência médica\n* Vale-alimentação\n* Vale-transporte\n\nPergunta(s) de seleção:\n\n* Informe seu último salário.\n\nLocal do trabalho: Presencial",
+      "search_term": "desenhista",
+      "search_mode": "hybrid",
+      "validation": "Não validada",
+      "validated_url": null,
+      "validation_detail": {
+        "url": "https://br.indeed.com/viewjob?jk=d2652b97de27f2d5",
+        "status_code": 401,
+        "final_url": "https://br.indeed.com/viewjob?jk=d2652b97de27f2d5",
         "result": "Não validada"
       }
     }
