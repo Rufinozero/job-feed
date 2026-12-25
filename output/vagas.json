@@ -1,21 +1,23 @@
 {
-  "generated_at": "2026-12-24T21:06:04+00:00",
+  "generated_at": "2026-12-25T15:57:10+00:00",
   "hours_old": 168,
   "sites": {
     "linkedin": {
-      "ok_queries": 14,
-      "failed_queries": 0,
-      "raw_results": 210,
-      "errors": []
+      "ok_queries": 13,
+      "failed_queries": 1,
+      "raw_results": 195,
+      "errors": [
+        "arquiteto (remote): response status code 429 (blocked: use a proxy)"
+      ]
     },
     "indeed": {
       "ok_queries": 14,
       "failed_queries": 0,
-      "raw_results": 69,
+      "raw_results": 61,
       "errors": []
     }
   },
-  "total_jobs": 12,
+  "total_jobs": 10,
   "jobs": [
     {
       "site": "indeed",
@@ -138,8 +140,8 @@
       "company": "AFRY",
       "location": "Greater Belo Horizonte",
       "is_remote": false,
-      "job_type": "contract",
-      "job_level": "mid-senior level",
+      "job_type": null,
+      "job_level": null,
       "date_posted": "2026-12-21",
       "job_url": "https://www.linkedin.com/jobs/view/4472079747",
       "job_url_direct": null,
@@ -148,7 +150,7 @@
       "currency": null,
       "interval": null,
       "emails": null,
-      "description": "**Descrição da empresa**\nAFRY é uma empresa europeia líder em serviços de engenharia, projetos e consultoria, com alcance global. Nós aceleraremos a transição para uma sociedade mais sustentável. mais de 19 mil especialistas no mundo dedicados nas áreas de infraestrutura, indústria, energia e digitalização, criando soluções sustentáveis para as próximas gerações.\n  \n  \nNo Brasil, possui cerca de 1.400 colaboradores corajosos, dedicados e trabalhadores em equipe, e atende mais de 50 clientes de diversos setores.\n  \n  \n*Making Future*\n**Descrição da vaga**\nElaboração de desenhos de projeto e detalhamento de estruturas metálicas para obras industriais em plataformas 2D e 3D;\n  \n  \nDentre as atribuições, destacam-se:\n  \n  \n\n* Elaboração de desenhos de projeto básico e executivo 2D e 3D\n* Elaboração de desenhos de detalhamento de fabricação (detalhe e montagem);\n* Elaboração de Planilhas de Quantidades\n* Apoio a equipe na elaboração dos projetos\n* Verificação de desenhos de projeto\n* Participação em reuniões internas e externas (cliente)\n* Apoio a outras disciplinas;\n\n**Qualificações**\n\n* Ensino Médio / Técnico completo\n* 7 a 8 anos de atuação como projetista em projetos industriais\n* Conhecimento das normas técnicas pertinentes\n* Desejável experiência em projetos de mineração de grande porte\n* Experiência em extração de desenhos da plataforma 3D\n* Inglês intermediário\n* Pacote MS Office, com ênfase em MS Excel \\*\n* TEKLA / Revit\n* AutoCAD\n\n**Informações adicionais**\n\n* Trabalho presencial em Belo Horizonte; regime híbrido.\n\n*At AFRY, we engineer change in everything we do. Change happens when brave ideas come together. When we collaborate, innovate technology, and embrace challenging points of view. That’s how we're making future. We are actively looking for qualified candidates to join our inclusive and diverse teams across the globe. Join us in accelerating the transition towards a sustainable future.*",
+      "description": null,
       "search_term": "arquiteta",
       "search_mode": "hybrid",
       "validation": "Validada",
@@ -157,34 +159,6 @@
         "url": "https://www.linkedin.com/jobs/view/4472079747",
         "status_code": 200,
         "final_url": "https://www.linkedin.com/jobs/view/4472079747",
-        "result": "Validada"
-      }
-    },
-    {
-      "site": "linkedin",
-      "title": "Engenheiro Projetista de Geometria e Terraplanagem - Belo Horizonte/MG",
-      "company": "Intertechne",
-      "location": "Belo Horizonte, Minas Gerais, Brazil",
-      "is_remote": false,
-      "job_type": "fulltime",
-      "job_level": "entry level",
-      "date_posted": "2026-12-18",
-      "job_url": "https://www.linkedin.com/jobs/view/4502973713",
-      "job_url_direct": null,
-      "min_amount": null,
-      "max_amount": null,
-      "currency": null,
-      "interval": null,
-      "emails": null,
-      "description": "Na\n**Intertechne**\n, somos mais do que projetistas e gerenciadores de obras: somos apaixonados pelo que fazemos.\n  \n  \nAcreditamos que contribuir para a implantação de obras essenciais à sobrevivência e ao bem-estar humano é um verdadeiro privilégio. Há 39 anos, iniciamos uma jornada marcada por desafios superados e conquistas memoráveis, sempre movidos pela paixão pelo universo da engenharia.\n  \n  \n**Nossa atuação ultrapassa fronteiras:**\nEstamos presentes em mais de 15 países, com projetos nos setores de Água e Energia, Infraestrutura, Óleo e Gás, Mineração, Novas Energias, Meio Ambiente e Gerenciamento. Em cada uma dessas áreas, contamos com líderes comprometidos em entregar soluções de excelência, porque esse é o jeito Intertechne de fazer acontecer!\n  \n  \nEstamos em busca de um(a) Engenheiro Projetista, para agregar ao time da Unidade de Infraestrutura.\n  \n  \n**Requisitos e Qualificações:**\n\n* Formação Técnica em estradas/edificações Ou Graduação cursando/completa em Engenharia Civil;\n* Experiência em desenvolvimento de projetos geométricos e de terraplenagem para infraestrutura civil;\n* Domínio nos softwares: AutoCAD, Auto CAD Civil 3D, Vehicle Tracking;\n* Conhecimento intermediário do Pacote Office;\n* Experiência em projetos rodoviários e aeroportuários será considerada diferencial.\n\n**Responsabilidades e Atribuições:**\n\n* Desenvolver/modelar projetos e desenhos de geometria;\n* Calcular e distribuir materiais de terraplenagem para obras de infraestrutura civil;\n* Produzir plantas, perfis, seções, detalhes construtivos e demais documentos gráficos;\n* Elaborar relatórios necessários ao projeto;\n* Organizar e manter atualizados os arquivos e documentação técnica dos projetos;\n* Participar de reuniões com clientes.\n\n**Comodidades:**\nAqui, valorizamos o bem-estar, o desenvolvimento e a qualidade de vida dos nossos profissionais. Conheça as comodidades oferecidas aos nossos prestadores de serviço:\n  \n  \nSaúde e Segurança\n  \n  \n\n* Reembolso para contratação de Plano de Saúde, extensível a dependentes elegíveis;\n* Seguro de Vida.\n\nQualidade de Vida e Bem-Estar\n  \n  \n\n* TotalPass (benefício voltado à saúde física e mental);\n* Day Off no aniversário;\n* Recesso Remunerado.\n\n️ Facilidades para o Dia a Dia\n  \n  \n\n* Rede de convênios e parcerias com restaurantes, lojas, instituições de ensino e diversos estabelecimentos.\n\n✨ Por que trabalhar conosco? Fazendo parte da nossa equipe, você encontrará um ambiente acolhedor, benefícios que apoiam seu desenvolvimento pessoal e profissional, além de iniciativas voltadas ao bem-estar, reconhecimento e equilíbrio entre vida pessoal e carreira.",
-      "search_term": "arquiteta",
-      "search_mode": "hybrid",
-      "validation": "Validada",
-      "validated_url": "https://www.linkedin.com/jobs/view/4502973713",
-      "validation_detail": {
-        "url": "https://www.linkedin.com/jobs/view/4502973713",
-        "status_code": 200,
-        "final_url": "https://www.linkedin.com/jobs/view/4502973713",
         "result": "Validada"
       }
     },
@@ -218,34 +192,6 @@
     },
     {
       "site": "linkedin",
-      "title": "Desenhista de Metálica",
-      "company": "Jobbol",
-      "location": "Belo Horizonte, Minas Gerais, Brazil",
-      "is_remote": false,
-      "job_type": "fulltime",
-      "job_level": "entry level",
-      "date_posted": "2026-12-17",
-      "job_url": "https://www.linkedin.com/jobs/view/4503738153",
-      "job_url_direct": null,
-      "min_amount": null,
-      "max_amount": null,
-      "currency": null,
-      "interval": null,
-      "emails": null,
-      "description": "Empresa de Engenharia busca profissional Desenhista de Metálica em Belo Horizonte (Cidade Jardim).\n  \n  \n**Responsabilidades**\nElaborar desenhos técnicos e projetos de estruturas metálicas conforme especificações. Interpretar plantas e documentos técnicos para desenvolvimento dos desenhos. Colaborar com a equipe de engenharia para ajustes e melhorias nos projetos. Acompanhar a execução dos desenhos para garantir conformidade com o planejamento.\n  \n  \nAtuações anteriores em Desenhista de Estruturas Metálicas, Desenhista de Estruturas de Aço, Desenhista de Componentes Metálicos ou Desenhista de Projetos Metálicos podem indicar afinidade com algumas das atividades desta posição.\n  \n  \n**Requisitos Desejáveis**\n**Escolaridade:**\nTécnico completo\n  \n  \n**Experiência:**\nNecessário experiência\n  \n  \n**Remuneração e Benefícios**\n\n* Salário: Faixa salarial será informada na entrevista.\n* Gympass |Plano de saúde |Plano odontológico |Seguro de Vida |Vale Alimentação |Vale Transporte\n* Cesta Natalidade.\n\n**Informações Adicionais**\n\n* Contrato: Efetivo. Presencial. Candidatos de Nova Lima, Sabará, Contagem ou Raposos também são considerados para esta vaga.\n* Período: Tempo Integral\n* Jornada: A combinar",
-      "search_term": "assistente de arquitetura",
-      "search_mode": "hybrid",
-      "validation": "Validada",
-      "validated_url": "https://www.linkedin.com/jobs/view/4503738153",
-      "validation_detail": {
-        "url": "https://www.linkedin.com/jobs/view/4503738153",
-        "status_code": 200,
-        "final_url": "https://www.linkedin.com/jobs/view/4503738153",
-        "result": "Validada"
-      }
-    },
-    {
-      "site": "linkedin",
       "title": "Projetista",
       "company": "Investirrh",
       "location": "Pedro Leopoldo, Minas Gerais, Brazil",
@@ -261,7 +207,7 @@
       "interval": null,
       "emails": null,
       "description": "Estamos em busca de um(a) profissional com formação técnica, conhecimento em projetos mecânicos e domínio de ferramentas de desenho e modelagem 3D. A pessoa será responsável pelo desenvolvimento de projetos, detalhamento técnico e suporte às etapas de fabricação e montagem.\n  \n  \n**Informações da vaga**\n**Local:**\nPedro Leopoldo/MG\n  \n  \n**Modalidade:**\nPresencial\n  \n  \n**Horário:**\nSegunda a sexta-feira, das 7h30 às 17h09.\n  \n  \n**Benefícios:**\nPlano de saúde e vale-alimentação.\n  \n  \n**Principais responsabilidades**\nDesenvolver projetos mecânicos desde a concepção até o detalhamento final.\n  \n  \nElaborar desenhos técnicos em 2D e modelagens em 3D.\n  \n  \nOrganizar e gerenciar arquivos e revisões de projetos no sistema PDM.\n  \n  \nElaborar listas de materiais e especificações técnicas.\n  \n  \nRealizar dimensionamento de componentes mecânicos.\n  \n  \nDesenvolver projetos considerando os processos de fabricação, soldagem, usinagem e montagem.\n  \n  \nGarantir a organização e atualização da documentação técnica dos projetos.\n  \n  \n**Requisitos e qualificações**\nFormação técnica em áreas relacionadas à Mecânica ou Projetos Mecânicos.\n  \n  \nDomínio do SolidWorks para modelagem 3D e elaboração de desenhos 2D.\n  \n  \nConhecimento em dimensionamento de componentes mecânicos.\n  \n  \nConhecimento de processos de fabricação, soldagem, usinagem e montagem.\n  \n  \nFamiliaridade com organização e gerenciamento de arquivos em sistema PDM.\n  \n  \nResidir em Pedro Leopoldo/MG ou região.\n  \n  \n**Perfil profissional**\nBuscamos um(a) profissional com raciocínio técnico, atenção aos detalhes, organização e capacidade de desenvolver soluções mecânicas, acompanhando as necessidades de fabricação e montagem.",
-      "search_term": "cadista",
+      "search_term": "assistente de arquitetura",
       "search_mode": "hybrid",
       "validation": "Validada",
       "validated_url": "https://www.linkedin.com/jobs/view/4504547488",
@@ -274,29 +220,29 @@
     },
     {
       "site": "linkedin",
-      "title": "Projetista de Tubulação",
-      "company": "Jobbol",
-      "location": "Belo Horizonte, Minas Gerais, Brazil",
+      "title": "Projetista - Santa Bárbara",
+      "company": "Jaguar Mining Inc.",
+      "location": "Barão de Cocais, Minas Gerais, Brazil",
       "is_remote": false,
-      "job_type": "fulltime",
+      "job_type": "contract",
       "job_level": "entry level",
-      "date_posted": "2026-12-17",
-      "job_url": "https://www.linkedin.com/jobs/view/4503726524",
+      "date_posted": "2026-12-25",
+      "job_url": "https://www.linkedin.com/jobs/view/4506318717",
       "job_url_direct": null,
       "min_amount": null,
       "max_amount": null,
       "currency": null,
       "interval": null,
       "emails": null,
-      "description": "Empresa de Engenharia busca profissional Projetista de Tubulação em Belo Horizonte (Cidade Jardim).\n  \n  \n**Responsabilidades**\nElaborar desenhos e documentos técnicos de tubulação conforme as especificações do projeto. Apoiar a definição de traçados, dimensões e interferências em conjunto com a equipe responsável. Acompanhar ajustes de projeto e atualizar informações técnicas sempre que necessário. Organizar e manter a documentação técnica relacionada aos projetos sob sua responsabilidade.\n  \n  \nAtuações anteriores em Engenheiro de Tubulação, Designer de Tubulação, Projetista de Sistemas de Tubulação ou Especialista em Tubulação podem indicar afinidade com algumas das atividades desta posição.\n  \n  \n**Requisitos Desejáveis**\n**Escolaridade:**\nTécnico completo\n  \n  \n**Experiência:**\nNecessário experiência\n  \n  \n**Remuneração e Benefícios**\n\n* Salário: Faixa salarial será informada na entrevista.\n* Gympass |Plano de saúde |Plano odontológico |Seguro de Vida |Vale Alimentação |Vale Transporte\n* Cesta Natalidade.\n\n**Informações Adicionais**\n\n* Contrato: Efetivo. Presencial. Candidatos de Nova Lima, Sabará, Contagem ou Raposos também são considerados para esta vaga.\n* Período: Tempo Integral\n* Jornada: A combinar",
-      "search_term": "desenhista",
+      "description": "A\n**Jaguar Mining**\nestá comprometida em promover a diversidade e a inclusão em sua equipe, e, por isso, encoraja indivíduos de diferentes origens e identidades a se candidatarem a esta oportunidade.\n  \n  \nQueremos construir um ambiente de trabalho mais equitativo, que valorize as características únicas de cada pessoa. Evoluir junto com a sociedade é a nossa meta, e esta vaga é um passo fundamental nessa direção.\n  \n  \nEstamos à procura de pessoas que se identifiquem com nossa cultura e que desejem contribuir para o nosso crescimento. Junte-se a nós nesta jornada em direção a um futuro mais inclusivo e diversificado.\n  \n  \nVenha fazer parte do nosso time como:\n**Projetista**\n**Responsabilidades:**\nElabora projetos, desenhos e detalhamentos mecânicos de componentes, máquinas e equipamentos da unidade, a partir de levantamentos dimensionais em campo. Reporta-se à gerência de manutenção e atua em estreito alinhamento com a engenharia corporativa e a equipe de desenvolvimento de produtos e serviços. Detalha modificações e melhorias e mantém atualizados os desenhos “as built”, o acervo técnico e os catálogos e manuais dos equipamentos. Desenvolve procedimentos padrão de reforma de componentes. Dá suporte técnico a paradas, análise de falhas e áreas de manutenção, emitindo TRT (Termo de Responsabilidade Técnica) quando aplicável. Contribui com a saúde, a segurança e o meio ambiente, o 5S e o DDS (Diálogo Diário de Segurança).\n  \n  \n**Principais Atividades:**\n**Projetos, Desenhos e Levantamentos**\n\n* Realizar levantamentos dimensionais e visitas em campo para coleta de dados técnicos, elaborando croquis e desenhos de peças e conjuntos mecânicos.\n* Elaborar projetos e desenhos mecânicos de máquinas e equipamentos conforme os padrões internos e as normas técnicas, incluindo desenhos de fabricação e reparo de componentes, com definição de materiais, tolerâncias e acabamentos.\n* Desenvolver modelos 3D de peças e conjuntos e gerar a partir deles os desenhos 2D de fabricação e detalhamento.\n* Elaborar fluxogramas de engenharia conceitual e de detalhamento.\n* Detalhar modificações e melhorias em equipamentos, registrando a gestão de mudanças.\n* Elaborar projetos de coberturas e estruturas metálicas, com cálculos dimensionais.\n* Apoiar, quando demandado, projetos de construção civil da unidade, em alinhamento com a engenharia corporativa.\n* Elaborar listas de materiais e apoiar o cadastro de peças e sobressalentes.\n* Emitir TRT dos projetos sob sua responsabilidade técnica, quando aplicável.\n\n**Suporte a manutenção, documentação e interfaces**\n\n* Atualizar os desenhos \"as built\" após cada intervenção.\n* Garantir o controle de revisão e a distribuição dos desenhos às áreas de manutenção.\n* Fazer a gestão do arquivo técnico de engenharia da unidade, mantendo o acervo e o portfólio de projetos e desenhos organizados e de fácil acesso às áreas de manutenção.\n* Manter atualizado o acervo de catálogos, manuais e documentação técnica dos equipamentos, evitando obsolescência e facilitando a consulta pelas áreas de manutenção.\n* Apoiar a interface com fabricantes e fornecedores na obtenção de catálogos, manuais e desenhos atualizados.\n* Desenvolver procedimentos padrão de reforma de componentes, com critérios dimensionais, materiais e tolerâncias, com base em catálogos, manuais e listas de peças dos equipamentos.\n* Acompanhar os processos de reforma de componentes, para ampliar o entendimento dos conjuntos e sugerir melhorias nos processos e nos componentes.\n* Dar suporte técnico ao planejamento e à execução de paradas e intervenções (dispositivos, ferramentas especiais e desenhos de apoio).\n* Apoiar a análise de falhas com levantamentos, medições e registros.\n* Atuar como ponto de contato técnico da unidade com a engenharia corporativa e a equipe de desenvolvimento de produtos e serviços nas demandas de projeto da gerência de manutenção.\n* Contribuir com a saúde, a segurança e o meio ambiente, cumprindo as práticas da área, mantendo o 5S no ambiente de trabalho e participando do DDS.\n\n**Outras Atividades**\n\n* Executar outras atividades conforme necessidade ou a critério do superior.\n\nCumprir as normas e exigências internas, bem como a missão, a visão e os valores da empresa.\n  \n  \n**Formação:**\nTécnico: Mecânica, Mecatrônica, Eletromecânica ou áreas afins, com registro ativo no CFT (Conselho Federal dos Técnicos Industriais), necessário para emissão de TRT.\n  \n  \nGraduação: Desejável, em Engenharia Mecânica, Mecatrônica, Eletromecânica ou áreas afins.\n  \n  \nOutros: Desejável, cursos de especialização em projetos e desenhos técnicos 2D/3D.",
+      "search_term": "cadista",
       "search_mode": "hybrid",
       "validation": "Validada",
-      "validated_url": "https://www.linkedin.com/jobs/view/4503726524",
+      "validated_url": "https://www.linkedin.com/jobs/view/4506318717",
       "validation_detail": {
-        "url": "https://www.linkedin.com/jobs/view/4503726524",
+        "url": "https://www.linkedin.com/jobs/view/4506318717",
         "status_code": 200,
-        "final_url": "https://www.linkedin.com/jobs/view/4503726524",
+        "final_url": "https://www.linkedin.com/jobs/view/4506318717",
         "result": "Validada"
       }
     },
