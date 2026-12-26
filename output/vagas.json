@@ -1,14 +1,12 @@
 {
-  "generated_at": "2026-12-26T15:08:24+00:00",
+  "generated_at": "2026-12-26T19:48:37+00:00",
   "hours_old": 168,
   "sites": {
     "linkedin": {
-      "ok_queries": 13,
-      "failed_queries": 1,
-      "raw_results": 205,
-      "errors": [
-        "cadista (hybrid): response status code 429 (blocked: use a proxy)"
-      ]
+      "ok_queries": 14,
+      "failed_queries": 0,
+      "raw_results": 210,
+      "errors": []
     },
     "indeed": {
       "ok_queries": 14,
@@ -196,8 +194,8 @@
       "company": "Jaguar Mining Inc.",
       "location": "Barão de Cocais, Minas Gerais, Brazil",
       "is_remote": false,
-      "job_type": "contract",
-      "job_level": "not applicable",
+      "job_type": null,
+      "job_level": null,
       "date_posted": "2026-12-25",
       "job_url": "https://www.linkedin.com/jobs/view/4506318717",
       "job_url_direct": null,
@@ -206,7 +204,7 @@
       "currency": null,
       "interval": null,
       "emails": null,
-      "description": "A\n**Jaguar Mining**\nestá comprometida em promover a diversidade e a inclusão em sua equipe, e, por isso, encoraja indivíduos de diferentes origens e identidades a se candidatarem a esta oportunidade.\n  \n  \nQueremos construir um ambiente de trabalho mais equitativo, que valorize as características únicas de cada pessoa. Evoluir junto com a sociedade é a nossa meta, e esta vaga é um passo fundamental nessa direção.\n  \n  \nEstamos à procura de pessoas que se identifiquem com nossa cultura e que desejem contribuir para o nosso crescimento. Junte-se a nós nesta jornada em direção a um futuro mais inclusivo e diversificado.\n  \n  \nVenha fazer parte do nosso time como:\n**Projetista**\n**Responsabilidades:**\nElabora projetos, desenhos e detalhamentos mecânicos de componentes, máquinas e equipamentos da unidade, a partir de levantamentos dimensionais em campo. Reporta-se à gerência de manutenção e atua em estreito alinhamento com a engenharia corporativa e a equipe de desenvolvimento de produtos e serviços. Detalha modificações e melhorias e mantém atualizados os desenhos “as built”, o acervo técnico e os catálogos e manuais dos equipamentos. Desenvolve procedimentos padrão de reforma de componentes. Dá suporte técnico a paradas, análise de falhas e áreas de manutenção, emitindo TRT (Termo de Responsabilidade Técnica) quando aplicável. Contribui com a saúde, a segurança e o meio ambiente, o 5S e o DDS (Diálogo Diário de Segurança).\n  \n  \n**Principais Atividades:**\n**Projetos, Desenhos e Levantamentos**\n\n* Realizar levantamentos dimensionais e visitas em campo para coleta de dados técnicos, elaborando croquis e desenhos de peças e conjuntos mecânicos.\n* Elaborar projetos e desenhos mecânicos de máquinas e equipamentos conforme os padrões internos e as normas técnicas, incluindo desenhos de fabricação e reparo de componentes, com definição de materiais, tolerâncias e acabamentos.\n* Desenvolver modelos 3D de peças e conjuntos e gerar a partir deles os desenhos 2D de fabricação e detalhamento.\n* Elaborar fluxogramas de engenharia conceitual e de detalhamento.\n* Detalhar modificações e melhorias em equipamentos, registrando a gestão de mudanças.\n* Elaborar projetos de coberturas e estruturas metálicas, com cálculos dimensionais.\n* Apoiar, quando demandado, projetos de construção civil da unidade, em alinhamento com a engenharia corporativa.\n* Elaborar listas de materiais e apoiar o cadastro de peças e sobressalentes.\n* Emitir TRT dos projetos sob sua responsabilidade técnica, quando aplicável.\n\n**Suporte a manutenção, documentação e interfaces**\n\n* Atualizar os desenhos \"as built\" após cada intervenção.\n* Garantir o controle de revisão e a distribuição dos desenhos às áreas de manutenção.\n* Fazer a gestão do arquivo técnico de engenharia da unidade, mantendo o acervo e o portfólio de projetos e desenhos organizados e de fácil acesso às áreas de manutenção.\n* Manter atualizado o acervo de catálogos, manuais e documentação técnica dos equipamentos, evitando obsolescência e facilitando a consulta pelas áreas de manutenção.\n* Apoiar a interface com fabricantes e fornecedores na obtenção de catálogos, manuais e desenhos atualizados.\n* Desenvolver procedimentos padrão de reforma de componentes, com critérios dimensionais, materiais e tolerâncias, com base em catálogos, manuais e listas de peças dos equipamentos.\n* Acompanhar os processos de reforma de componentes, para ampliar o entendimento dos conjuntos e sugerir melhorias nos processos e nos componentes.\n* Dar suporte técnico ao planejamento e à execução de paradas e intervenções (dispositivos, ferramentas especiais e desenhos de apoio).\n* Apoiar a análise de falhas com levantamentos, medições e registros.\n* Atuar como ponto de contato técnico da unidade com a engenharia corporativa e a equipe de desenvolvimento de produtos e serviços nas demandas de projeto da gerência de manutenção.\n* Contribuir com a saúde, a segurança e o meio ambiente, cumprindo as práticas da área, mantendo o 5S no ambiente de trabalho e participando do DDS.\n\n**Outras Atividades**\n\n* Executar outras atividades conforme necessidade ou a critério do superior.\n\nCumprir as normas e exigências internas, bem como a missão, a visão e os valores da empresa.\n  \n  \n**Formação:**\nTécnico: Mecânica, Mecatrônica, Eletromecânica ou áreas afins, com registro ativo no CFT (Conselho Federal dos Técnicos Industriais), necessário para emissão de TRT.\n  \n  \nGraduação: Desejável, em Engenharia Mecânica, Mecatrônica, Eletromecânica ou áreas afins.\n  \n  \nOutros: Desejável, cursos de especialização em projetos e desenhos técnicos 2D/3D.",
+      "description": null,
       "search_term": "desenhista",
       "search_mode": "hybrid",
       "validation": "Validada",
