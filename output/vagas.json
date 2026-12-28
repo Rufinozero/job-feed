@@ -1,22 +1,55 @@
 {
-  "generated_at": "2026-12-27T20:12:24+00:00",
+  "generated_at": "2026-12-28T19:22:32+00:00",
   "hours_old": 168,
   "sites": {
     "linkedin": {
-      "ok_queries": 14,
-      "failed_queries": 0,
-      "raw_results": 210,
-      "errors": []
+      "ok_queries": 13,
+      "failed_queries": 1,
+      "raw_results": 195,
+      "errors": [
+        "projetista de arquitetura (remote): response status code 429 (blocked: use a proxy)"
+      ]
     },
     "indeed": {
       "ok_queries": 14,
       "failed_queries": 0,
-      "raw_results": 51,
+      "raw_results": 53,
       "errors": []
     }
   },
-  "total_jobs": 9,
+  "total_jobs": 8,
   "jobs": [
+    {
+      "site": "indeed",
+      "title": "Consultor Arquiteto",
+      "company": "NUCLEA",
+      "location": "São Paulo, SP, Brazil",
+      "is_remote": false,
+      "job_type": null,
+      "job_level": null,
+      "date_posted": "2026-12-28",
+      "job_url": "https://br.indeed.com/viewjob?jk=dd39988157e1997a",
+      "job_url_direct": "https://nuclea.gupy.io/job/eyJqb2JJZCI6MTMwNDQ4MTMsInNvdXJjZSI6ImluZGVlZCJ9?jobBoardSource=indeed",
+      "min_amount": null,
+      "max_amount": null,
+      "currency": null,
+      "interval": null,
+      "emails": null,
+      "description": "**Faça parte de um time que gera valor!**\n\nNascemos em 2001 para transformar a infraestrutura do sistema financeiro brasileiro. Desde então, nos tornamos referência em tecnologia e dados, desenvolvendo soluções que movimentam trilhões de reais em transações com segurança, eficiência e inteligência.\n\nSomos especialistas em registro de ativos, pagamentos digitais e dados que viram decisões estratégicas. Aqui, você trabalha com propósito, inovação e impacto real.\n\n**Nossos valores nos movem:**\n\n* Apaixonados por clientes — buscamos encantar, não apenas atender.\n* Gente que gosta de gente — diversidade, inclusão e desenvolvimento fazem parte de quem somos.\n* Integridade no DNA — ética e transparência em todas as relações.\n* Direcionados por dados — inteligência como base para decisões consistentes.\n* Inovação na veia — criamos, testamos e evoluímos todos os dias.\n* Fanáticos por resultados — entregamos impacto, não apenas esforço.\n\n**Diversidade é parte integral do nosso negócio.**\n\nTodas as nossas vagas são destinadas a todos os perfis. Valorizamos diferentes vivências, trajetórias e olhares.\n\nSe você é apaixonado(a) por tecnologia, quer crescer e ajudar a transformar o mercado financeiro e outros setores, aqui é o seu lugar.\n\n**Venha gerar valor junto conosco. Inscreva-se!**\n\n **Responsabilidades e atribuições**  \n\n* Atuação na área de arquitetura de softwares que visam a redução do consumo de recursos, padronização, desempenho, escalabilidade, diminuição de riscos no processo de desenvolvimento;\n* Avaliação de capacidade e performance;\n* Projetar, especificar e construir soluções de software altamente dimensionáveis, confiáveis;\n* Definir arquitetura de sistemas e componentes, elaborando desenhos técnicos afim de fornecer uma visão multidisciplinar (Negócio, Dados, Aplicação e Infraestrutura);\n* Identificar as necessidades e requisitos de software para definir componentes funcionais com a correta segregação de função e reutilização;\n* Recomendar, desenvolver e implantar sistemas confiáveis e de alto desempenho em um ambiente complexo, com vários níveis e distribuídos;\n* Implementar frameworks e seus componentes, codificando as definições de arquitetura afim de disponibilizar para os analista e desenvolvedores uma camada padronizada do sistema com abstrações de requisitos não funcionais;\n* Validar designer e aplicações feito por analistas e desenvolvedores, analisando códigos de programação afim zelar pela utilização dos padrões definidos pela área de arquitetura;\n* Executar os testes das implementações de frameworks e componentes elaborados pela área, utilizando o conhecimento técnico adquirido na criação, afim de identificar e validar como os analistas e desenvolvedores utilizarão as implementações minimizando os testes de requisitos não funcionais pela área de qualidade;\n* Executar testes de carga, utilizando ferramentas e conhecimentos técnicos elevados, afim de garantir que a arquitetura definida consiga atingir performance necessária exigida pelo sistema;\n* Analisar e elaborar mudanças quando esta afetar frameworks ou componentes definidos pela área de arquitetura, analisando as tarefas à serem executadas, afim de garantir os padrões definidos pela área e o correto funcionamento e comunicação entre os componentes do sistema;\n* Orientar os analista e desenvolvedores de sistemas, prestando consultoria técnica sobre formas de implementações e design de aplicações, visando compartilhar padrões definidos pela área;\n* Fornecer liderança técnica através de sua experiência em desenvolvimento “full-stack”, implementando sistemas seguros e confiáveis.\n\n  \n  \n  \n  \n**Requisitos e qualificações**  \n\nFormação:\n\n* Graduação completa.\n\n**Obrigatórios:**\n\n* Experiência em Java;\n* Experiência em linguagens apropriadas para microsserviços;\n* Experiência em arquitetura e desenvolvimento na nuvem;\n* Experiência em desenvolvimento utilizando tecnologias open source;\n* Experiência em desenvolvimento utilizando banco de dados relacional e NoSQL;\n* Experiência em AWS\n* Python (Jython);\n* Groovy, Spring;\n* JMS;\n* Angular;\n* Web Services;\n* Sonar;\n* Jenkins;\n* JMeter;\n* DynamoDB, Elastic.\n\n  \n  \n  \n  \n**Informações adicionais**\n\n**Modelo de Trabalho H****íbrido:** 2x por semana no escritório.\n\nSalário compatível com o mercado - CLT.\n\n**Benefícios:**\n\n  \n\n* Convênio Médico e Odontológico\n* Vale Refeição - Ticket\n* Seguro de Vida\n* Auxilio Home Office\n* PLR\n* Previdência Privada\n* Auxílio Creche\n* WellHub e Totalpass\n\n**Local:** Avenida Brigadeiro Faria Lima 1485 - Próximo ao metrô Faria Lima.\n\nSeja bem-vindo à Núclea, onde a **tecnologia** e **inovação** criam soluções que movem a economia e promovem um futuro **mais conectado.**\n\nSomos a **maior provedora** de infraestrutura bancária e inteligência de dados no Brasil, alimentados por uma paixão por resultados e pela crença de que nossas conexões são fundamentais para **gerar valor**.\n\nGuiados pela diversidade e inclusão, construímos um ambiente acolhedor e responsável, usando tecnologia, dados e inovação como pilares para **impactar positivamente** e contribuir para o crescimento de empresas em todo o país.",
+      "search_term": "analista de arquitetura",
+      "search_mode": "remote",
+      "validation": "Validada",
+      "validated_url": "https://nuclea.gupy.io/job/eyJqb2JJZCI6MTMwNDQ4MTMsInNvdXJjZSI6ImluZGVlZCJ9?jobBoardSource=indeed",
+      "validation_detail": {
+        "url": "https://nuclea.gupy.io/job/eyJqb2JJZCI6MTMwNDQ4MTMsInNvdXJjZSI6ImluZGVlZCJ9?jobBoardSource=indeed",
+        "status_code": 200,
+        "final_url": "https://nuclea.gupy.io/job/eyJqb2JJZCI6MTMwNDQ4MTMsInNvdXJjZSI6ImluZGVlZCJ9?jobBoardSource=indeed",
+        "result": "Validada",
+        "status_hints": [
+          "status=published"
+        ]
+      }
+    },
     {
       "site": "indeed",
       "title": "Analista sênior arquitetura - Temporário licença maternidade [São Paulo/SP]",
@@ -106,57 +139,29 @@
     },
     {
       "site": "linkedin",
-      "title": "Projetista Pleno Estruturas Metálicas",
-      "company": "AFRY",
-      "location": "Greater Belo Horizonte",
+      "title": "Projetista Automotivo",
+      "company": "SODITECH | Engineering & Technology",
+      "location": "Betim, Minas Gerais, Brazil",
       "is_remote": false,
-      "job_type": "contract",
-      "job_level": "mid-senior level",
-      "date_posted": "2026-12-21",
-      "job_url": "https://www.linkedin.com/jobs/view/4472079747",
+      "job_type": null,
+      "job_level": null,
+      "date_posted": "2026-12-28",
+      "job_url": "https://www.linkedin.com/jobs/view/4505007869",
       "job_url_direct": null,
       "min_amount": null,
       "max_amount": null,
       "currency": null,
       "interval": null,
       "emails": null,
-      "description": "**Descrição da empresa**\nAFRY é uma empresa europeia líder em serviços de engenharia, projetos e consultoria, com alcance global. Nós aceleraremos a transição para uma sociedade mais sustentável. mais de 19 mil especialistas no mundo dedicados nas áreas de infraestrutura, indústria, energia e digitalização, criando soluções sustentáveis para as próximas gerações.\n  \n  \nNo Brasil, possui cerca de 1.400 colaboradores corajosos, dedicados e trabalhadores em equipe, e atende mais de 50 clientes de diversos setores.\n  \n  \n*Making Future*\n**Descrição da vaga**\nElaboração de desenhos de projeto e detalhamento de estruturas metálicas para obras industriais em plataformas 2D e 3D;\n  \n  \nDentre as atribuições, destacam-se:\n  \n  \n\n* Elaboração de desenhos de projeto básico e executivo 2D e 3D\n* Elaboração de desenhos de detalhamento de fabricação (detalhe e montagem);\n* Elaboração de Planilhas de Quantidades\n* Apoio a equipe na elaboração dos projetos\n* Verificação de desenhos de projeto\n* Participação em reuniões internas e externas (cliente)\n* Apoio a outras disciplinas;\n\n**Qualificações**\n\n* Ensino Médio / Técnico completo\n* 7 a 8 anos de atuação como projetista em projetos industriais\n* Conhecimento das normas técnicas pertinentes\n* Desejável experiência em projetos de mineração de grande porte\n* Experiência em extração de desenhos da plataforma 3D\n* Inglês intermediário\n* Pacote MS Office, com ênfase em MS Excel \\*\n* TEKLA / Revit\n* AutoCAD\n\n**Informações adicionais**\n\n* Trabalho presencial em Belo Horizonte; regime híbrido.\n\n*At AFRY, we engineer change in everything we do. Change happens when brave ideas come together. When we collaborate, innovate technology, and embrace challenging points of view. That’s how we're making future. We are actively looking for qualified candidates to join our inclusive and diverse teams across the globe. Join us in accelerating the transition towards a sustainable future.*",
-      "search_term": "arquiteta",
-      "search_mode": "hybrid",
-      "validation": "Validada",
-      "validated_url": "https://www.linkedin.com/jobs/view/4472079747",
-      "validation_detail": {
-        "url": "https://www.linkedin.com/jobs/view/4472079747",
-        "status_code": 200,
-        "final_url": "https://www.linkedin.com/jobs/view/4472079747",
-        "result": "Validada"
-      }
-    },
-    {
-      "site": "linkedin",
-      "title": "Projetista",
-      "company": "Investirrh",
-      "location": "Pedro Leopoldo, Minas Gerais, Brazil",
-      "is_remote": false,
-      "job_type": "fulltime",
-      "job_level": "not applicable",
-      "date_posted": "2026-12-21",
-      "job_url": "https://www.linkedin.com/jobs/view/4504547488",
-      "job_url_direct": null,
-      "min_amount": null,
-      "max_amount": null,
-      "currency": null,
-      "interval": null,
-      "emails": null,
-      "description": "Estamos em busca de um(a) profissional com formação técnica, conhecimento em projetos mecânicos e domínio de ferramentas de desenho e modelagem 3D. A pessoa será responsável pelo desenvolvimento de projetos, detalhamento técnico e suporte às etapas de fabricação e montagem.\n  \n  \n**Informações da vaga**\n**Local:**\nPedro Leopoldo/MG\n  \n  \n**Modalidade:**\nPresencial\n  \n  \n**Horário:**\nSegunda a sexta-feira, das 7h30 às 17h09.\n  \n  \n**Benefícios:**\nPlano de saúde e vale-alimentação.\n  \n  \n**Principais responsabilidades**\nDesenvolver projetos mecânicos desde a concepção até o detalhamento final.\n  \n  \nElaborar desenhos técnicos em 2D e modelagens em 3D.\n  \n  \nOrganizar e gerenciar arquivos e revisões de projetos no sistema PDM.\n  \n  \nElaborar listas de materiais e especificações técnicas.\n  \n  \nRealizar dimensionamento de componentes mecânicos.\n  \n  \nDesenvolver projetos considerando os processos de fabricação, soldagem, usinagem e montagem.\n  \n  \nGarantir a organização e atualização da documentação técnica dos projetos.\n  \n  \n**Requisitos e qualificações**\nFormação técnica em áreas relacionadas à Mecânica ou Projetos Mecânicos.\n  \n  \nDomínio do SolidWorks para modelagem 3D e elaboração de desenhos 2D.\n  \n  \nConhecimento em dimensionamento de componentes mecânicos.\n  \n  \nConhecimento de processos de fabricação, soldagem, usinagem e montagem.\n  \n  \nFamiliaridade com organização e gerenciamento de arquivos em sistema PDM.\n  \n  \nResidir em Pedro Leopoldo/MG ou região.\n  \n  \n**Perfil profissional**\nBuscamos um(a) profissional com raciocínio técnico, atenção aos detalhes, organização e capacidade de desenvolver soluções mecânicas, acompanhando as necessidades de fabricação e montagem.",
+      "description": null,
       "search_term": "assistente de arquitetura",
       "search_mode": "hybrid",
       "validation": "Validada",
-      "validated_url": "https://www.linkedin.com/jobs/view/4504547488",
+      "validated_url": "https://www.linkedin.com/jobs/view/4505007869",
       "validation_detail": {
-        "url": "https://www.linkedin.com/jobs/view/4504547488",
+        "url": "https://www.linkedin.com/jobs/view/4505007869",
         "status_code": 200,
-        "final_url": "https://www.linkedin.com/jobs/view/4504547488",
+        "final_url": "https://www.linkedin.com/jobs/view/4505007869",
         "result": "Validada"
       }
     },
@@ -241,34 +246,6 @@
         "url": "https://br.indeed.com/viewjob?jk=227ece97df5384de",
         "status_code": 401,
         "final_url": "https://br.indeed.com/viewjob?jk=227ece97df5384de",
-        "result": "Não validada"
-      }
-    },
-    {
-      "site": "indeed",
-      "title": "Projetista",
-      "company": "Investir Recursos Humanos",
-      "location": "Pedro Leopoldo, MG, Brazil",
-      "is_remote": false,
-      "job_type": null,
-      "job_level": null,
-      "date_posted": "2026-12-21",
-      "job_url": "https://br.indeed.com/viewjob?jk=d2652b97de27f2d5",
-      "job_url_direct": null,
-      "min_amount": null,
-      "max_amount": null,
-      "currency": null,
-      "interval": null,
-      "emails": null,
-      "description": "Estamos em busca de um(a) profissional com formação técnica, conhecimento em projetos mecânicos e domínio de ferramentas de desenho e modelagem 3D. A pessoa será responsável pelo desenvolvimento de projetos, detalhamento técnico e suporte às etapas de fabricação e montagem.\n\n**Informações da vaga**\n\n**Local:** Pedro Leopoldo/MG\n\n**Modalidade:** Presencial\n\n**Horário:** Segunda a sexta-feira, das 7h30 às 17h09.\n\n**Benefícios:** Plano de saúde e vale-alimentação.\n\n**Principais responsabilidades**\n\nDesenvolver projetos mecânicos desde a concepção até o detalhamento final.\n\nElaborar desenhos técnicos em 2D e modelagens em 3D.\n\nOrganizar e gerenciar arquivos e revisões de projetos no sistema PDM.\n\nElaborar listas de materiais e especificações técnicas.\n\nRealizar dimensionamento de componentes mecânicos.\n\nDesenvolver projetos considerando os processos de fabricação, soldagem, usinagem e montagem.\n\nGarantir a organização e atualização da documentação técnica dos projetos.\n\n**Requisitos e qualificações**\n\nFormação técnica em áreas relacionadas à Mecânica ou Projetos Mecânicos.\n\nDomínio do SolidWorks para modelagem 3D e elaboração de desenhos 2D.\n\nConhecimento em dimensionamento de componentes mecânicos.\n\nConhecimento de processos de fabricação, soldagem, usinagem e montagem.\n\nFamiliaridade com organização e gerenciamento de arquivos em sistema PDM.\n\nResidir em Pedro Leopoldo/MG ou região.\n\n**Perfil profissional**\n\nBuscamos um(a) profissional com raciocínio técnico, atenção aos detalhes, organização e capacidade de desenvolver soluções mecânicas, acompanhando as necessidades de fabricação e montagem.\n\nBenefícios:\n\n* Assistência médica\n* Vale-alimentação\n* Vale-transporte\n\nPergunta(s) de seleção:\n\n* Informe seu último salário.\n\nLocal do trabalho: Presencial",
-      "search_term": "desenhista",
-      "search_mode": "hybrid",
-      "validation": "Não validada",
-      "validated_url": null,
-      "validation_detail": {
-        "url": "https://br.indeed.com/viewjob?jk=d2652b97de27f2d5",
-        "status_code": 401,
-        "final_url": "https://br.indeed.com/viewjob?jk=d2652b97de27f2d5",
         "result": "Não validada"
       }
     }
