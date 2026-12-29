@@ -1,23 +1,21 @@
 {
-  "generated_at": "2026-12-28T19:22:32+00:00",
+  "generated_at": "2026-12-29T00:30:05+00:00",
   "hours_old": 168,
   "sites": {
     "linkedin": {
-      "ok_queries": 13,
-      "failed_queries": 1,
-      "raw_results": 195,
-      "errors": [
-        "projetista de arquitetura (remote): response status code 429 (blocked: use a proxy)"
-      ]
+      "ok_queries": 14,
+      "failed_queries": 0,
+      "raw_results": 210,
+      "errors": []
     },
     "indeed": {
       "ok_queries": 14,
       "failed_queries": 0,
-      "raw_results": 53,
+      "raw_results": 52,
       "errors": []
     }
   },
-  "total_jobs": 8,
+  "total_jobs": 7,
   "jobs": [
     {
       "site": "indeed",
@@ -110,41 +108,13 @@
       }
     },
     {
-      "site": "indeed",
-      "title": "PROJETISTA SR_6754",
-      "company": "Arcadis",
-      "location": "Belo Horizonte, MG, Brazil",
-      "is_remote": false,
-      "job_type": null,
-      "job_level": null,
-      "date_posted": "2026-12-21",
-      "job_url": "https://br.indeed.com/viewjob?jk=92c26a79ac3725b1",
-      "job_url_direct": "https://jobs.arcadis.com/careers/job/563671533693000?domain=arcadis.com",
-      "min_amount": null,
-      "max_amount": null,
-      "currency": null,
-      "interval": null,
-      "emails": "contact-us@arcadis.com",
-      "description": "Job ID\n\n46870\n\nDate Posted\n\n2026-12-21\n\nSobre a Arcadis:\n\nA Arcadis é a empresa líder mundial em soluções sustentáveis de design, engenharia e consultoria para ativos naturais e construídos. Somos mais de 34.000 pessoas, em mais de 30 países, dedicadas a melhorar a qualidade de vida. Todos têm um papel importante a desempenhar. Com o poder de muitas mentes curiosas, podemos resolver os desafios mais complexos do mundo e ter um impacto ainda maiores juntos.\n\n**Responsabilidades:**\n\n* Controle Inicial de Ativos de Usina;\n* Estruturar a taxonomia dos ativos no SAP, cadastrar locais de instalação e equipamentos e classificar a prioridade dos ativos (A, B, C e Crítico).\n* Analisar documentação de projetos e validar TAGs e características dos equipamentos em campo;\n* Desenvolver estratégias de manutenção considerando criticidade, condições operacionais, histórico de falhas e recomendações dos fabricantes;\n* Elaborar planos de manutenção preventiva, preditiva, sensitiva, de lubrificação e de inspeções, com cadastro e atualização dos planos e listas de tarefas no SAP;\n* Dimensionar recursos de manutenção, como HH, efetivo e frequência das intervenções.\n* Desenvolver a estratégia de materiais (garantia operacional, sobressalentes estratégicos e MRO), incluindo especificação, codificação e listas técnicas (BOM);\n* Definir estoques estratégicos e níveis de mínimo e máximo com base em criticidade, consumo, lead time e risco de indisponibilidade.\n* Apoiar a homologação técnica, a inclusão de materiais em contratos e o desenvolvimento de fornecedores alternativos;\n* Acompanhar a implantação de projetos e garantir a entrega dos ativos para Operação e Manutenção;\n* Elaborar a documentação de entrega do Controle Inicial e acompanhar cronogramas e indicadores;\n* Fazer a interface com Projetos, Prontidão Operacional, Engenharia, Manutenção, PCM, Confiabilidade e Suprimentos.\n\n**Requisitos e experiência:**\n\n* Formação: Técnica em Mecânica;\n* Conhecimento: em processos e equipamentos de Usina de beneficiamento mineral;\n* Conhecimento em engenharia de manutenção e gestão de ativos;\n* Conhecimento: SAP PM, MM;\n* Disponibilidade para trabalhar em regime presencial.\n\n**Diferenciais:**\n\n* Experiência em Controle Inicial, comissionamento ou prontidão operacional.\n* Conhecimento em confiabilidade (RCM e FMEA) e em gestão de sobressalentes.\n* Excel avançado e Power BI.\n\nPor que escolher a Arcadis?\n\nSó podemos alcançar nossos objetivos quando todos têm a capacidade de ser o melhor que podem ser. Acreditamos que a contribuição de todos é importante. É por isso que somos pioneiros em uma abordagem baseada em habilidades, onde você pode aproveitar suas experiências e conhecimento único para traçar seu caminho profissional e maximizar o impacto que podemos gerar juntos.\n\nVocê realizará um trabalho significativo e, não importa qual seja o cargo, ajudando a oferecer soluções sustentáveis para um planeta mais próspero. Faça sua marca, em sua carreira, colegas, clientes, vida e no mundo ao seu redor.\n\nJuntos, podemos criar um legado duradouro.\n\nNosso Compromisso com Igualdade, Diversidade, Inclusão e Pertencimento:\n\nQueremos que você possa trazer o melhor de si para o trabalho todos os dias, é por isso que levamos a igualdade e a inclusão a sério e nos responsabilizamos por nossas ações. Nossa ambição é ser um empregador de escolha e oferecer um ótimo ambiente de trabalho para todas as nossas pessoas.\n\nJunte-se à Arcadis. Crie um legado.\n\nImportant: Recruitment scams impersonating Arcadis.\n\nStay vigilant for suspicious activities by individuals falsely claiming to be Arcadis’ recruiters. Arcadis will never ask you for payment at any stage of our recruitment process. If you’re suspicious about a recruiter’s identity, email us at **contact-us@arcadis.com** with “Suspected Fraud” in the subject line.  \n  \n  \n\n**Reminder: No unsolicited submissions. Direct applications only.**\n\n  \nArcadis does not accept unsolicited CVs from recruitment agencies. No fees will be paid for any such submissions. All candidates must apply directly through our official channels. Thank you for helping us maintain a safe recruitment process.",
-      "search_term": "desenhista",
-      "search_mode": "hybrid",
-      "validation": "Validada",
-      "validated_url": "https://jobs.arcadis.com/careers/job/563671533693000?domain=arcadis.com",
-      "validation_detail": {
-        "url": "https://jobs.arcadis.com/careers/job/563671533693000?domain=arcadis.com",
-        "status_code": 200,
-        "final_url": "https://jobs.arcadis.com/careers/job/563671533693000?domain=arcadis.com",
-        "result": "Validada"
-      }
-    },
-    {
       "site": "linkedin",
       "title": "Projetista Automotivo",
       "company": "SODITECH | Engineering & Technology",
       "location": "Betim, Minas Gerais, Brazil",
       "is_remote": false,
-      "job_type": null,
-      "job_level": null,
+      "job_type": "fulltime",
+      "job_level": "entry level",
       "date_posted": "2026-12-28",
       "job_url": "https://www.linkedin.com/jobs/view/4505007869",
       "job_url_direct": null,
@@ -153,7 +123,7 @@
       "currency": null,
       "interval": null,
       "emails": null,
-      "description": null,
+      "description": "**🚨 Vaga: Analista de Produto (DRE)**\n\n**🆔 Código: 475-26**\n\n**📍 Betim – MG | Híbrido**\n\n**🕒 Seg–Sex | 08h às 17h**\n\n**📅 CLT | Contrato Indeterminado**\n\n**🧩 Atividades principais:**\n\n• Desenvolver brackets, suportes de fixação e outros componentes automotivos, desde a concepção até a liberação para produção;\n\n• Conduzir o desenvolvimento de projetos, incluindo modelagem 2D/3D, elaboração de desenhos e documentação técnica;\n\n• Definir requisitos técnicos, garantindo o atendimento às metas de qualidade, custo e prazo;\n\n• Elaborar e revisar análises DFMEA, identificando riscos e propondo ações preventivas;\n\n• Apoiar a seleção, o desenvolvimento e o acompanhamento de fornecedores;\n\n• Coordenar testes, validações e a resolução de problemas técnicos relacionados aos componentes;\n\n• Atuar em conjunto com equipes globais e áreas multifuncionais, como Qualidade, Manufatura e Compras, assegurando a integração do produto;\n\n• Orientar projetistas CAD, promovendo a aplicação de boas práticas de engenharia e lições aprendidas;\n\n• Contribuir para a melhoria contínua dos projetos ao longo de todo o ciclo de vida do produto.\n\n🔎\n**Requisitos:**\n\n• Experiência com desenvolvimento de componentes automotivos, especialmente brackets, suportes de fixação, elaboração e interpretação de desenhos técnicos 2D/3D;\n\n• Conhecimento em DFMEA;\n\n• Inglês avançado;\n\n• Disponibilidade para atuação em modelo híbrido.\n\n**🎁 Benefícios:**\n\n🏥 Unimed | 😁 Dental Uni | 🍽️ VR\n\n🏋️ TotalPass | 🧘 StarBem | 🚌 Auxílio Transporte",
       "search_term": "assistente de arquitetura",
       "search_mode": "hybrid",
       "validation": "Validada",
@@ -200,7 +170,7 @@
       "location": "Barão de Cocais, Minas Gerais, Brazil",
       "is_remote": false,
       "job_type": "contract",
-      "job_level": "not applicable",
+      "job_level": "entry level",
       "date_posted": "2026-12-25",
       "job_url": "https://www.linkedin.com/jobs/view/4506318717",
       "job_url_direct": null,
