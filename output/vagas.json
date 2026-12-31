@@ -1,27 +1,28 @@
 {
-  "generated_at": "2026-12-31T17:27:54+00:00",
+  "generated_at": "2026-12-31T22:31:52+00:00",
   "hours_old": 168,
   "sites": {
     "linkedin": {
-      "ok_queries": 9,
-      "failed_queries": 5,
-      "raw_results": 175,
+      "ok_queries": 8,
+      "failed_queries": 6,
+      "raw_results": 180,
       "errors": [
         "analista de arquitetura (hybrid): response status code 429 (blocked: use a proxy)",
         "analista de arquitetura (remote): response status code 429 (blocked: use a proxy)",
         "arquiteta (hybrid): response status code 429 (blocked: use a proxy)",
-        "arquiteta (remote): response status code 429 (blocked: use a proxy)",
-        "cadista (hybrid): response status code 429 (blocked: use a proxy)"
+        "arquiteto (hybrid): response status code 429 (blocked: use a proxy)",
+        "arquiteto (remote): response status code 429 (blocked: use a proxy)",
+        "cadista (remote): response status code 429 (blocked: use a proxy)"
       ]
     },
     "indeed": {
       "ok_queries": 14,
       "failed_queries": 0,
-      "raw_results": 44,
+      "raw_results": 39,
       "errors": []
     }
   },
-  "total_jobs": 14,
+  "total_jobs": 13,
   "jobs": [
     {
       "site": "indeed",
@@ -84,34 +85,6 @@
     },
     {
       "site": "indeed",
-      "title": "DESENHISTA DE CIVIL (Prevent Engenharia)",
-      "company": "Jobbol",
-      "location": "Belo Horizonte, MG, Brazil",
-      "is_remote": false,
-      "job_type": "fulltime",
-      "job_level": null,
-      "date_posted": "2026-12-31",
-      "job_url": "https://br.indeed.com/viewjob?jk=3e1912d5a2597dd3",
-      "job_url_direct": "https://www.jobbol.com.br/vaga/254691-desenhista-de-civil?cidade=2310",
-      "min_amount": null,
-      "max_amount": null,
-      "currency": null,
-      "interval": null,
-      "emails": null,
-      "description": "Empresa de Engenharia busca profissional Desenhista de Civil em Belo Horizonte.\n\nA Prevent Engenharia é uma empresa dedicada à prestação de serviços de engenharia. Com foco na qualidade e segurança, atua em diversos segmentos do setor. Seu compromisso é oferecer soluções eficientes e inovadoras para seus clientes.\n\n**Responsabilidades:**\n\nElaborar desenhos técnicos e representações gráficas de projetos civis conforme orientações recebidas. Apoiar a atualização de plantas, croquis e documentos técnicos relacionados às obras e intervenções. Organizar e revisar informações gráficas para facilitar a leitura e o acompanhamento dos projetos. Prestar suporte à equipe na preparação de materiais técnicos necessários ao desenvolvimento das atividades de construção.\n\nTécnico completo Necessário experiência\n  \n**Remuneração e Benefícios:**\n\n* Salário: Faixa salarial será informada na entrevista.\n* Benefícios a combinar\n\n**Informações adicionais:**\n\n* #VagaUrgente\n* Contrato: Efetivo - Presencial.\n* Período: Tempo Integral\n* Jornada: A combinar",
-      "search_term": "desenhista",
-      "search_mode": "hybrid",
-      "validation": "Validada",
-      "validated_url": "https://www.jobbol.com.br/vaga/254691-desenhista-de-civil?cidade=2310",
-      "validation_detail": {
-        "url": "https://www.jobbol.com.br/vaga/254691-desenhista-de-civil?cidade=2310",
-        "status_code": 200,
-        "final_url": "https://www.jobbol.com.br/vaga/254691-desenhista-de-civil",
-        "result": "Validada"
-      }
-    },
-    {
-      "site": "indeed",
       "title": "DESENHISTA DE TUBULAÇÃO (Prevent Engenharia)",
       "company": "Jobbol",
       "location": "Belo Horizonte, MG, Brazil",
@@ -140,29 +113,29 @@
     },
     {
       "site": "indeed",
-      "title": "Projetista de Tubulação Sênior - Belo Horizonte/MG",
-      "company": "IDG Engenharia e Consultoria",
+      "title": "DESENHISTA DE CIVIL (Prevent Engenharia)",
+      "company": "Jobbol",
       "location": "Belo Horizonte, MG, Brazil",
       "is_remote": false,
-      "job_type": null,
+      "job_type": "fulltime",
       "job_level": null,
-      "date_posted": "2026-12-24",
-      "job_url": "https://br.indeed.com/viewjob?jk=48e3ae3e3628f5d4",
-      "job_url_direct": "https://jobs.quickin.io/idgengenharia/jobs/6b2d00ead385dc0013e01cb4?src=Indeed",
+      "date_posted": "2026-12-31",
+      "job_url": "https://br.indeed.com/viewjob?jk=3e1912d5a2597dd3",
+      "job_url_direct": "https://www.jobbol.com.br/vaga/254691-desenhista-de-civil?cidade=2310",
       "min_amount": null,
       "max_amount": null,
       "currency": null,
       "interval": null,
       "emails": null,
-      "description": "Prazer, somos a IDG!\n\nHá mais de 26 anos, transformamos desafios industriais em soluções estratégicas, técnicas e seguras. Somos referência em Engenharia e Consultoria, atuando ao lado dos principais players da indústria, com projetos que impactam diretamente o desenvolvimento e a performance dos nossos clientes.\n\nEstamos presentes nos setores de Siderurgia, Mineração, Cimento, Celulose e Papel, Químico e Petroquímico, Óleo e Gás, Energia, Biocombustíveis, Portos, Logística, Estaleiros e Infraestrutura Industrial.\n\nSeu próximo desafio pode ser aqui! ✨\n\nHorário de trabalho: das 08:00 às 17:00 de segunda a sexta.\n\nLocal de atuação: Belo Horizonte - MG\n\nO que você vai fazer por aqui:\n\nElaborar projetos de tubulação industrial em 2D (AutoCAD) e 3D, com modelagem tridimensional preferencialmente em ambiente Autodesk (Plant 3D/Navisworks); vivência em plataforma BIM é um diferencial;\n\nElaborar documentos técnicos de tubulação: plantas, cortes, detalhes, isométricos e spools, listas de materiais (MTO) e cadernos de suportes;\n\nDesenvolver arranjos de tubulação livres de interferências, compatibilizando com as demais disciplinas (civil, estruturas, mecânica e elétrica);\n\nAplicar e garantir o cumprimento dos padrões de projeto da IDG e do cliente, contribuindo para a preparação e melhoria desses padrões;\n\nRealizar levantamentos de campo nas unidades dos clientes, com organização e planejamento;\n\nApoiar a montagem em campo, conciliando teoria e prática para gerar soluções construtivas e executáveis; Organizar e controlar as próprias atividades, cumprindo prazos e o planejamento do projeto;\n\nAtuar com autonomia e proatividade, buscando aprendizado contínuo e soluções criativas para os desafios do projeto.\n\n  \nRequisitos:  \n\n* Residir na região da vaga;\n* Formação técnica em Mecânica (ou equivalente) e experiência comprovada como projetista de tubulação industrial;\n* Domínio de AutoCAD 2D e de modelagem 3D de tubulação (AutoCAD Plant 3D, E3D/PDMS ou similar);\n* Elaboração de plantas, cortes, detalhes, isométricos, spools, listas de materiais (MTO) e cadernos de suportes;\n* Leitura e interpretação de fluxogramas (P&ID) e arranjos gerais;\n* Conhecimento de normas e especificações de tubulação (ASME B31.3, ASME B16.x, classes de materiais);\n* Análise e eliminação de interferências e compatibilização com as demais disciplinas;\n* Experiência em levantamento de campo e em projetos de montagem/revamp em plantas industriais.\n\n  \nBenefícios  \n\n* Alimentação\n* Seguro de vida",
+      "description": "Empresa de Engenharia busca profissional Desenhista de Civil em Belo Horizonte.\n\nA Prevent Engenharia é uma empresa dedicada à prestação de serviços de engenharia. Com foco na qualidade e segurança, atua em diversos segmentos do setor. Seu compromisso é oferecer soluções eficientes e inovadoras para seus clientes.\n\n**Responsabilidades:**\n\nElaborar desenhos técnicos e representações gráficas de projetos civis conforme orientações recebidas. Apoiar a atualização de plantas, croquis e documentos técnicos relacionados às obras e intervenções. Organizar e revisar informações gráficas para facilitar a leitura e o acompanhamento dos projetos. Prestar suporte à equipe na preparação de materiais técnicos necessários ao desenvolvimento das atividades de construção.\n\nTécnico completo Necessário experiência\n  \n**Remuneração e Benefícios:**\n\n* Salário: Faixa salarial será informada na entrevista.\n* Benefícios a combinar\n\n**Informações adicionais:**\n\n* #VagaUrgente\n* Contrato: Efetivo - Presencial.\n* Período: Tempo Integral\n* Jornada: A combinar",
       "search_term": "desenhista",
       "search_mode": "hybrid",
       "validation": "Validada",
-      "validated_url": "https://jobs.quickin.io/idgengenharia/jobs/6b2d00ead385dc0013e01cb4?src=Indeed",
+      "validated_url": "https://www.jobbol.com.br/vaga/254691-desenhista-de-civil?cidade=2310",
       "validation_detail": {
-        "url": "https://jobs.quickin.io/idgengenharia/jobs/6b2d00ead385dc0013e01cb4?src=Indeed",
+        "url": "https://www.jobbol.com.br/vaga/254691-desenhista-de-civil?cidade=2310",
         "status_code": 200,
-        "final_url": "https://jobs.quickin.io/idgengenharia/jobs/6b2d00ead385dc0013e01cb4?src=Indeed",
+        "final_url": "https://www.jobbol.com.br/vaga/254691-desenhista-de-civil",
         "result": "Validada"
       }
     },
@@ -172,8 +145,8 @@
       "company": "Queiroz Consultoria e Desenvolvimento",
       "location": "Greater Belo Horizonte",
       "is_remote": false,
-      "job_type": "fulltime",
-      "job_level": "entry level",
+      "job_type": null,
+      "job_level": null,
       "date_posted": "2026-12-29",
       "job_url": "https://www.linkedin.com/jobs/view/4505850194",
       "job_url_direct": null,
@@ -182,16 +155,16 @@
       "currency": null,
       "interval": null,
       "emails": null,
-      "description": "Buscamos um(a) profissional com perfil técnico e criativo, que tenha facilidade em compreender necessidades do cliente e traduzi-las em projetos funcionais, estéticos e viáveis para ambientes corporativos. A atuação envolve interface direta com equipe comercial e clientes, sendo essencial visão de negócio e atenção aos detalhes.ResponsabilidadesDesenvolver projetos de móveis corporativos conforme briefing do clienteElaborar layouts, plantas e detalhamentos técnicosRealizar ajustes e revisões de projetos conforme demandas comerciaisApoiar a equipe de vendas na apresentação técnica dos projetosGarantir viabilidade técnica e compatibilidade com produçãoUtilizar softwares específicos para modelagem e renderizaçãoAcompanhar tendências de design corporativo e soluções em mobiliário\n  \n  \nCargo: Projetista (Movelaria Coorporativa)\n  \n  \nTipo de Contrato: CLT (Efetivo)\n  \n  \nÁrea profissional: Arquitetura/Urbanismo / Desenho Industrial / Design de Interiores\n  \n  \nCarga-horária: 40\n  \n  \nNúmero de vagas: 1\n  \n  \nBenefícios: Comissionamnto por projeto, VT ou Aux. Combustível, VR (R$30,00/dia), Plano de Saúde, Universidade Coorporativa.\n  \n  \nRequisitos: Experiências e qualificações:\n  \n  \nPerfil Profissional\n  \n  \nPerfil analítico e organizado\n  \n  \nBoa comunicação e capacidade de entendimento de demandas do cliente\n  \n  \nCriatividade aliada à visão prática e executável\n  \n  \nProatividade e senso de responsabilidade com prazos\n  \n  \nCapacidade de trabalhar em equipe e sob demanda comercial\n  \n  \nRequisitos\n  \n  \nFormação em Arquitetura ou Design de Interiores (concluído ou em andamento)\n  \n  \nConhecimento em Pacote Office\n  \n  \nDomínio de AutoCAD\n  \n  \nConhecimento em SketchUp\n  \n  \nExperiência com Enscape (renderização)\n  \n  \nDesejável experiência com projetos de movelaria ou ambientes corporativos",
+      "description": null,
       "search_term": "analista de arquitetura",
       "search_mode": "hybrid",
-      "validation": "Validada",
-      "validated_url": "https://www.linkedin.com/jobs/view/4505850194",
+      "validation": "Não validada",
+      "validated_url": null,
       "validation_detail": {
         "url": "https://www.linkedin.com/jobs/view/4505850194",
-        "status_code": 200,
+        "status_code": 429,
         "final_url": "https://www.linkedin.com/jobs/view/4505850194",
-        "result": "Validada"
+        "result": "Não validada"
       }
     },
     {
@@ -213,13 +186,13 @@
       "description": null,
       "search_term": "arquiteta",
       "search_mode": "hybrid",
-      "validation": "Validada",
-      "validated_url": "https://www.linkedin.com/jobs/view/4507539751",
+      "validation": "Não validada",
+      "validated_url": null,
       "validation_detail": {
         "url": "https://www.linkedin.com/jobs/view/4507539751",
-        "status_code": 200,
+        "status_code": 429,
         "final_url": "https://www.linkedin.com/jobs/view/4507539751",
-        "result": "Validada"
+        "result": "Não validada"
       }
     },
     {
@@ -228,8 +201,8 @@
       "company": "AFRY",
       "location": "Greater Belo Horizonte",
       "is_remote": false,
-      "job_type": "fulltime",
-      "job_level": "not applicable",
+      "job_type": null,
+      "job_level": null,
       "date_posted": "2026-12-30",
       "job_url": "https://www.linkedin.com/jobs/view/3994760663",
       "job_url_direct": null,
@@ -238,16 +211,16 @@
       "currency": null,
       "interval": null,
       "emails": null,
-      "description": "**Descrição da empresa**\nAFRY é uma empresa europeia líder em serviços de engenharia, projetos e consultoria, com alcance global. Nós aceleraremos a transição para uma sociedade mais sustentável. mais de 19 mil especialistas no mundo dedicados nas áreas de infraestrutura, indústria, energia e digitalização, criando soluções sustentáveis para as próximas gerações.\n  \n  \nNo Brasil, possui cerca de 1.400 colaboradores corajosos, dedicados e trabalhadores em equipe, e atende mais de 50 clientes de diversos setores.\n  \n  \n*Making Future*\n**Descrição do emprego**\n\n* Prestar suporte na elaboração de documentação na disciplina de utilidades de acordo com normas e padrões internas e/ou cliente;\n* Desejável experiência em projetos voltados para sistemas e utilidades, contemplando bombeamentos de água e ar comprimido, além de sistemas de HVAC. Atuação na elaboração de fluxogramas de engenharia, memórias de cálculo, relatórios técnicos e folhas de dados\n\n**Qualificações**\nBase teórica consolidada nas disciplinas de transferência de calor e fluídodinâmica;\n  \n  \nCurso técnico em mecatrônica, química e/ou mecânica\n  \n  \nSerá um diferencial se estiver cursando Engenharia mecatrônica, química e/ou mecânica\n  \n  \n**Informação adicional**\n\n* Experiência em projetos voltados para sistemas de utilidades\n* Inglês será um diferencial;\n* Suporte direto ao supervisor de engenharia de utilidades;\n* Conhecimento e domínio em AutoCad\n\n*At AFRY, we engineer change in everything we do. Change happens when brave ideas come together. When we collaborate, innovate technology, and embrace challenging points of view. That’s how we're making future. We are actively looking for qualified candidates to join our inclusive and diverse teams across the globe. Join us in accelerating the transition towards a sustainable future.*",
+      "description": null,
       "search_term": "projetista de arquitetura",
       "search_mode": "hybrid",
-      "validation": "Validada",
-      "validated_url": "https://www.linkedin.com/jobs/view/3994760663",
+      "validation": "Não validada",
+      "validated_url": null,
       "validation_detail": {
         "url": "https://www.linkedin.com/jobs/view/3994760663",
-        "status_code": 200,
+        "status_code": 429,
         "final_url": "https://www.linkedin.com/jobs/view/3994760663",
-        "result": "Validada"
+        "result": "Não validada"
       }
     },
     {
@@ -284,8 +257,8 @@
       "company": "Jobbol",
       "location": "Barão de Cocais, Minas Gerais, Brazil",
       "is_remote": false,
-      "job_type": "fulltime",
-      "job_level": "entry level",
+      "job_type": null,
+      "job_level": null,
       "date_posted": "2026-12-30",
       "job_url": "https://www.linkedin.com/jobs/view/4507094905",
       "job_url_direct": null,
@@ -294,16 +267,16 @@
       "currency": null,
       "interval": null,
       "emails": null,
-      "description": "Empresa de Locação e Montagem de Andaimes busca profissional Projetista em Barão de Cocais.\n  \n  \n**Responsabilidades**\nDesenvolver e atualizar desenhos e projetos técnicos conforme as necessidades do setor industrial. Apoiar a elaboração de documentos e especificações técnicas relacionadas aos projetos. Acompanhar ajustes e revisões de projetos, garantindo alinhamento com as demandas operacionais. Manter organização e controle da documentação técnica sob sua responsabilidade.\n  \n  \nAtuações anteriores em Designer de Produto, Arquiteto de Informação, Engenheiro de Produto ou Designer Gráfico podem indicar afinidade com algumas das atividades desta posição.\n  \n  \n**Requisitos Desejáveis**\n**Escolaridade:**\nEnsino médio completo\n  \n  \n**Experiência:**\nNecessário experiência\n  \n  \n**Remuneração e Benefícios**\n\n* Salário: Faixa salarial será informada na entrevista.\n* Ajuda de Custos |Plano de saúde |Seguro de Vida\n* Café da manhã.\n\n**Informações Adicionais**\n\n* Contrato: Efetivo. Presencial. Candidatos de Santa Bárbara, Catas Altas, São Gonçalo do Rio Abaixo ou Caeté também são considerados para esta vaga.\n* Período: Tempo Integral\n* Jornada: A combinar",
+      "description": null,
       "search_term": "assistente de arquitetura",
       "search_mode": "hybrid",
-      "validation": "Validada",
-      "validated_url": "https://www.linkedin.com/jobs/view/4507094905",
+      "validation": "Não validada",
+      "validated_url": null,
       "validation_detail": {
         "url": "https://www.linkedin.com/jobs/view/4507094905",
-        "status_code": 200,
+        "status_code": 429,
         "final_url": "https://www.linkedin.com/jobs/view/4507094905",
-        "result": "Validada"
+        "result": "Não validada"
       }
     },
     {
@@ -312,8 +285,8 @@
       "company": "Jobbol",
       "location": "Belo Horizonte, Minas Gerais, Brazil",
       "is_remote": false,
-      "job_type": null,
-      "job_level": null,
+      "job_type": "fulltime",
+      "job_level": "entry level",
       "date_posted": "2026-12-31",
       "job_url": "https://www.linkedin.com/jobs/view/4507807462",
       "job_url_direct": null,
@@ -322,7 +295,7 @@
       "currency": null,
       "interval": null,
       "emails": null,
-      "description": null,
+      "description": "Empresa de Engenharia busca profissional Desenhista de Tubulação em Belo Horizonte.\n  \n  \n**Responsabilidades**\nElaborar desenhos e detalhamentos de tubulações conforme orientações técnicas recebidas. Apoiar a leitura e a interpretação de projetos para atualização de informações de campo. Organizar e revisar documentos técnicos relacionados aos desenhos produzidos. Acompanhar ajustes necessários nos projetos para manter a compatibilidade com a execução da obra.\n  \n  \n**Requisitos Desejáveis**\n**Escolaridade:**\nTécnico completo\n  \n  \n**Experiência:**\nNecessário experiência\n  \n  \n**Remuneração e Benefícios**\n\n* Salário: Faixa salarial será informada na entrevista.\n* Benefícios a combinar\n\n**Informações Adicionais**\n\n* Contrato: Efetivo. Presencial. Candidatos de Nova Lima, Sabará, Contagem ou Raposos também são considerados para esta vaga.\n* Período: Tempo Integral\n* Jornada: A combinar",
       "search_term": "cadista",
       "search_mode": "hybrid",
       "validation": "Validada",
@@ -331,34 +304,6 @@
         "url": "https://www.linkedin.com/jobs/view/4507807462",
         "status_code": 200,
         "final_url": "https://www.linkedin.com/jobs/view/4507807462",
-        "result": "Validada"
-      }
-    },
-    {
-      "site": "linkedin",
-      "title": "BR- Piping Designer | (Projetista de Tubulação )",
-      "company": "Hatch",
-      "location": "Belo Horizonte, Minas Gerais, Brazil",
-      "is_remote": false,
-      "job_type": "fulltime",
-      "job_level": "mid-senior level",
-      "date_posted": "2026-12-30",
-      "job_url": "https://www.linkedin.com/jobs/view/4490161549",
-      "job_url_direct": null,
-      "min_amount": null,
-      "max_amount": null,
-      "currency": null,
-      "interval": null,
-      "emails": null,
-      "description": "**Requisition ID:**\n102920\n  \n  \n**Job Category:**\nEngineering\n  \n  \n**Location:**\nBelo Horizonte, Minas Gerais, Brazil\n  \n  \nJoin a company that is passionately committed to the pursuit of a better world through positive change. With more than 70 years of business and technical expertise in mining , energy , and infrastructure , our 10,000 colleagues in 150 countries tirelessly work toward bettering the industries in which we operate. With practical solutions that are safe, innovative and sustainable, we think globally while acting locally.\n  \n  \nOur Project Delivery Group (PDG) is a dynamic team of professionals passionately committed to world-class project delivery across the globe. With expertise in sustainable studies, asset building and operations, and industry-leading efficiencies, our best-in-class team leverages methodologies, governance and systems that are unparalleled in the engineering space. Are you looking for an opportunity to join a diverse group of professionals who are committed to remaining exceptional? We look forward to hearing from you.\n  \n  \n**As The Successful Candidate, You Will**\n\n* Adhere to and promote the Hatch corporate safety culture\n* Layout complex plant and piping systems using 3D modeling design tools\n* Perform clash detection of models and other disciplines models and coordinate actions and closeout\n* Model existing structures, plant and equipment\n* Ensure all drawings, 2D extractions and piping deliverables are checked to comply with Hatch quality standards Ensure compliance with all relevant engineering standards and project procedures for all design activities\n* In conjunction with engineering staﬀ, prepare design concepts for internal and client reviews\n* Develop and check engineering design details and special items drawings\n* Prepare a list of design deliverables and time based functions to facilitate the planning and control of the piping budget\n* Perform design for piping/mechanical plant models using project specifications/procedures and applying industry best practice\n* Use vendor drawings and information sheets to develop and check the model\n* Coordinate and verify piping Material Take Oﬀs (MTOs)\n* Ensure coordination with designers and engineers of other disciplines\n* Train and mentor junior and intermediate designers and provide guidance on Hatch standards and quality requirements\n* Assist in the preparation and development of project specific procedures\n* Facilitate formal piping design reviews\n* Participate in the selection of piping design candidates\n* Extract stress sketches\n* Coordinate pipe support design including special pipe supports with piping stress analyst input\n* Support the application of piping systems to achieve the best project outcomes\n* Extract and check ISOs\n* Produce piping General Arrangement (GA) and equipment location drawings\n* Provide input to proposals and man-hour estimates\n* Assist in the resolution of piping design issues during project lifecycle, including planning phase, design, procurement, fabrication, construction and commissioning\n* Promote and maintain the application of ethical and professional practices in the execution of piping work.\n\nYou bring to the role: Essential:\n  \n  \n\n* Extensive experience with Bentley and/or Intergraph 3D design systems\n* Thorough understanding of the Hatch HSEC policy and standards\n* Sound design and modeling skills for plant layout, piping design and detailing\n* Thorough knowledge of piping components and materials\n* Sound knowledge of industry or regulatory standards and codes as required for piping design Experience with isometric production control and monitoring\n* Experience with multidisciplinary coordination\n* Proficient in the use of 2D and 3D CAD systems\n* Good communication and interpersonal skills\n* Sound working knowledge of design systems and workflows as they relate to the piping discipline Thorough understanding of PFDs and P&IDs\n* Site experience in a piping technical role.\n\n**Preferred**\n\n* Experience within a large project, multidisciplinary EPCM environment\n* Knowledge of laser scanning applications and techniques\n* Strong client focus\n* Good leadership skills\n* Experience in mentoring and supervising designers\n* Strong ability to delegate tasks and promote the eﬀective performance of team members.\n\nWhy join us?\n  \n  \n\n* Work with great people to make a difference\n* Collaborate on exciting projects to develop innovative solutions\n* Top employer\n\nWhat we offer you?\n  \n  \n\n* Flexible work environment\n* Long term career development\n* Think globally, work locally\n\nDon't meet every single requirement? You don't need to. At Hatch, we are building a diverse, inclusive workplace that fosters innovation. If you're interested in this role, we encourage you to apply even if your past experiences don't perfectly align with the skills we've listed.\n  \n  \nWe're committed to fostering a workforce that reflects the diversity of the communities in which we operate and serve. Hatch is an Equal Opportunity Employer that considers applicants without regard to age, race, color, national origin, citizenship, religion, creed, gender, sexual orientation, marital status, disability, veteran, or any other protected status. If you have any accommodation requirements, please let us know. We'll do our best to meet your needs in accordance with applicable local legislation.",
-      "search_term": "desenhista",
-      "search_mode": "hybrid",
-      "validation": "Validada",
-      "validated_url": "https://www.linkedin.com/jobs/view/4490161549",
-      "validation_detail": {
-        "url": "https://www.linkedin.com/jobs/view/4490161549",
-        "status_code": 200,
-        "final_url": "https://www.linkedin.com/jobs/view/4490161549",
         "result": "Validada"
       }
     },
@@ -379,7 +324,7 @@
       "interval": null,
       "emails": null,
       "description": "A G Mining Services é uma empresa multidisciplinar que oferece serviços profissionais no setor de mineração, para projetos de mineração subterrânea e a céu aberto, em metais preciosos, básicos ou industriais. A G Mining é uma das mais importantes empresas de consultoria em engenharia de minas no Canadá, e está entre as principais empresas de renome em projetos internacionais.\n  \n  \nA G Mining Services está em processo de expansão e consolidação no Brasil. Após o sucesso do projeto da Mina de Tocantinzinho, a empresa abriu seu escritório no país, permitindo uma atuação mais próxima aos talentos locais e fortalecendo sua participação em futuros projetos, tanto no Brasil quanto no exterior.\n  \n  \nA G Mining Services é uma empresa familiar que valoriza sua força de trabalho, promovendo o desenvolvimento profissional e individual com oportunidades únicas de carreira, incentivando a colaboração e oferecendo uma variedade de desafios estimulantes, tudo dentro de um ambiente de trabalho acolhedor, seguro e inclusivo.\n  \n  \nPara Prosseguir o Seu Desenvolvimento, a G Mining Está à Procura De Uma Pessoa Dinâmica e Motivada Para Ocupar o Cargo De\n  \n  \n****Projetista Sênior de Tubulação****\n****Resumo das Responsabilidades****\nReportando-se Ao Gerente De Tubulação, o Profissional Integrará a Equipe Responsável Pela Concepção e Desenvolvimento De Projetos De Mineração. Especificamente, o Projetista Sênior De Tubulação Desempenhará As Seguintes Atividades\n  \n  \n\n* Participar da revisão dos diagramas de tubulação e instrumentação (P&IDs) da planta de processo, em colaboração com o Departamento de Instrumentação;\n* Aplicar as melhores práticas de projeto da indústria de mineração, incluindo arranjos de sucção e descarga de bombas, considerando operação, desgaste e manutenção;\n* Elaborar listas de materiais e equipamentos com base nas características do processo, em formato de banco de dados;\n* Desenvolver modelos de tubulação em 2D e 3D;\n* Aplicar conhecimentos dos princípios de projeto, seleção e instalação de suportes de tubulação;\n* Apoiar as revisões de modelos 3D para solucionar interferências e problemas de projeto;\n* Incorporar os comentários ao modelo 3D e auxiliar na resolução de conflitos de modelagem;\n* Desenvolver desenhos isométricos 2D a partir do modelo 3D;\n* Elaborar listas de quantitativos de materiais (MTOs) e calcular as quantidades de materiais necessárias aos projetos.\n\n****Qualificações****\n\n* Formação técnica em mecânica ou qualificação equivalente.\n* Experiência relevante em projetos mecânicos.\n* Proficiência em inglês (falado e escrito), conhecimento em francês é um diferencial\n* Domínio avançado de softwares de desenho técnico, como Plant 3D e AutoCAD, é um diferencial significativo.\n\n****Habilidades Desejadas****\n\n* Excelente capacidade de análise espacial, síntese e resolução de problemas;\n* Capacidade de trabalhar em equipe e comunicar-se de forma eficaz;\n* Rigor, atenção aos detalhes e compromisso com a qualidade;\n* Excelente capacidade de organização;\n* Capacidade de trabalhar de forma autônoma;\n* Elevada adaptabilidade.\n\n****Informações Adicionais****\n\n* A posição está sediada no escritório da G Mining Services em Belo Horizonte, Brasil.\n* Oportunidades de viagens internacionais, conforme as necessidades da empresa e a disponibilidade do candidato.\n\nSe você está pronto e motivado para integrar uma equipe de profissionais experientes, atuantes em diversas áreas da mineração e empenhados no sucesso de seus projetos, oferecemos um desafio à altura de suas ambições.\n  \n  \n****Vantagens de fazer parte da nossa equipe****\nA G Mining Se Preocupa Muito Com o Bem-estar De Seus Funcionários Para Que Eles Possam Prosperar Em Todas As Áreas De Suas Vidas. Os Valores Familiares Da Empresa Se Refletem Em Toda a Gama De Benefícios Oferecidos Aos Membros De Nossa Equipe. Ao Juntar-se à Nossa Equipe, Você Poderá Desfrutar Dos Seguintes Benefícios\n  \n  \n\n* Bônus baseado no desempenho do funcionário e da empresa, porque temos o compromisso de recompensar as contribuições dos funcionários\n* Seguro de Saúde e Odontológico para cuidar de nossos funcionários e das suas famílias\n* Programa de reembolso de despesas relacionadas ao esporte para manter os funcionários motivados a adotar hábitos de vida saudáveis\n* Programa de treinamento porque valorizamos o desenvolvimento profissional de nossos empregados\n* Atividades sociais para proporcionar ao pessoal oportunidades de se divertir e se conectar uns com os outros",
-      "search_term": "desenhista",
+      "search_term": "cadista",
       "search_mode": "hybrid",
       "validation": "Validada",
       "validated_url": "https://www.linkedin.com/jobs/view/4498647147",
@@ -387,6 +332,34 @@
         "url": "https://www.linkedin.com/jobs/view/4498647147",
         "status_code": 200,
         "final_url": "https://www.linkedin.com/jobs/view/4498647147",
+        "result": "Validada"
+      }
+    },
+    {
+      "site": "linkedin",
+      "title": "BR- Piping Designer | (Projetista de Tubulação )",
+      "company": "Hatch",
+      "location": "Belo Horizonte, Minas Gerais, Brazil",
+      "is_remote": false,
+      "job_type": null,
+      "job_level": null,
+      "date_posted": "2026-12-30",
+      "job_url": "https://www.linkedin.com/jobs/view/4490161549",
+      "job_url_direct": null,
+      "min_amount": null,
+      "max_amount": null,
+      "currency": null,
+      "interval": null,
+      "emails": null,
+      "description": null,
+      "search_term": "desenhista",
+      "search_mode": "hybrid",
+      "validation": "Validada",
+      "validated_url": "https://www.linkedin.com/jobs/view/4490161549",
+      "validation_detail": {
+        "url": "https://www.linkedin.com/jobs/view/4490161549",
+        "status_code": 200,
+        "final_url": "https://www.linkedin.com/jobs/view/4490161549",
         "result": "Validada"
       }
     },
